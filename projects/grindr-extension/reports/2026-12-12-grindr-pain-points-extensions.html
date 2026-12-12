@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grindr pain points and extension opportunities — Visual Report</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-soft: #f4f2ec;
+      --ink: #1a1917;
+      --muted: #625f58;
+      --border: #e6e2d8;
+      --accent: #c44d26;
+      --accent-soft: #fdf1ec;
+      --emerald: #0d7a52;
+      --emerald-soft: #eaf7f1;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --rose: #be123c;
+      --rose-soft: #ffe4e6;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(26,25,23,0.05), 0 4px 16px rgba(26,25,23,0.03);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .crumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .crumb a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .crumb a:hover { color: var(--accent); }
+    .pill-project {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(196, 77, 38, 0.2);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .btn:hover { border-color: #c8c2b4; background: var(--surface-soft); }
+    .btn-primary {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    .btn-primary:hover { background: #33312d; border-color: #33312d; }
+
+    .hero {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 28px 24px 16px;
+    }
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      box-shadow: var(--shadow);
+    }
+    .hero-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .hero-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-all;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .stat-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stat-label {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .stat-val {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 2px;
+      color: var(--ink);
+    }
+    .stat-val.emerald { color: var(--emerald); }
+    .stat-val.blue { color: var(--blue); }
+    .stat-val.accent { color: var(--accent); }
+
+    .layout {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 24px 64px;
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .toc {
+      position: sticky;
+      top: 72px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+    }
+    .toc-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .toc a {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 6px;
+      margin-bottom: 2px;
+      line-height: 1.35;
+    }
+    .toc a:hover { background: var(--surface-soft); color: var(--ink); }
+    .toc a.toc-h3 { padding-left: 18px; font-size: 12.2px; }
+
+    .report-body {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 36px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+    .report-body h1:first-child { display: none; }
+    .report-body h2 {
+      font-size: 21px;
+      letter-spacing: -0.015em;
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .report-body h2:first-of-type { margin-top: 4px; }
+    .report-body h3 {
+      font-size: 16.5px;
+      margin: 24px 0 10px;
+      color: var(--ink);
+    }
+    .report-body p { margin: 0 0 14px; }
+    .report-body ul, .report-body ol { margin: 0 0 16px; padding-left: 22px; }
+    .report-body li { margin-bottom: 6px; }
+    .report-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .report-body a:hover { color: #9c3818; }
+    .report-body blockquote {
+      margin: 16px 0;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 10px 10px 0;
+      color: #3f271f;
+    }
+    .report-body blockquote p:last-child { margin-bottom: 0; }
+    .report-body code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    .report-body pre {
+      background: #1d1c1a;
+      color: #f4f2ec;
+      padding: 16px 18px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .report-body pre code {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: inherit;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 16px 0 22px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .report-body table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    .report-body th {
+      text-align: left;
+      background: var(--surface-soft);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .report-body td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .report-body tr:last-child td { border-bottom: none; }
+    .report-body tbody tr:hover { background: #fcfbf8; }
+
+    .mermaid-card {
+      margin: 20px 0 24px;
+      padding: 20px;
+      background: #fcfbf8;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+      text-align: center;
+    }
+    .mermaid-card svg {
+      max-width: 100%;
+      height: auto;
+    }
+    .mermaid-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      text-align: left;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 999px;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    .tag-verified { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(13,122,82,0.22); }
+    .tag-inferred { background: var(--blue-soft); color: var(--blue); border: 1px solid rgba(29,78,216,0.2); }
+    .tag-high { background: var(--rose-soft); color: var(--rose); border: 1px solid rgba(190,18,60,0.22); }
+    .tag-med { background: var(--amber-soft); color: var(--amber); border: 1px solid rgba(180,83,9,0.22); }
+    .tag-low { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(13,122,82,0.22); }
+    .tag-pick { background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(196,77,38,0.25); }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; padding: 12px 14px 48px; }
+      .toc { position: static; max-height: none; }
+      .hero { padding: 18px 14px 10px; }
+      .report-body { padding: 20px 18px; }
+    }
+    @media print {
+      .topbar, .toc { display: none !important; }
+      body { background: #fff; }
+      .layout { display: block; padding: 0; }
+      .hero-card, .report-body { border: none; box-shadow: none; padding: 0; }
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="crumb">
+        <a href="https://rudi-agent-toolbox-app.vercel.app/reports">Agent Paperwork</a>
+        <span>/</span>
+        <span class="pill-project">grindr-extension</span>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://rudi-agent-toolbox-app.vercel.app/reports">All Reports</a>
+        <a class="btn" href="https://github.com/rudiranshiin/agent-paperwork/blob/main/projects/grindr-extension/reports/2026-12-12-grindr-pain-points-extensions.md" target="_blank" rel="noopener noreferrer">Markdown on GitHub</a>
+        <button class="btn" id="btn-download-html" type="button">Download .html</button>
+        <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card">
+      <div class="hero-eyebrow">Agent Design Toolkit · Visual Discovery Brief</div>
+      <h1 class="hero-title">Grindr pain points and extension opportunities</h1>
+      <div class="hero-meta">rudiranshiin/agent-paperwork · projects/grindr-extension/reports/2026-12-12-grindr-pain-points-extensions.md</div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">Trusted Source URLs</div>
+          <div class="stat-val accent">5</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Verified Tags</div>
+          <div class="stat-val emerald">2</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Inferred Hypotheses</div>
+          <div class="stat-val blue">2</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Visual Diagrams</div>
+          <div class="stat-val">0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="layout">
+    <aside class="toc" id="toc">
+      <div class="toc-title">On This Report</div>
+      <div id="toc-links"></div>
+    </aside>
+    <article class="report-body" id="report-root">Rendering visual report...</article>
+  </main>
+
+  <script id="report-payload" type="application/json">{"markdown":"# Grindr pain points and extension opportunities\n\nDate: 2026-12-12. Method: Rudi Agent Toolbox market-discovery flow, free channels first, then selective Apify.\n\n## TL;DR\n\n- [Verified] The sharpest pain is monetisation fatigue: ads plus stacked paywalls. In 39 fetched 2-3 star App Store reviews (GB + US), 62% mentioned price/paywall and 41% mentioned ads.\n- [Verified] Trust is the second pain: bots, fake profiles, scams and allegedly manipulated counts appeared in 26% of those reviews.\n- [Inferred] The best wedge is not an ad-blocker or paywall bypass. It is a local-first companion for paying Grindr Web users: private notes and tags, follow-up reminders, scam-phrase highlighting and accessibility fixes, with no automation and no private API.\n\n## Sources audited\n\n| Channel | Query / target | Items | Status |\n|---|---|---:|---|\n| Apple App Store GB | Grindr id319881193, 2-3 star | 150 scanned, 16 returned | Verified |\n| Apple App Store US | Grindr id319881193, 2-3 star | 150 scanned, 23 returned | Verified |\n| Hacker News | grindr | 10 | Verified, mostly older privacy stories |\n| GitHub Issues | web.grindr.com extension | 2 | Verified |\n| Google Play via Apify | com.grindrapp.android, GB | 3 | Low signal |\n| Reddit free + Apify | grindr alternative / paywall | 0 | Degraded, timed out |\n| Chrome Web Store via Apify | grindr | 0 | Failed, server cost cap below actor $0.50 minimum |\n\nRecent-review sample rating distribution, GB: 1 star 111, 2 star 11, 3 star 5, 4 star 3, 5 star 20. US: 1 star 110, 2 star 17, 3 star 6, 4 star 3, 5 star 14. This is a recent RSS sample, not the overall GB rating of 4.28 from 56,612 ratings.\n\n## Verified pain themes\n\n### 1. Paywall stacking and price escalation\n\n- \"Basic features that should be free (like looking at profiles that viewed you) are locked behind ever increasing paywalls. The latest “AI” tier wants £70 a week!\" App Store GB, 2 star, 2026-11-30. https://itunes.apple.com/gb/review?id=319881193\u0026type=Purple%20Software\n- \"You pay for “premium” $20, only to get limited features and being bombarded with pop ups to upgrade for an additional $27.\" App Store US, 2 star, 2026-12-05. https://itunes.apple.com/us/review?id=319881193\u0026type=Purple%20Software\n- \"It has become so expensive that normal guys have fled and are using other apps, or have quit using dating apps.\" App Store US, 3 star, 2026-11-23. https://itunes.apple.com/us/review?id=319881193\u0026type=Purple%20Software\n\n### 2. Ad fatigue making free tier near-unusable\n\n- \"Practically unusable unless you pay £16 a month due to pop up adverts. Open a profile and go back and there’s an ad.\" App Store GB, 2 star, 2026-11-17. https://itunes.apple.com/gb/review?id=319881193\u0026type=Purple%20Software\n- \"You get 1 min ads between every 5 or so clicks that require 3-5 clicks to close the ads themselves.\" App Store US, 2 star, 2026-11-27. https://itunes.apple.com/us/review?id=319881193\u0026type=Purple%20Software\n- \"This app is not the most Blind friendly. I spent more than half of the time trying to get out of ads and commercial commercials than what I do on the actual app.\" App Store US, 3 star, 2026-11-18. https://itunes.apple.com/us/review?id=319881193\u0026type=Purple%20Software\n\n### 3. Bots, fakes, scams and manipulated-feeling counts\n\n- \"Add in the fact it’s riddled with bot profiles.\" App Store GB, 2 star, 2026-11-17. https://itunes.apple.com/gb/review?id=319881193\u0026type=Purple%20Software\n- \"The new update which suggests I have 35 messages and I can pay to unlock if totally untrue.\" App Store GB, 2 star, 2026-11-28. https://itunes.apple.com/gb/review?id=319881193\u0026type=Purple%20Software\n- \"They haven’t succeeded in screening out all the fraudulent scams that plague this service\" App Store US, 2 star, 2026-11-20. https://itunes.apple.com/us/review?id=319881193\u0026type=Purple%20Software\n\n### 4. Bugs, support and privacy trust\n\n- \"there’s so much focus on AI, but even something as simple as the imperial vs metric units now don’t even work properly.\" App Store GB, 3 star, 2026-10-31. https://itunes.apple.com/gb/review?id=319881193\u0026type=Purple%20Software\n- \"Not sure if anyone even checks emails for support here.\" App Store US, 2 star, 2026-12-10. https://itunes.apple.com/us/review?id=319881193\u0026type=Purple%20Software\n- Hacker News history is dominated by privacy and data-sharing stories, for example \"Grindr Shares Personal Information With Third-Parties\" (2018) https://news.ycombinator.com/item?id=16735956 and \"Grindr user data has been for sale for years\" (2022) https://news.ycombinator.com/item?id=31235106\n\n## Extension and companion ideas [Inferred]\n\n| Idea | Type | Pain solved | Risk | Verdict |\n|---|---|---|---|---|\n| Private notes, tags, reminders, scam highlighting and accessibility overlay for Grindr Web, stored locally, user-initiated only | Chrome extension | Trust, memory, accessibility, payer frustration | Medium. DOM-only and no automation lowers risk, but Grindr terms and DOM changes still matter. Web access needs XTRA or Unlimited per https://github.com/xb3sox/sway/issues/86 | Top pick to validate |\n| Scam and safety companion: paste a chat or screenshot, get scam-pattern flags, verification checklist, meetup timer and trusted-contact share | Standalone companion | Bots, scams, safety | Low. No Grindr integration needed | Strong |\n| Cross-app dating CRM: who you met, preferences, boundaries, follow-ups, testing reminders, entered manually | Standalone companion | Memory, repeat conversations, safety | Low | Strong |\n| Profile and opener coach using only text the user pastes, drafts sent manually by the user | Standalone or overlay | Conversation quality | Low standalone, medium as overlay | Watchlist, crowded |\n| Privacy and discretion audit: permissions, notifications, location settings, tracker explainer | Standalone companion | Privacy trust | Low if educational. Blocking ads to evade monetisation is higher risk | Watchlist |\n| Verified, ad-light, transparent-pricing alternative | Focused alternative | Price, ads, bots | High cold-start and liquidity risk | Do not start here |\n| Private-API scraper, auto-DM bot, paywall unlocker or ad-bypass as the core product | Extension or bot | Price and ads | High platform, store and terms risk | Do not build |\n\n## Existing spend and alternatives\n\n- Grindr GB overall: 4.28 stars, 56,612 ratings, free download. Reviewers quoted £16/month, $20 premium plus $27 upsell, and about £70/week for the AI/Edge tier. Those are reviewer-reported prices, not a verified price list.\n- SCRUFF GB: 4.33 stars, 3,668 ratings. Daddyhunt GB: 4.34 stars, 1,645 ratings. Source: App Store search via toolbox, 2026-12-12.\n\n## Validation next steps\n\nMom Test questions, past behaviour only:\n\n1. Tell me about the last time you paid for Grindr or cancelled. What triggered it?\n2. When did you last suspect a profile was a bot or scam? What did you do next?\n3. How do you currently remember who you have talked to or met across apps?\n4. Tell me about the last time an ad or paywall made you close the app. What were you trying to do?\n5. What have you already tried to make Grindr safer, cheaper or less annoying?\n\nMicro-commitments: join a waitlist with email, or install a local-only prototype and use it for one week.\n\nPublic test angles using reviewer language: \"Practically unusable unless you pay\", \"riddled with bot profiles\", and \"paying More for less\". Measure waitlist signups and replies with a personal story, not likes.","title":"Grindr pain points and extension opportunities","projectSlug":"grindr-extension","path":"projects/grindr-extension/reports/2026-12-12-grindr-pain-points-extensions.md","repo":"rudiranshiin/agent-paperwork","githubBlobUrl":"https://github.com/rudiranshiin/agent-paperwork/blob/main/projects/grindr-extension/reports/2026-12-12-grindr-pain-points-extensions.md"}</script>
+  <script>
+    (async function renderReport() {
+      const data = JSON.parse(document.getElementById('report-payload').textContent);
+      const root = document.getElementById('report-root');
+
+      marked.setOptions({ gfm: true, breaks: false });
+      const rawHtml = marked.parse(data.markdown);
+      const cleanHtml = DOMPurify.sanitize(rawHtml, {
+        ADD_ATTR: ['target', 'rel'],
+      });
+      root.innerHTML = cleanHtml;
+
+      // Wrap tables for responsive horizontal scroll
+      root.querySelectorAll('table').forEach((tbl) => {
+        const wrap = document.createElement('div');
+        wrap.className = 'table-wrap';
+        tbl.parentNode.insertBefore(wrap, tbl);
+        wrap.appendChild(tbl);
+      });
+
+      // Open external links cleanly in new tab
+      root.querySelectorAll('a[href^="http"]').forEach((a) => {
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+      });
+
+      // Convert Mermaid code blocks into styled visual cards
+      const mermaidBlocks = Array.from(root.querySelectorAll('pre > code.language-mermaid'));
+      mermaidBlocks.forEach((codeEl, idx) => {
+        const pre = codeEl.parentElement;
+        const card = document.createElement('div');
+        card.className = 'mermaid-card';
+        const label = document.createElement('div');
+        label.className = 'mermaid-label';
+        label.textContent = 'Visual Map ' + (idx + 1);
+        const container = document.createElement('div');
+        container.className = 'mermaid';
+        container.textContent = codeEl.textContent.trim();
+        card.appendChild(label);
+        card.appendChild(container);
+        pre.replaceWith(card);
+      });
+
+      // Enhance [Verified], [Inferred], Top Pick & Risk badges safely on text nodes
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let n;
+      while ((n = walker.nextNode())) {
+        if (n.parentElement && ['CODE', 'PRE', 'SCRIPT', 'STYLE'].includes(n.parentElement.tagName)) continue;
+        if (n.parentElement && n.parentElement.closest('.mermaid')) continue;
+        if (/[(Verified|Inferred)]/i.test(n.nodeValue)) textNodes.push(n);
+      }
+      textNodes.forEach((node) => {
+        const frag = document.createDocumentFragment();
+        const parts = node.nodeValue.split(/([(?:Verified|Inferred)])/gi);
+        parts.forEach((part) => {
+          if (/^[Verified]$/i.test(part)) {
+            const s = document.createElement('span');
+            s.className = 'tag tag-verified';
+            s.textContent = 'Verified';
+            frag.appendChild(s);
+          } else if (/^[Inferred]$/i.test(part)) {
+            const s = document.createElement('span');
+            s.className = 'tag tag-inferred';
+            s.textContent = 'Inferred';
+            frag.appendChild(s);
+          } else if (part) {
+            frag.appendChild(document.createTextNode(part));
+          }
+        });
+        node.parentNode.replaceChild(frag, node);
+      });
+
+      // Highlight Verdict / Risk table cells
+      root.querySelectorAll('td').forEach((td) => {
+        const txt = td.textContent.trim();
+        if (/^Top Pick$/i.test(txt)) td.innerHTML = '<span class="tag tag-pick">Top Pick</span>';
+        else if (/^Strong$/i.test(txt)) td.innerHTML = '<span class="tag tag-low">Strong</span>';
+        else if (/^Low$/i.test(txt)) td.innerHTML = '<span class="tag tag-low">Low Risk</span>';
+        else if (/^Med(ium)?$/i.test(txt)) td.innerHTML = '<span class="tag tag-med">Med Risk</span>';
+        else if (/^High$/i.test(txt)) td.innerHTML = '<span class="tag tag-high">High Risk</span>';
+      });
+
+      // Build sticky Table of Contents
+      const tocEl = document.getElementById('toc-links');
+      const headings = Array.from(root.querySelectorAll('h2, h3'));
+      headings.forEach((h, i) => {
+        if (!h.id) h.id = 'sec-' + i + '-' + h.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 32);
+        const a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        if (h.tagName === 'H3') a.className = 'toc-h3';
+        tocEl.appendChild(a);
+      });
+      if (headings.length === 0) {
+        document.getElementById('toc').style.display = 'none';
+      }
+
+      // Render Mermaid diagrams
+      if (mermaidBlocks.length > 0 && window.mermaid) {
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'base',
+          themeVariables: {
+            primaryColor: '#fdf1ec',
+            primaryBorderColor: '#c44d26',
+            primaryTextColor: '#1a1917',
+            secondaryColor: '#eaf7f1',
+            tertiaryColor: '#eff6ff',
+            lineColor: '#625f58',
+            fontFamily: '-apple-system, BlinkMacSystemFont, Inter, sans-serif',
+          },
+          securityLevel: 'strict',
+        });
+        try {
+          await mermaid.run({ querySelector: '.mermaid' });
+        } catch (err) {
+          console.warn('Mermaid render warning:', err);
+        }
+      }
+
+      // 1-click download standalone HTML
+      const dlBtn = document.getElementById('btn-download-html');
+      if (dlBtn) {
+        dlBtn.addEventListener('click', () => {
+          const blob = new Blob(['<!DOCTYPE html>\n' + document.documentElement.outerHTML], {
+            type: 'text/html;charset=utf-8',
+          });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = (data.path.split('/').pop() || 'report.md').replace(/\.md$/i, '') + '.html';
+          a.click();
+          URL.revokeObjectURL(url);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
