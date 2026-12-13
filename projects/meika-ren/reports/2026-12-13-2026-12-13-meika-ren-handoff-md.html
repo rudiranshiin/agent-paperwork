@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meika / Ren handoff for another Muse + Lovable account — Visual Report</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-soft: #f4f2ec;
+      --ink: #1a1917;
+      --muted: #625f58;
+      --border: #e6e2d8;
+      --accent: #c44d26;
+      --accent-soft: #fdf1ec;
+      --emerald: #0d7a52;
+      --emerald-soft: #eaf7f1;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --rose: #be123c;
+      --rose-soft: #ffe4e6;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(26,25,23,0.05), 0 4px 16px rgba(26,25,23,0.03);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .crumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+    .crumb a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .crumb a:hover { color: var(--accent); }
+    .pill-project {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(196, 77, 38, 0.2);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { border-color: #c8c2b4; background: var(--surface-soft); }
+    .btn-primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn-primary:hover { background: #33312d; border-color: #33312d; }
+
+    .hero { max-width: 1220px; margin: 0 auto; padding: 28px 24px 16px; }
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      box-shadow: var(--shadow);
+    }
+    .hero-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .hero-title { margin: 0 0 8px; font-size: clamp(22px, 3vw, 30px); line-height: 1.2; letter-spacing: -0.02em; }
+    .hero-meta { font-size: 12.5px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
+    .stat-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .stat-label { font-size: 11.5px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+    .stat-val { font-size: 22px; font-weight: 700; margin-top: 2px; color: var(--ink); }
+    .stat-val.emerald { color: var(--emerald); }
+    .stat-val.blue { color: var(--blue); }
+    .stat-val.accent { color: var(--accent); }
+
+    .charts-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 0 0 24px;
+    }
+    .chart-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .chart-head strong { color: var(--ink); font-size: 13.5px; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 28px 1fr 78px;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 12.5px;
+    }
+    .bar-star { font-weight: 700; color: var(--muted); }
+    .bar-track { height: 9px; background: #e8e4da; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+    .bar-num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 12px; }
+    .bar-pct { color: var(--muted); font-weight: 500; }
+
+    .layout {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 24px 64px;
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .toc {
+      position: sticky;
+      top: 72px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+    }
+    .toc-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .toc a {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 6px;
+      margin-bottom: 2px;
+      line-height: 1.35;
+    }
+    .toc a:hover { background: var(--surface-soft); color: var(--ink); }
+    .toc a.toc-h3 { padding-left: 18px; font-size: 12.2px; }
+
+    .report-body {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 36px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+    .report-body h2 {
+      font-size: 21px;
+      letter-spacing: -0.015em;
+      margin: 32px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .report-body h2:first-of-type { margin-top: 4px; }
+    .report-body h3 { font-size: 16.5px; margin: 22px 0 10px; color: var(--ink); }
+    .report-body p { margin: 0 0 14px; }
+    .report-body ul, .report-body ol { margin: 0 0 16px; padding-left: 22px; }
+    .report-body li { margin-bottom: 8px; }
+    .report-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; word-break: break-word; }
+    .report-body a:hover { color: #9c3818; }
+    .report-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+    .report-body blockquote {
+      margin: 16px 0;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 10px 10px 0;
+      color: #3f271f;
+    }
+    .report-body blockquote p:last-child { margin-bottom: 0; }
+    .report-body code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    .report-body pre {
+      background: #1d1c1a;
+      color: #f4f2ec;
+      padding: 16px 18px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .report-body pre code { background: transparent; border: none; padding: 0; color: inherit; }
+
+    .table-wrap { width: 100%; overflow-x: auto; margin: 16px 0 22px; border: 1px solid var(--border); border-radius: 10px; }
+    .report-body table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.5; }
+    .report-body th {
+      text-align: left;
+      background: var(--surface-soft);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .report-body td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .report-body tr:last-child td { border-bottom: none; }
+    .report-body tbody tr:hover { background: #fcfbf8; }
+
+    .mermaid-card {
+      margin: 20px 0 24px;
+      padding: 20px;
+      background: #fcfbf8;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+      text-align: center;
+    }
+    .mermaid-card svg { max-width: 100%; height: auto; }
+    .mermaid-card .mermaid { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; white-space: pre-wrap; text-align: left; color: var(--muted); }
+    .mermaid-card .mermaid[data-processed="true"] { text-align: center; }
+    .mermaid-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      text-align: left;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 999px;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    .tag-verified { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(13,122,82,0.22); }
+    .tag-inferred { background: var(--blue-soft); color: var(--blue); border: 1px solid rgba(29,78,216,0.2); }
+    .tag-high { background: var(--rose-soft); color: var(--rose); border: 1px solid rgba(190,18,60,0.22); }
+    .tag-med { background: var(--amber-soft); color: var(--amber); border: 1px solid rgba(180,83,9,0.22); }
+    .tag-low { background: var(--emerald-soft); color: var(--emerald); border: 1px solid rgba(13,122,82,0.22); }
+    .tag-pick { background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(196,77,38,0.25); }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; padding: 12px 14px 48px; }
+      .toc { position: static; max-height: none; }
+      .hero { padding: 18px 14px 10px; }
+      .report-body { padding: 20px 18px; }
+    }
+    @media print {
+      .topbar, .toc { display: none !important; }
+      body { background: #fff; }
+      .layout { display: block; padding: 0; }
+      .hero-card, .report-body { border: none; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="crumb">
+        <a href="https://rudi-agent-toolbox-app.vercel.app/reports">Agent Paperwork</a>
+        <span>/</span>
+        <span class="pill-project">meika-ren</span>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://rudi-agent-toolbox-app.vercel.app/reports">All Reports</a>
+        <a class="btn" href="https://github.com/rudiranshiin/agent-paperwork/blob/main/projects/meika-ren/reports/2026-12-13-2026-12-13-meika-ren-handoff-md.md" target="_blank" rel="noopener noreferrer">Markdown on GitHub</a>
+        <button class="btn" id="btn-download-html" type="button">Download .html</button>
+        <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card">
+      <div class="hero-eyebrow">Agent Design Toolkit · Visual Discovery Brief</div>
+      <h1 class="hero-title">Meika / Ren handoff for another Muse + Lovable account</h1>
+      <div class="hero-meta">rudiranshiin/agent-paperwork · projects/meika-ren/reports/2026-12-13-2026-12-13-meika-ren-handoff-md.md</div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">Trusted Source URLs</div>
+          <div class="stat-val accent">7</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Verified Tags</div>
+          <div class="stat-val emerald">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Inferred Hypotheses</div>
+          <div class="stat-val blue">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Visual Charts</div>
+          <div class="stat-val">0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="layout">
+    <aside class="toc"><div class="toc-title">On This Report</div><a href="#sec-0-tl-dr">TL;DR</a><a href="#sec-1-links-and-project-ids">Links and project IDs</a><a href="#sec-2-user-pain-and-product-direction">User pain and product direction</a><a href="#sec-3-naming-and-positioning">Naming and positioning</a><a href="#sec-4-competitor-context">Competitor context</a><a href="#sec-5-wingman-prototype-status">Wingman prototype status</a><a href="#sec-6-landing-page-history">Landing page history</a><a href="#sec-7-immediate-next-steps-for-other-muse">Immediate next steps for other Muse</a><a href="#sec-8-prompt-to-paste-to-other-muse">Prompt to paste to other Muse</a><a href="#sec-9-local-files-in-original-muse-workspace">Local files in original Muse workspace</a><a href="#sec-10-boundaries">Boundaries</a></aside>
+    <article class="report-body">
+      
+      <p>Date: 2026-12-13 Owner: Rudi Purpose: Continue the landing page and product prototype work from a different Muse/Lovable account with enough Lovable credit. This document is the source of truth for what was built, what Rudi approved, what was verified live, what is broken, and what to do next. Do not restart from zero. Do not treat builder self-reports as verified without independent live testing.</p>
+<h2 id="sec-0-tl-dr">TL;DR</h2>
+<p>Product: proactive AI matchmaking for gay and bi men. User hires a personal AI instead of browsing profiles. Two personas/modes in one product:</p>
+<ul><li>Ren, gay AI hookupmaker: fun tonight, Grindr alternative, attacks the grid.</li><li>Meika, queer AI matchmaker: date or something real, attacks endless swiping/ghosting.</li></ul>
+<p>Landing page exists and redesign v2 is live, but independent mobile testing found hero and swipe images rendering as black voids. Fix images first. Waitlist still saves nothing. Photos are generated and must be replaced with consented stock or a shoot before launch. Rudi&#39;s current Lovable account is low on credit, hence this handoff.</p>
+<h2 id="sec-1-links-and-project-ids">Links and project IDs</h2>
+<p>Landing page:</p>
+<ul><li>Live: <a href="https://meika-matchmaker.lovable.app" target="_blank" rel="noopener noreferrer">https://meika-matchmaker.lovable.app</a></li><li>Lovable editor: <a href="https://lovable.dev/projects/4b724f2d-c2f0-4947-82dc-aa1bc70a87bf" target="_blank" rel="noopener noreferrer">https://lovable.dev/projects/4b724f2d-c2f0-4947-82dc-aa...</a></li><li>Project ID: 4b724f2d-c2f0-4947-82dc-aa1bc70a87bf</li><li>Preview: <a href="https://id-preview--4b724f2d-c2f0-4947-82dc-aa1bc70a87bf.lovable.app" target="_blank" rel="noopener noreferrer">https://id-preview--4b724f2d-c2f0-4947-82dc-aa1bc70a87b...</a></li></ul>
+<p>Wingman product prototype:</p>
+<ul><li>Live: <a href="https://mutual-spark-matchmaker.lovable.app" target="_blank" rel="noopener noreferrer">https://mutual-spark-matchmaker.lovable.app</a></li><li>Lovable editor: <a href="https://lovable.dev/projects/66fb4634-fab0-4f5e-9ab3-f6668a1a10e7" target="_blank" rel="noopener noreferrer">https://lovable.dev/projects/66fb4634-fab0-4f5e-9ab3-f6...</a></li><li>Project ID: 66fb4634-fab0-4f5e-9ab3-f6668a1a10e7</li><li>Mock data only, in-memory state resets on refresh.</li></ul>
+<p>GitHub paperwork repo:</p>
+<ul><li>rudiranshiin/agent-paperwork</li><li>Existing Grindr report: projects/grindr-extension/reports/2026-12-12-grindr-pain-points-extensions.md</li><li>Visual report: <a href="https://rudi-agent-toolbox-app.vercel.app/report?path=projects%2Fgrindr-extension%2Freports%2F2026-12-12-grindr-pain-points-extensions.md" target="_blank" rel="noopener noreferrer">https://rudi-agent-toolbox-app.vercel.app/report?path=p...</a></li><li>Gallery: <a href="https://rudi-agent-toolbox-app.vercel.app/reports" target="_blank" rel="noopener noreferrer">https://rudi-agent-toolbox-app.vercel.app/reports</a></li></ul>
+<p>Note: Lovable projects belong to Rudi&#39;s current Lovable workspace, &quot;Rudi&#39;s Lovable&quot;, workspace ID 8d1qhe6EgIBxxtPlcZKp, Pro plan at last check. If the other account cannot access these projects, Rudi may need to invite/share, transfer, remix, or recreate from this handoff. Check access before assuming.</p>
+<h2 id="sec-2-user-pain-and-product-direction">User pain and product direction</h2>
+<p>Rudi&#39;s core Grindr pain, stated 2026-12-12: using Grindr wastes a lot of time, many profiles are empty, men he messages do not reply, too many restrictions, and he must proactively search the map and inspect profiles manually.</p>
+<p>Agreed direction: proactive AI matching agent/matchmaker who knows the rules. It learns preferences such as type, position, intent, boundaries, timing, hosting, and travel area, then brings mutual, likely-to-reply introductions instead of a grid or swipe deck to browse.</p>
+<p>Rudi wants a proper app, not slop, maximum convenience. Preference learning should be visual from picture swipes instead of many questions. Swipe cards must actually have images. No exact distances: users do not stay in a non-browsing app, so distance would be stale/inaccurate. Use coarse area, travel band, and fresh availability windows.</p>
+<p>Core product rules:</p>
+<ul><li>Up to three introductions per round.</li><li>Two-sided screening: both men&#39;s rules must pass.</li><li>Disclosed AI pre-check, nothing sent without user approval.</li><li>Double opt-in before chat/contact.</li><li>Safety, blocking, reporting, verification always free.</li><li>Discreet notifications.</li><li>AI personas always disclose they are AI, never pretend human.</li><li>Dating type preferences are private matching criteria based on self-described attributes only, never inferred from photos, never shown as public exclusion text, policy-check before launch.</li></ul>
+<p>Proper-app architecture conclusions from earlier spec:</p>
+<ul><li>Deterministic tested matching/rules engine decides; LLM limited to interview, explanations from score components, opener drafts, summaries with structured outputs.</li><li>Three rule layers in code: user rules, mutual rules, platform rules.</li><li>Learning with caps, audit log, evaluation and bias audits.</li><li>Responsiveness model and one exploration slot.</li><li>Phase 0 concierge validation with 30-50 London users matched by hand before real MVP.</li><li>Phase 1 invite-only MVP in one London neighbourhood/segment: auth, age assurance, verified profiles, matching rounds, chat, moderation.</li><li>Suggested stack: Expo React Native or Next.js PWA, Postgres with pgvector, Redis queues, separate API/matching/agent/moderation services, age-assurance/photo-verification/image-moderation providers.</li><li>Metrics: reply rate per introduction, ghost rate, time to meaningful chat, 100% hard-rule compliance, trust, safety reports, moderation response.</li><li>Risks: liquidity/cold start, trust/safety/age assurance, sensitive-data privacy, app-store/payment policy, incumbent response.</li></ul>
+<h2 id="sec-3-naming-and-positioning">Naming and positioning</h2>
+<p>Meika, pronounced MAY-ka. Rationale: Mei matchmaker-coach archetype from Marriage Toxin reference plus Mika persona. Sounds like a person users hire, personal and ownable, nods to reference without copying protected names. Tagline options: &quot;Hopeless at dating? Good. That&#39;s my type.&quot; and &quot;You don&#39;t need more profiles. You need a matchmaker.&quot; Trademark/app-store clearance still needed. Rudi has not explicitly approved final name clearance.</p>
+<p>Business model concept Rudi liked: user pays the app to hire the matchmaker. Copy: &quot;Hire your matchmaker&quot;, &quot;Meika works for you, not for engagement.&quot; Free profile, verification, safety, taste calibration, waitlist. Paid active searching, briefings, pre-checks, introductions.</p>
+<p>Dual-persona direction, 2026-12-13: target is men on Grindr casually looking for fun. Meika as matchmaker sounds like commitment, so hookupmaker mode is being experimented with alongside matchmaker positioning. Separate personal AI for hookupmaker, a man named Ren. Meika handles matchmaker mode. Same product, same taste model, switch per mood/round to avoid splitting liquidity.</p>
+<p>Critical copy rule from Rudi: grid language belongs only to Grindr/hookup context, never Meika matchmaker mode, because Bumble, Hinge, Tinder have no grid layout.</p>
+<ul><li>Ren copy attacks grid, empty profiles, no replies, exact distance, map searching. Competitors: Grindr Edge, Sniffies, SCRUFF.</li><li>Meika copy attacks endless swiping, profile fatigue, ghosting, paywalled visibility. Competitors: Bumble Bee/Bumble, Hinge, Tinder Chemistry.</li><li>Meika mode must contain zero occurrences of the word grid. Audit full page including FAQ, pricing, swipe result, waitlist, footer.</li></ul>
+<p>Pricing is experiment only, not final:</p>
+<ul><li>Ren night pass: £9.99 tonight, Friday/Saturday tested £14.99, capped introductions, expires morning, no renewal.</li><li>Ren per introduction that replies: £12.</li><li>Ren bundle: £24.99 for three introductions, lapse after a week.</li><li>Meika retainer: intended test £49/month, but builds have shown £19/month and independent test saw £14.99/month. Resolve to one price everywhere: pricing, FAQ, comparison. Rudi has not approved final price.</li><li>Meika per introduction that replies: £12.</li><li>Clarify prices do not stack unless user chooses. Founding test prices, nothing charged today.</li></ul>
+<h2 id="sec-4-competitor-context">Competitor context</h2>
+<p>Research date 2026-12-12, web-reported, verify before external use.</p>
+<ul><li>Grindr Edge: direct threat, reported live worldwide since 17 November 2026, $120/month or $70/week US, compatibility/reply-likelihood Insights, five curated profiles daily, Reconnect summaries. Still grid/carousel, no double opt-in introduction, availability window, or disclosed pre-check. Price creates umbrella.</li><li>Bumble Bee/Dates: closest concept clone, conversational onboarding and introductions with why-you-match, small invited New York City pilot as of November 2026 reporting. Bumble Bee does not message for you.</li><li>Tinder Chemistry: daily curated recommendations from Q&amp;A, optional camera-roll Photo Insights, Learning Mode. Swipe-first, not gay-specific.</li><li>Hinge AI: coaches prompts/openers, mutual-interest prediction, avoids hookup intent.</li><li>Taimi Match Guide: auto-like/auto-message drew user backlash. Consent is wedge.</li><li>SCRUFF/Hornet/ROMEO/Sniffies/Jack&#39;d: no comparable AI matchmaker found. Threat is habit/density.</li><li>Brolo: mutual grid, AI photo moderation, selfie verification, free stealth, about €9.99/month. Safety-free/fair pricing table stakes.</li><li>Sitch/Amata/Known validate pay-per-introduction/date-arranging, longer interviews/calls.</li></ul>
+<p>Grindr pain research summary: 39 two/three-star App Store reviews scanned in detail, 62% mentioned price/paywalls, 41% ads, 26% bots/fakes/scams. Recent GB sample distribution was heavily 1-star. Reviewer-reported prices are quotes, not verified price list. Do not build paywall unlockers, ad-bypass core, private-API scrapers, auto-DM bots.</p>
+<h2 id="sec-5-wingman-prototype-status">Wingman prototype status</h2>
+<p>V1: age gate, seven-question onboarding, Tonight with three ranked mock matches, why-him, opener approve/edit/regenerate/pass, Activity, Preferences, Matches, Privacy &amp; safety. V2: Mika persona, Rules, hard-rule filtering, three-introduction rounds, why-him audits, disclosed agent pre-check, double opt-in, capped learning. Lovable reported 26 tests passed. Rudi critique: too many questions, bad UI, weird slop, first-time user wants to leave, exact distances inaccurate in non-browsing app. V3: sample introduction, 12 swipe cards, one three-question screen, Mika briefing, area instead of exact distance, availability toggle, discreet notification, double opt-in. Live test found calibration cards had no images and calibration did not drive introductions, why-him false. V3.1 approved and live-tested 2026-12-12 evening: all 12 calibration cards labelled fictional portraits, undo works, slim/hairy calibration produced Jamie/Elliot/Ravi with truthful why-him, opposite muscular/smooth calibration produced Leon/Nico/Reece, screening maths reconciled, no exact kilometres/active-minutes, double opt-in and Matches worked. Lovable reported 48 tests and lint passing. Remaining Wingman polish: position fit not explained in why-him, vague age/style chips, confirmation banner possibly off-screen, introductions usable before availability check-in, mock user assumed Alex, some introduction portraits reuse calibration faces, head-and-shoulders portraits do not always substantiate build/hair tags, Lovable overlay/navigation lag.</p>
+<h2 id="sec-6-landing-page-history">Landing page history</h2>
+<p>V1 Meika landing, 2026-12-12: dark ink/poison-green/cream editorial, illustrated Meika, hero, sample introductions, swipe demo, Grindr Edge/Bumble AI/Tinder comparison, hire pricing £49/month vs £12 per introduction, FAQ, London waitlist, sticky mobile CTA. Initial live test found portraits black/invisible due scroll-reveal/lazy loading. Fixed and retested: images visible, three introductions cycling, comparison/pricing/FAQ/waitlist passing. Verdict: distinctive but not beating incumbents on trust/polish/proof/conversion. Waitlist mock, legal drafts, placeholder contact, Lovable badge, pricing stacking unclear, no social proof.</p>
+<p>Dual-persona landing, 2026-12-13 morning: Ren hookupmaker default, grid copy, pricing tests night pass £9.99, Fri/Sat £14.99, £12 per introduction, £24.99 bundle. Meika mode grid audit zero. Meika retainer showed £19/month rather than intended £49. Polish issues: header scroll offset clipping, stale waitlist success after persona switch, reused portraits, page jump on switching, Lovable badge, placeholder contact.</p>
+<p>Rudi critique from mobile screenshot, 2026-12-13: switching button very bad, huge and unprofessional; switching just okay, nothing stunning; expected surprising/amazing animation; change colours/themes to differentiate intent; anime character looks fake, how earn trust; brand character should represent gay also for Meika; nobody will sign up since looks very AI/AI-generated slop.</p>
+<p>Redesign v2 brief sent and built 2026-12-13:</p>
+<ul><li>Remove giant toggle, small professional Tonight/Date segmented control.</li><li>Photography/product lead, characters support. Editorial photography gay men London, Ren nightlife, Meika date warmth, diverse, tasteful clothed, labelled fictional/sample, never real members. Anime faces demoted to small avatar marks or abstract poison droplet + ring.</li><li>Meika represents queer community: Ren gay AI hookupmaker, Meika queer AI matchmaker, AI disclosed, built for gay/bi men, safety/discretion first.</li><li>Switching animation moment: whole-page theme morph, Ren black/acid-green nightlife sharper/faster vs Meika warm cream/deep plum rose/gold editorial slower, headline animates, sample flips, pricing/comparison update in place, respect reduced-motion.</li><li>Trust above fold: verified profiles, safety free, discreet notifications, area never exact distance, nothing sent without approval, London founding cohort, honest waitlist.</li><li>Fix header offset, stale waitlist persona, distinct portraits, validation clearing, comparison density, legal/contact draft status.</li></ul>
+<p>Builder report for redesign v2 claimed: anime gone, editorial photos Soho night/dinner labelled illustrative not members, droplet-in-ring mark, switch 262x42px, themes Ren black/acid-green condensed quick vs Meika deep plum/rose-gold serif slower, theme wash circle from switch, headline word by word, trust panel above fold, gay/queer copy, Lovable badge hidden, 34 checks passed phone/desktop, Meika grid zero, prices Ren £9.99/£14.99/£12/£24.99 and Meika £49/£12, comparisons correct, waitlist success follows switch. Builder caveats: Safari/real phones not checked, slow connection fallback font pushes trust panel below fold momentarily, waitlist saves nothing, photos generated need consented stock/shoot, &quot;by people who know the scene&quot; needs Rudi confirm true, founder note/contact/legal/product screenshots not built, phone switch at top plus switch links down page not top bar.</p>
+<p>Independent live mobile test, 402x812, 2026-12-13 09:44-09:48 GMT, fake emails only. This overrides builder claims where they conflict:</p>
+<ul><li>Ren default fresh load/reload. Switch compact professional segmented pill about 348x42px, Tonight · Ren / Date · Meika. No Lovable badge.</li><li>FAIL photo: underlying asset editorial photoreal two men laughing London bar, not anime, but on-page crop shows only black band, faces cropped out, label floating on black, load/reload/waiting, both modes.</li><li>Ren eyebrow YOUR GAY AI HOOKUPMAKER. Headline Stop scrolling the grid. Get introduced tonight. Subcopy explains swipes, around/up for same thing, up to three mutual introductions. CTAs Meet Ren, Join waitlist.</li><li>Trust panel above fold: Built for gay and bi men / Verified profiles only / Safety is free / Discreet notifications / Your area, never a distance / Nothing sent without your OK. Then London founding cohort. Waitlist preview nothing saved yet.</li><li>Switch animation exists: thumb slides, colour/type morph, photo crossfade, scroll preserved mid-page. Ren near-black green lime condensed; Meika deep plum/burgundy peach/cream serif italic softer. Different moods same skeleton.</li><li>Meika eyebrow YOUR QUEER AI MATCHMAKER. Headline Dating, handled with care. CTAs Meet Meika / Join waitlist.</li><li>State quirks: switching resets sample intro, pricing tab, comparison tab; FAQ/waitlist carry; Ren success re-renders as You picked Meika after switching, misleading.</li><li>Meika grid audit zero. Problem cards endless swiping/profile fatigue/ghosting/paywalled visibility.</li><li>Ren comparison Grindr Edge/Sniffies/SCRUFF. Meika comparison Bumble/Hinge/Tinder. Five rows, phone shows three plus show all.</li><li>Ren pricing £9.99 night pass, Fri/Sat £14.99, £12 per introduction, £24.99 bundle. Meika pricing in independent test £14.99/month retainer, £12 per introduction. Conflict with builder £49 claim. Resolve.</li><li>Sample intros distinct portraits labelled fictional: Ren Rafael 27 Dalston, Dev 31, Marcus 29. Meika Jonah 34, Callum 31, Jun 33. Why him Ren type/roles/hosting/window, Meika values/intent/lifestyle/pace. Some faces top-cropped Callum/Jun.</li><li>Swipe demo works drag/buttons 1 to 3, result taste noted, but all three style portraits black/empty and same cards reused both modes.</li><li>FAQ persona-specific works. Waitlist validation good, fake submissions succeed persona-correct, but preview only not saved/no email. Success mirrors duplicate forms. Start again retains fields.</li><li>Sticky header/bottom bar professional, hides near form/footer.</li><li>Verdict: themes differentiate, copy less slop, but black hero/swipe and waitlist saves nothing means Grindr casual user taps Meet Ren, probably does not leave email.</li></ul>
+<p>A fix pass for black images/pricing/state was prepared but Rudi declined the Lovable approval prompt because current Lovable account credit is low. Do not assume fix was sent. Next Muse should send fix from account with credit after Rudi approves.</p>
+<h2 id="sec-7-immediate-next-steps-for-other-muse">Immediate next steps for other Muse</h2>
+<ol><li>Confirm Lovable access to landing project 4b724f2d-c2f0-4947-82dc-aa1bc70a87bf and Wingman project 66fb4634-fab0-4f5e-9ab3-f6668a1a10e7. If no access, ask Rudi to share/invite/transfer/remix. Do not recreate silently.</li><li>Fix black hero and swipe images first. Crop/object-position/aspect mobile/desktop both modes, faces visible immediately, no black band, fallback background/caption, distinct swipe portraits per mode, fix top-cropped sample faces. Verify rendered screenshots 390/402px and desktop fresh load/reload both modes. Asset existence is not verification.</li><li>Resolve Meika retainer price conflict £49 vs £19 vs £14.99. Ask Rudi or use £49 founding test consistently in pricing/FAQ/comparison until he decides.</li><li>Fix waitlist success persona re-render, preserve sample/pricing/comparison state on switch where sensible, reduce repeated preview copy while honest.</li><li>Connect real waitlist storage with confirmation, launch window/cohort plan, contact email, final privacy/terms, founder note, product screenshots. Only claim saved after backend verified.</li><li>Replace generated photos/portraits with consented stock or commissioned shoot before launch. Keep illustrative/fictional labels until then.</li><li>Confirm with Rudi whether &quot;by people who know the scene&quot; is true. Do not publish false team claims.</li><li>Re-test live mobile/desktop both modes: compact switch, theme morph animation, scroll preserved, images visible, grid audit Meika zero, comparison/pricing, swipe, FAQ, waitlist, sticky bars, no badge, no overlap.</li><li>Judge conversion honestly: would Grindr casual user leave email? Report remaining slop/trust gaps plainly.</li><li>After landing trust fixes, concierge validation 30-50 London users before more product code. Landing experiment measures: persona selection share, price frame clicks, waitlist conversion, then payment/reply/meet/repeat in concierge.</li></ol>
+<h2 id="sec-8-prompt-to-paste-to-other-muse">Prompt to paste to other Muse</h2>
+<p>Continue Meika/Ren landing work from GitHub handoff in rudiranshiin/agent-paperwork. Read the handoff first. Check Lovable access to landing project 4b724f2d-c2f0-4947-82dc-aa1bc70a87bf and Wingman project 66fb4634-fab0-4f5e-9ab3-f6668a1a10e7. Fix black hero/swipe image crops first, resolve Meika retainer price conflict, fix waitlist persona state, then live-test mobile/desktop both modes including Meika grid audit zero. Do not trust builder self-report; verify rendered page screenshots. Keep grid language only in Ren hookupmaker mode. Ask me before connecting real waitlist storage, changing final pricing, or publishing team/founder claims.</p>
+<h2 id="sec-9-local-files-in-original-muse-workspace">Local files in original Muse workspace</h2>
+<p>These may not exist in other Muse workspace. This handoff summarises them.</p>
+<ul><li>~/workspace/grindr-research/grindr-pain-points-extensions.md</li><li>~/workspace/grindr-research/proactive-ai-matching-prototype-brief.md</li><li>~/workspace/grindr-research/wingman-proper-app-spec.md</li><li>~/workspace/grindr-research/wingman-validation-test-script.md</li><li>~/workspace/grindr-research/wingman-v3-market-fit-redesign.md</li><li>~/workspace/grindr-research/matchmaker-competitor-pain-research.md</li><li>~/workspace/grindr-research/meika-competitor-ai-threats.md</li><li>~/workspace/grindr-research/meika-landing-page-brief.md</li><li>~/workspace/grindr-research/meika-hookupmaker-experiment.md</li><li>~/workspace/grindr-research/meika-dual-persona-pricing-experiment.md</li><li>~/workspace/grindr-research/meika-landing-redesign-v2.md</li><li>~/workspace/grindr-research/gay-sex-ai-agent-prototype-brief.md superseded coach framing</li></ul>
+<h2 id="sec-10-boundaries">Boundaries</h2>
+<ul><li>Personal MCP toolbox has no bank/wallet access. Never route financial-account work through it.</li><li>Save reports to GitHub via toolbox only when Rudi asks. This handoff was requested by Rudi on 2026-12-13 because Lovable credit low and he will switch account/Muse.</li><li>Use toolbox free tools first, Apify pay-per-event cost-capped selective.</li><li>Do not book tickets, charge payment, connect waitlist backend, publish legal/founder claims, or change final pricing without Rudi approval.</li><li>Verify prices, promos, competitor claims, availability live before external use.</li></ul>
+    </article>
+  </main>
+
+  
+  <script>
+    (function () {
+      if (window.mermaid) {
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'base',
+          themeVariables: {
+            primaryColor: '#fdf1ec',
+            primaryBorderColor: '#c44d26',
+            primaryTextColor: '#1a1917',
+            secondaryColor: '#eaf7f1',
+            tertiaryColor: '#eff6ff',
+            lineColor: '#625f58',
+            fontFamily: '-apple-system, BlinkMacSystemFont, Inter, sans-serif',
+          },
+          securityLevel: 'strict',
+        });
+        mermaid.run({ querySelector: '.mermaid' }).catch(function () {});
+      }
+      var dlBtn = document.getElementById('btn-download-html');
+      if (dlBtn) {
+        dlBtn.addEventListener('click', function () {
+          var blob = new Blob(['<!DOCTYPE html>\n' + document.documentElement.outerHTML], { type: 'text/html;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = "2026-12-13-2026-12-13-meika-ren-handoff-md.html";
+          a.click();
+          URL.revokeObjectURL(url);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
