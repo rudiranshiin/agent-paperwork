@@ -39,7 +39,9 @@
       "start": "2027-02-05",
       "status": "verified",
       "type": "festival-battle",
-      "prediction": null
+      "prediction": null,
+      "organizer": "Summer Dance Forever",
+      "organizer_instagram": null
     },
     {
       "benchmark_note": null,
@@ -69,7 +71,9 @@
       "start": "2027-02-11",
       "status": "verified",
       "type": "qualifier",
-      "prediction": null
+      "prediction": null,
+      "organizer": "Flavourama",
+      "organizer_instagram": "flavouramafestival"
     },
     {
       "benchmark_note": null,
@@ -93,7 +97,9 @@
       "start": "2027-03-13",
       "status": "verified",
       "type": "festival-battle",
-      "prediction": null
+      "prediction": null,
+      "organizer": "Juste Debout",
+      "organizer_instagram": null
     },
     {
       "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition ran 28 Jun–5 Jul 2026, 8 days, 30+ hours of workshops, €1,000 all-in on site.",
@@ -142,7 +148,9 @@
             "price_from": 1000
           }
         ]
-      }
+      },
+      "organizer": "Deep in House",
+      "organizer_instagram": "deep_in_house_camp"
     },
     {
       "benchmark_note": null,
@@ -177,7 +185,9 @@
         "price": null,
         "predicted_at": "2026-12-15",
         "history": []
-      }
+      },
+      "organizer": "Juste Debout",
+      "organizer_instagram": null
     },
     {
       "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition 19–22 Aug 2026 — full 4-day pass €180 launch / €250 later, day pass €60/€70, single class €25.",
@@ -226,7 +236,9 @@
             "price_from": 180
           }
         ]
-      }
+      },
+      "organizer": "House Music & Dance Festival",
+      "organizer_instagram": null
     },
     {
       "id": "sdf-summer-2027",
@@ -250,7 +262,9 @@
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
-      "prediction": null
+      "prediction": null,
+      "organizer": "Summer Dance Forever",
+      "organizer_instagram": null
     },
     {
       "id": "freestyle-lab-summer-camp-2027-week-1",
@@ -285,7 +299,9 @@
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
-      "prediction": null
+      "prediction": null,
+      "organizer": "Freestyle Lab",
+      "organizer_instagram": "freestyle.lab"
     },
     {
       "id": "freestyle-lab-summer-camp-2027-week-2",
@@ -320,7 +336,9 @@
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
-      "prediction": null
+      "prediction": null,
+      "organizer": "Freestyle Lab",
+      "organizer_instagram": "freestyle.lab"
     },
     {
       "id": "hyper-week-2027",
@@ -344,7 +362,9 @@
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
-      "prediction": null
+      "prediction": null,
+      "organizer": "Project Just Dance",
+      "organizer_instagram": "hyperweek_pjd"
     },
     {
       "id": "free-spirit-festival",
@@ -386,7 +406,9 @@
             "price_from": null
           }
         ]
-      }
+      },
+      "organizer": "Free Spirit Festival",
+      "organizer_instagram": "freespiritfestival"
     },
     {
       "id": "flavourama-world-finals-2027",
@@ -421,7 +443,9 @@
         "price": null,
         "predicted_at": "2026-12-15",
         "history": []
-      }
+      },
+      "organizer": "Flavourama",
+      "organizer_instagram": "flavouramafestival"
     },
     {
       "id": "fill-your-mind",
@@ -463,7 +487,9 @@
             "price_from": null
           }
         ]
-      }
+      },
+      "organizer": "Fill Your Mind",
+      "organizer_instagram": "fillyourmindevent"
     },
     {
       "id": "porto-dance-sessions-house",
@@ -505,7 +531,9 @@
             "price_from": 10
           }
         ]
-      }
+      },
+      "organizer": "Porto Dance Sessions",
+      "organizer_instagram": "portodancesessions"
     },
     {
       "id": "random-circles",
@@ -547,7 +575,9 @@
             "price_from": null
           }
         ]
-      }
+      },
+      "organizer": "Random Circles",
+      "organizer_instagram": "randomcircles"
     },
     {
       "id": "feel-da-house",
@@ -589,7 +619,9 @@
             "price_from": null
           }
         ]
-      }
+      },
+      "organizer": "Feel Da House",
+      "organizer_instagram": "feel.da.house"
     },
     {
       "id": "my-house-dance-camp",
@@ -638,7 +670,9 @@
             "price_from": 950
           }
         ]
-      }
+      },
+      "organizer": "My House Dance Camp",
+      "organizer_instagram": "myhousedancecamp"
     },
     {
       "id": "ambassadeur-dance-camp-house",
@@ -687,7 +721,9 @@
             "price_from": 870
           }
         ]
-      }
+      },
+      "organizer": "Ambassadeur Dance Camp",
+      "organizer_instagram": "ambassadeur.dance.camp"
     },
     {
       "id": "sdk-europe",
@@ -722,11 +758,13 @@
         "price": null,
         "predicted_at": "2026-12-15",
         "history": []
-      }
+      },
+      "organizer": "SDK Europe",
+      "organizer_instagram": "sdkeurope_official"
     }
   ],
   "feed": "house-form-events",
-  "generated_at": "2026-12-15T20:46:24Z",
+  "generated_at": "2026-12-15T20:57:57Z",
   "rules": [
     "Nothing publishes without a source_url and last_verified date.",
     "TBA stays TBA: start/end and price.from are null until confirmed.",

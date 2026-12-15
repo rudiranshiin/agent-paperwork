@@ -52,6 +52,9 @@ budget filters, and always show `source_url` + `last_verified` on the card.
   labelled as a benchmark in the UI, never shown as a current price.
 - `id` is stable across refreshes, so saved events and watchlists survive
   updates.
+- Every event carries `organizer` (display name, powers the Organiser
+  filter) and `organizer_instagram` (handle without @, or null when not
+  verified — never guessed).
 - Event types are never lumped together: residential camps, festivals/
   battles, qualifiers, prelims, intensives, workshops, and jams are distinct.
 - `prediction` (feed v2) estimates a TBA event's likely date window and

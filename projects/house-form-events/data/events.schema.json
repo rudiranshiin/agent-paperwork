@@ -126,6 +126,17 @@
         },
         "prediction": {
           "$ref": "#/$defs/prediction"
+        },
+        "organizer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "organizer_instagram": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9._]+$"
         }
       },
       "required": [
@@ -143,7 +154,9 @@
         "source_url",
         "last_verified",
         "status",
-        "prediction"
+        "prediction",
+        "organizer",
+        "organizer_instagram"
       ],
       "type": "object"
     },
