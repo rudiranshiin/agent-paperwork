@@ -7,7 +7,7 @@ No manual updating on the site, ever.
 
 ## Layout
 - `data/events.json` — the published feed: verified events only, each with
-  `source_url` and `last_verified`. Currently 7 Europe/UK starter listings,
+  `source_url` and `last_verified`. Currently 19 Europe/UK records (verified + watching),
   last verified 2026-12-15; worldwide expansion pending.
 - `data/events.schema.json` — the contract every refresh must pass before
   publishing.
@@ -54,3 +54,9 @@ budget filters, and always show `source_url` + `last_verified` on the card.
   updates.
 - Event types are never lumped together: residential camps, festivals/
   battles, qualifiers, prelims, intensives, workshops, and jams are distinct.
+- `prediction` (feed v2) estimates a TBA event's likely date window and
+  price range from historical editions and organiser signals. It is always
+  rendered labelled "Predicted" with its basis and confidence, never fills
+  `start`/`end` or `price.from`, never enables calendar export, and is
+  replaced by confirmed data on announcement. Prediction accuracy is
+  scored in the refresh report when the real announcement lands.
