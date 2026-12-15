@@ -18,6 +18,27 @@ event data by hand.
 - Schema: `data/events.schema.json` · Watchlist: `data/sources.json`
 - Reports: `reports/` (dated refresh/expansion/backfill reports)
 
+## Source of truth (SOT)
+
+Yes — this document is the operating SOT for updating `data/events.json`.
+Any scout run (manual or scheduled) must read it first, together with
+`data/events.schema.json` (shape/required fields) and `data/sources.json`
+(what to check, cadence, trust tier). Division of authority:
+
+- **This doc** = the rules: trust tiers, publish gate, prediction method,
+  consumer contract, what must never be guessed.
+- **`events.schema.json`** = the enforceable shape; validate before every push.
+- **`sources.json`** = the watchlist; adding a source/region happens there.
+- **Official organiser pages** = the facts; the doc never overrides a Tier 1
+  source, and no fact enters the feed without `source_url` + `last_verified`.
+- **`reports/`** = the audit trail; every refresh writes a dated report.
+- **PDF** = a designed snapshot generated from this doc, never edited directly.
+
+If a situation is not covered here, the scout does not improvise: the find
+goes to `inbox/` and the rule is added to this doc in the same commit that
+resolves it. If this doc and the schema/README ever disagree, fix the
+disagreement in that commit — do not leave two versions of the truth.
+
 ## Principles
 
 1. Don't scrape the whole internet — keep a watchlist, check only what changed.
@@ -130,6 +151,43 @@ Rules:
   of September 3/3 → 24–26 Sep 2027, high. Deep in House → late Jun–early
   Jul 2027, €1,000–€1,100, medium.
 
+### Prediction algorithm (step by step)
+
+1. **Collect history** — up to 3 previous editions (currently 2024, 2025,
+   2026), each with exact start/end dates and, where comparable, the
+   entry-level price, plus a `source_url` per edition. Record editions that
+   did not happen (hiatus/cancellation) — absence is data.
+2. **Find the anchor** — most events anchor to a weekday pattern, not a
+   calendar date: "first Saturday of September", "last Friday of September",
+   "Sunday-start week in mid-September", "18-23 April every year". Test the
+   anchor against all editions; count how many fit.
+3. **Measure drift** — if editions slide (e.g. Juste Debout London:
+   16 Feb 2025 -> 28 Feb 2026, drifting later), project the drift direction
+   and widen the window instead of pretending precision.
+4. **Set the window** — `window_start`/`window_end` must comfortably contain
+   the anchored projection plus observed drift. Tight pattern = narrow window;
+   scattered editions = wide window or no prediction.
+5. **Price range** — only from a comparable tier across editions: apply the
+   observed annual growth rate to the latest price for the high end, latest
+   price (or growth-adjusted floor) for the low end. Non-comparable tiers
+   (spectator vs full pass) mean no price prediction.
+6. **Confidence** — high: anchor fits 3/3 editions or organiser signal
+   confirms it. Medium: consistent season, 2 editions, or moderate drift.
+   Low: scattered dates, format/city changes, single edition. Format or
+   season change with no stable pattern = withdraw the prediction entirely.
+7. **Write the basis** — one plain sentence a dancer can audit, naming the
+   pattern and editions (e.g. "Finals on first Saturday of September in
+   2024, 2025 and 2026"). No basis, no prediction.
+8. **Score on announcement** — when official dates/price land, the refresh
+   report records hit/miss (inside window? inside range?) before replacing
+   the prediction with confirmed fields. Misses tighten future windows.
+
+Worked example — Flavourama World Finals: finals Sat 7 Sep 2024,
+Sat 6 Sep 2025, Sat 5 Sep 2026 = first Saturday of September, 3/3.
+Projection: Sat 4 Sep 2027, window 2-5 Sep, confidence high. Price history
+supports €30-33. Contrast Fill Your Mind (Sep 2026 vs Oct 2025, no anchor):
+window widened to Sep-Oct, confidence low.
+
 History coverage after backfill: 2024 exact dates 5/12 (+2 confirmed not held),
 2025 11/12, 2026 12/12. Each `history` entry carries its `source_url`.
 
@@ -181,5 +239,7 @@ prices, dates, handles, or line-ups.
 ## Changelog
 
 - 2026-12-15 v1 — design doc (PDF) published.
+- 2026-12-15 v2.1 — doc declared operating SOT for events.json updates;
+  prediction algorithm written step by step.
 - 2026-12-15 v2 — feed live (19 records), predictions + 3-year history,
   organiser fields, Lovable board live; this Markdown becomes canonical in-repo.

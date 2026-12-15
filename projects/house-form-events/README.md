@@ -7,7 +7,9 @@ No manual updating on the site, ever.
 
 **Design doc:** [docs/scout-agent-and-community-radar.md](docs/scout-agent-and-community-radar.md)
 — how the scout, radar, predictions and consumers work, end to end. It is the
-canonical living version; update it in the same commit as any system change.
+canonical living version and the **operating SOT** for updating `events.json`
+(read it + schema + sources before every scout run); update it in the same
+commit as any system change.
 
 ## Layout
 - `data/events.json` — the published feed: verified events only, each with
