@@ -62,4 +62,8 @@ budget filters, and always show `source_url` + `last_verified` on the card.
   rendered labelled "Predicted" with its basis and confidence, never fills
   `start`/`end` or `price.from`, never enables calendar export, and is
   replaced by confirmed data on announcement. Prediction accuracy is
-  scored in the refresh report when the real announcement lands.
+  scored in the refresh report when the real announcement lands. Predictions
+  rest on up to three editions of history (2024–2026 backfilled 2026-12-15):
+  weekday anchoring and drift set the date window, observed annual price
+  growth sets the range, and high confidence requires a tight multi-edition
+  pattern or an organiser signal. Each history entry carries its source.

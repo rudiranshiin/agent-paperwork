@@ -129,7 +129,7 @@
           "window_end": "2027-07-11",
           "label": "Predicted: late Jun – early Jul 2027",
           "confidence": "medium",
-          "basis": "2026 edition ran 28 Jun–5 Jul; annual residential summer camp. One edition of history, so the window is wide."
+          "basis": "2026 (6th ed.) ran 28 Jun–5 Jul; 2025 (5th ed.) was running 1 Jul and recapped 6–8 Jul, so also ended early July. Exact 2024/2025 dates not verified, window stays wide."
         },
         "price": {
           "low": 1000,
@@ -137,15 +137,23 @@
           "currency": "EUR",
           "label": "Predicted: €1,000–€1,100",
           "confidence": "medium",
-          "basis": "2026 full package €1,000; +0–10% typical annual rise."
+          "basis": "Only verified price is 2026 full package €1,000; +0–10%."
         },
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2025,
+            "start": null,
+            "end": null,
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DLxqdmysTP_/"
+          },
+          {
             "edition": 2026,
             "start": "2026-06-28",
             "end": "2026-07-05",
-            "price_from": 1000
+            "price_from": 1000,
+            "source_url": "https://www.deepinhouse.eu/"
           }
         ]
       },
@@ -180,11 +188,33 @@
           "window_end": "2027-03-12",
           "label": "Predicted: early Mar 2027, before the Paris final",
           "confidence": "medium",
-          "basis": "Must precede the Paris final 13–14 Mar 2027; aggregator signal lists 7 Mar 2027 (unverified officially)."
+          "basis": "No London prelim 2020–2024 (returned 2025 after 5 years): 16 Feb 2025, 28 Feb 2026, drifting later; aggregator signal 7 Mar 2027, before Paris final 13–14 Mar."
         },
-        "price": null,
+        "price": {
+          "low": 25,
+          "high": 31,
+          "currency": "GBP",
+          "label": "Predicted: £25–£31",
+          "confidence": "low",
+          "basis": "Advance event ticket £20 (2025) → £25 (2026), +25% once; range = flat to repeat growth."
+        },
         "predicted_at": "2026-12-15",
-        "history": []
+        "history": [
+          {
+            "edition": 2025,
+            "start": "2025-02-16",
+            "end": "2025-02-16",
+            "price_from": 20,
+            "source_url": "https://www.tickettailor.com/events/jduk/1488860"
+          },
+          {
+            "edition": 2026,
+            "start": "2026-02-28",
+            "end": "2026-02-28",
+            "price_from": 25,
+            "source_url": "https://www.tickettailor.com/events/jduk/2089297"
+          }
+        ]
       },
       "organizer": "Juste Debout",
       "organizer_instagram": null
@@ -213,11 +243,11 @@
       "type": "festival-battle",
       "prediction": {
         "dates": {
-          "window_start": "2027-08-18",
+          "window_start": "2027-08-16",
           "window_end": "2027-08-29",
           "label": "Predicted: mid–late Aug 2027",
           "confidence": "medium",
-          "basis": "2026 edition ran 19–22 Aug. Note: an aggregator also lists a possible Winter Edition 8–13 Feb 2027, unverified officially."
+          "basis": "2024: 26–28 Aug (Athis-Mons), 2025: 25–27 Aug (Paris), 2026: 19–22 Aug (Athis-Mons) — always late August, city moves, 2026 started earlier as it grew to 4 days."
         },
         "price": {
           "low": 180,
@@ -225,15 +255,30 @@
           "currency": "EUR",
           "label": "Predicted: €180–€275 full pass",
           "confidence": "low",
-          "basis": "2026 full 4-day pass €180 launch / €250 later; +0–10%."
+          "basis": "Full pass €200 (2025); 2026 €180 launch / €250 late. No clean growth trend; range spans launch-to-late tiers +10%."
         },
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2024,
+            "start": "2024-08-26",
+            "end": "2024-08-28",
+            "price_from": null,
+            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/371573-u-house-music-dance-festival-2024-summer-2024-house-dance-camp-in-paris-stage-de-danse-du-26-aout-au-28-aout-2024"
+          },
+          {
+            "edition": 2025,
+            "start": "2025-08-25",
+            "end": "2025-08-27",
+            "price_from": 200,
+            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/516114-u-house-music-dance-festival-2025-summer-edition-paris-house-dance-camp-dates-august-2527-2025-du-25-au-27-aout-2025"
+          },
+          {
             "edition": 2026,
             "start": "2026-08-19",
             "end": "2026-08-22",
-            "price_from": 180
+            "price_from": 180,
+            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/626512-u-house-music-dance-festival-2026-hip-hop-house-dance-summer-week-paris"
           }
         ]
       },
@@ -390,20 +435,35 @@
       "benchmark_note": "Benchmark only (past edition): 20–26 Jul 2026 at Tanzhaus NRW, Spirit of House 1vs1/2vs2.",
       "prediction": {
         "dates": {
-          "window_start": "2027-07-19",
-          "window_end": "2027-08-01",
-          "label": "Predicted: late Jul 2027",
+          "window_start": "2027-07-18",
+          "window_end": "2027-07-26",
+          "label": "Predicted: 19–25 Jul 2027 (Mon–Sun)",
           "confidence": "medium",
-          "basis": "2026 edition ran 20–26 Jul; annual summer festival."
+          "basis": "No 2024 edition (hiatus, returned 2025). 2025: Mon 21–Sun 27 Jul, 2026: Mon 20–Sun 26 Jul — Monday-start week in late July; 2027 equivalent is 19–25 Jul."
         },
-        "price": null,
+        "price": {
+          "low": 380,
+          "high": 440,
+          "currency": "EUR",
+          "label": "Predicted: €380–€440 Pro Card",
+          "confidence": "medium",
+          "basis": "Pro Card (15 workshops) €330 (2025) → €380 (2026), +15%; range = flat to repeat growth."
+        },
         "predicted_at": "2026-12-15",
         "history": [
+          {
+            "edition": 2025,
+            "start": "2025-07-21",
+            "end": "2025-07-27",
+            "price_from": 330,
+            "source_url": "https://www.choomza.com/event/Free-Spirit-Festival-2025"
+          },
           {
             "edition": 2026,
             "start": "2026-07-20",
             "end": "2026-07-26",
-            "price_from": null
+            "price_from": 380,
+            "source_url": "https://www.free-spirit-festival.com/"
           }
         ]
       },
@@ -434,15 +494,44 @@
       "benchmark_note": null,
       "prediction": {
         "dates": {
-          "window_start": "2027-09-01",
-          "window_end": "2027-09-30",
-          "label": "Predicted: September 2027",
-          "confidence": "medium",
-          "basis": "Organiser announces September 2027; an unverified social signal suggests 11 Sep 2027."
+          "window_start": "2027-09-02",
+          "window_end": "2027-09-05",
+          "label": "Predicted: early Sep 2027, finals Sat 4 Sep",
+          "confidence": "high",
+          "basis": "Finals night was the first Saturday of September three years running: 7 Sep 2024, 6 Sep 2025, 5 Sep 2026 → 4 Sep 2027. Core festival Thu–Sun in 2025/2026."
         },
-        "price": null,
+        "price": {
+          "low": 30,
+          "high": 33,
+          "currency": "EUR",
+          "label": "Predicted: €30–€33 finals presale",
+          "confidence": "medium",
+          "basis": "Only verified finals price is 2026 presale €30 (box office €35); +0–10%."
+        },
         "predicted_at": "2026-12-15",
-        "history": []
+        "history": [
+          {
+            "edition": 2024,
+            "start": "2024-09-01",
+            "end": "2024-09-08",
+            "price_from": null,
+            "source_url": "https://and8.dance/en/e/4652"
+          },
+          {
+            "edition": 2025,
+            "start": "2025-09-04",
+            "end": "2025-09-07",
+            "price_from": null,
+            "source_url": "https://and8.dance/en/e/5015"
+          },
+          {
+            "edition": 2026,
+            "start": "2026-09-03",
+            "end": "2026-09-06",
+            "price_from": 30,
+            "source_url": "https://flavouramabattle.com/tickets-2026/"
+          }
+        ]
       },
       "organizer": "Flavourama",
       "organizer_instagram": "flavouramafestival"
@@ -472,19 +561,34 @@
       "prediction": {
         "dates": {
           "window_start": "2027-09-17",
-          "window_end": "2027-09-26",
-          "label": "Predicted: mid–late Sep 2027",
+          "window_end": "2027-10-24",
+          "label": "Predicted: Sep–Oct 2027",
           "confidence": "low",
-          "basis": "2026 edition ran 18–19 Sep; one edition of history."
+          "basis": "2025 (4th ed.): 24–26 Oct; 2026 (5th ed.): 18–19 Sep — moved five weeks earlier and shortened. 2024 unverified. No stable pattern yet, window widened."
         },
-        "price": null,
+        "price": {
+          "low": 80,
+          "high": 95,
+          "currency": "EUR",
+          "label": "Predicted: €80–€95 full pass",
+          "confidence": "low",
+          "basis": "Regular full pass ~€75 (2025) → €80 early/€90 later (2026); early-bird tiers not comparable (€45 in 2025)."
+        },
         "predicted_at": "2026-12-15",
         "history": [
+          {
+            "edition": 2025,
+            "start": "2025-10-24",
+            "end": "2025-10-26",
+            "price_from": 75,
+            "source_url": "https://www.instagram.com/reel/DMIqNPgNp_O/"
+          },
           {
             "edition": 2026,
             "start": "2026-09-18",
             "end": "2026-09-19",
-            "price_from": null
+            "price_from": 80,
+            "source_url": "https://www.out.be/fr/evenements/216875_fill-your-mind.html"
           }
         ]
       },
@@ -516,19 +620,34 @@
       "prediction": {
         "dates": {
           "window_start": "2027-09-24",
-          "window_end": "2027-10-03",
-          "label": "Predicted: late Sep 2027",
-          "confidence": "low",
-          "basis": "2026 House Edition ran 25–27 Sep; one edition of history."
+          "window_end": "2027-09-26",
+          "label": "Predicted: last weekend of Sep 2027 (24–26 Sep)",
+          "confidence": "high",
+          "basis": "Intensive House Dance Weekend started the last Friday of September three years running: 27 Sep 2024, 26 Sep 2025, 25 Sep 2026 → Fri 24 Sep 2027."
         },
         "price": null,
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2024,
+            "start": "2024-09-27",
+            "end": "2024-09-29",
+            "price_from": 5,
+            "source_url": "https://www.portodancesessions.com/events/intensive-house-dance-weekend-2024"
+          },
+          {
+            "edition": 2025,
+            "start": "2025-09-26",
+            "end": "2025-09-28",
+            "price_from": null,
+            "source_url": "https://www.portodancesessions.com/events/intensive-house-dance-weekend25"
+          },
+          {
             "edition": 2026,
             "start": "2026-09-25",
             "end": "2026-09-27",
-            "price_from": 10
+            "price_from": 10,
+            "source_url": "https://www.portodancesessions.com/events"
           }
         ]
       },
@@ -563,16 +682,31 @@
           "window_end": "2027-09-05",
           "label": "Predicted: 2–5 Sep 2027 (organiser save-the-date)",
           "confidence": "high",
-          "basis": "Organiser save-the-date on social channels; 2026 edition ran 3–6 Sep. Awaiting official-site confirmation."
+          "basis": "Thu–Sun festival starting late Aug/early Sep: 29 Aug 2024, 28 Aug 2025, 3 Sep 2026; organiser save-the-date 2–5 Sep 2027 (Thu–Sun) fits the pattern exactly."
         },
         "price": null,
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2024,
+            "start": "2024-08-29",
+            "end": "2024-09-01",
+            "price_from": 20,
+            "source_url": "https://tanzplattformrheinmain.de/en/watch-dance/shows/random-circles-24/"
+          },
+          {
+            "edition": 2025,
+            "start": "2025-08-28",
+            "end": "2025-08-31",
+            "price_from": null,
+            "source_url": "https://www.choomza.com/event/Random-Cirlces-2025"
+          },
+          {
             "edition": 2026,
             "start": "2026-09-03",
             "end": "2026-09-06",
-            "price_from": null
+            "price_from": null,
+            "source_url": "https://and8.dance/e/5558"
           }
         ]
       },
@@ -602,21 +736,23 @@
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 1–2 May 2026 house intensive + battle; price unknown.",
       "prediction": {
-        "dates": {
-          "window_start": "2027-04-30",
-          "window_end": "2027-05-09",
-          "label": "Predicted: late Apr – early May 2027",
-          "confidence": "low",
-          "basis": "2026 edition ran 1–2 May; one edition of history."
-        },
+        "dates": null,
         "price": null,
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2025,
+            "start": "2025-12-20",
+            "end": "2025-12-20",
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DRz-9FTDOg_/"
+          },
+          {
             "edition": 2026,
             "start": "2026-05-01",
             "end": "2026-05-02",
-            "price_from": null
+            "price_from": null,
+            "source_url": "http://sway-dance.com/event/10-Hours-House-Intensive-Battle"
           }
         ]
       },
@@ -647,11 +783,11 @@
       "benchmark_note": "Benchmark only (past edition): 20–26 Sep 2026, €950 full-board, camp was full. 100% house residential camp.",
       "prediction": {
         "dates": {
-          "window_start": "2027-09-19",
-          "window_end": "2027-10-02",
-          "label": "Predicted: mid–late Sep 2027",
+          "window_start": "2027-09-12",
+          "window_end": "2027-09-26",
+          "label": "Predicted: mid–late Sep 2027, Sunday start",
           "confidence": "medium",
-          "basis": "2026 edition ran 20–26 Sep; annual residential camp."
+          "basis": "2025: Sun 14–Sat 20 Sep; 2026: Sun 20–Sat 26 Sep — Sunday-start week in September, drifted a week later. 2024 held in September (Annecy) but exact dates unverified."
         },
         "price": {
           "low": 950,
@@ -659,15 +795,23 @@
           "currency": "EUR",
           "label": "Predicted: €950–€1,050 full-board",
           "confidence": "medium",
-          "basis": "2026 full-board €950; +0–10% typical annual rise."
+          "basis": "Only verified price is 2026 full-board €950; +0–10%."
         },
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2025,
+            "start": "2025-09-14",
+            "end": "2025-09-20",
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DH_lrWUAWM0/"
+          },
+          {
             "edition": 2026,
             "start": "2026-09-20",
             "end": "2026-09-26",
-            "price_from": 950
+            "price_from": 950,
+            "source_url": "https://www.myhousedancecamp.com/en/faq-en/"
           }
         ]
       },
@@ -698,11 +842,11 @@
       "benchmark_note": "Benchmark only (past edition): 18–23 Apr 2026, €870 pack / €600 under-18. Multi-style camp with a 100% House track.",
       "prediction": {
         "dates": {
-          "window_start": "2027-04-17",
-          "window_end": "2027-04-25",
-          "label": "Predicted: mid–late Apr 2027",
+          "window_start": "2027-04-16",
+          "window_end": "2027-04-23",
+          "label": "Predicted: around 18–23 Apr 2027",
           "confidence": "medium",
-          "basis": "2026 edition ran 18–23 Apr; annual spring camp."
+          "basis": "2025 and 2026 both ran exactly 18–23 April in Le Jura. 2024 dates unverified, so confidence stays medium despite the exact repeat."
         },
         "price": {
           "low": 870,
@@ -710,15 +854,23 @@
           "currency": "EUR",
           "label": "Predicted: €870–€960 pack",
           "confidence": "medium",
-          "basis": "2026 pack €870; +0–10% typical annual rise."
+          "basis": "Only verified price is 2026 complete pack €870; +0–10%."
         },
         "predicted_at": "2026-12-15",
         "history": [
           {
+            "edition": 2025,
+            "start": "2025-04-18",
+            "end": "2025-04-23",
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DHV8ukdSObn/"
+          },
+          {
             "edition": 2026,
             "start": "2026-04-18",
             "end": "2026-04-23",
-            "price_from": 870
+            "price_from": 870,
+            "source_url": "https://www.ecole-ambassadeurdesperance.fr/notre-dance-camp"
           }
         ]
       },
@@ -753,18 +905,47 @@
           "window_end": "2027-07-05",
           "label": "Predicted: 3–5 Jul 2027 (organiser-announced)",
           "confidence": "high",
-          "basis": "Announced on organiser Instagram 10 & 15 Dec 2026; awaiting official-site confirmation."
+          "basis": "Early-July Brno editions: 2–7 Jul 2024 (participant period; public 4–7 Jul), 3–6 Jul 2025, 2–5 Jul 2026; organiser-announced 3–5 Jul 2027 fits."
         },
-        "price": null,
+        "price": {
+          "low": 260,
+          "high": 286,
+          "currency": "EUR",
+          "label": "Predicted: €260–€286 dancer ticket (early wave)",
+          "confidence": "medium",
+          "basis": "2026 early-wave dancer ticket €260 (later €285/€330); 2025 venue fee 7,000 CZK not comparable. +0–10% on early wave."
+        },
         "predicted_at": "2026-12-15",
-        "history": []
+        "history": [
+          {
+            "edition": 2024,
+            "start": "2024-07-02",
+            "end": "2024-07-07",
+            "price_from": null,
+            "source_url": "https://www.sdkeurope.com/wp-content/uploads/2024/02/Consent-to-participation_SDK2024.pdf"
+          },
+          {
+            "edition": 2025,
+            "start": "2025-07-03",
+            "end": "2025-07-06",
+            "price_from": null,
+            "source_url": "https://novazbrojovka.cz/en/calendar-events/45"
+          },
+          {
+            "edition": 2026,
+            "start": "2026-07-02",
+            "end": "2026-07-05",
+            "price_from": 260,
+            "source_url": "https://www.instagram.com/p/DUGjmCwjddN/"
+          }
+        ]
       },
       "organizer": "SDK Europe",
       "organizer_instagram": "sdkeurope_official"
     }
   ],
   "feed": "house-form-events",
-  "generated_at": "2026-12-15T20:57:57Z",
+  "generated_at": "2026-12-15T21:03:04Z",
   "rules": [
     "Nothing publishes without a source_url and last_verified date.",
     "TBA stays TBA: start/end and price.from are null until confirmed.",

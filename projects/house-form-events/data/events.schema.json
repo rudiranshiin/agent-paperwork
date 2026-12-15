@@ -275,6 +275,13 @@
                   "null"
                 ],
                 "minimum": 0
+              },
+              "source_url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
               }
             },
             "required": [
