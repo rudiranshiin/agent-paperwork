@@ -36,12 +36,13 @@
       "scope": "international",
       "source_label": "Summer Dance Forever official FAQ (dates); Cyphly listing (prices)",
       "source_url": "https://www.summerdanceforever.com/info/faq",
+      "official_website": "https://www.summerdanceforever.com",
       "start": "2027-02-05",
       "status": "verified",
       "type": "festival-battle",
       "prediction": null,
       "organizer": "Summer Dance Forever",
-      "organizer_instagram": null
+      "organizer_instagram": "summerdanceforever"
     },
     {
       "benchmark_note": null,
@@ -68,6 +69,7 @@
       "scope": "international",
       "source_label": "Flavourama official site",
       "source_url": "https://flavouramabattle.com/",
+      "official_website": "https://flavouramabattle.com",
       "start": "2027-02-11",
       "status": "verified",
       "type": "qualifier",
@@ -94,12 +96,13 @@
       "scope": "international",
       "source_label": "Cyphly — Paris listings",
       "source_url": "https://cyphly.com/en/events/city/paris",
+      "official_website": null,
       "start": "2027-03-13",
       "status": "verified",
       "type": "festival-battle",
       "prediction": null,
       "organizer": "Juste Debout",
-      "organizer_instagram": null
+      "organizer_instagram": "justedebout_officiel"
     },
     {
       "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition ran 28 Jun–5 Jul 2026, 8 days, 30+ hours of workshops, €1,000 all-in on site.",
@@ -120,6 +123,7 @@
       "scope": "international",
       "source_label": "Deep in House official site",
       "source_url": "https://www.deepinhouse.eu/",
+      "official_website": "https://www.deepinhouse.eu",
       "start": null,
       "status": "verified",
       "type": "residential-camp",
@@ -179,6 +183,7 @@
       "scope": "international",
       "source_label": "Cyphly — London listings",
       "source_url": "https://cyphly.com/en/events/city/london",
+      "official_website": null,
       "start": null,
       "status": "verified",
       "type": "prelim",
@@ -217,7 +222,7 @@
         ]
       },
       "organizer": "Juste Debout",
-      "organizer_instagram": null
+      "organizer_instagram": "justedebout_officiel"
     },
     {
       "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition 19–22 Aug 2026 — full 4-day pass €180 launch / €250 later, day pass €60/€70, single class €25.",
@@ -238,6 +243,7 @@
       "scope": "international",
       "source_label": "Cyphly — Paris area listings",
       "source_url": "https://cyphly.com/en/events/city/paris",
+      "official_website": null,
       "start": null,
       "status": "verified",
       "type": "festival-battle",
@@ -283,7 +289,7 @@
         ]
       },
       "organizer": "House Music & Dance Festival",
-      "organizer_instagram": null
+      "organizer_instagram": "housemusicanddancefestival"
     },
     {
       "id": "sdf-summer-2027",
@@ -304,12 +310,13 @@
       "registration": "Dates announced on official FAQ; programme and prices TBA",
       "source_label": "Summer Dance Forever official FAQ",
       "source_url": "https://www.summerdanceforever.com/info/faq",
+      "official_website": "https://www.summerdanceforever.com",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
       "prediction": null,
       "organizer": "Summer Dance Forever",
-      "organizer_instagram": null
+      "organizer_instagram": "summerdanceforever"
     },
     {
       "id": "freestyle-lab-summer-camp-2027-week-1",
@@ -341,6 +348,7 @@
       "registration": "Open via official camps page; 50 places/week. Multi-style camp with recurring house faculty; 2027 house coaches TBA.",
       "source_label": "Freestyle Lab official camps page",
       "source_url": "https://freestylelab.be/summercamps/",
+      "official_website": "https://freestylelab.be",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
@@ -378,6 +386,7 @@
       "registration": "Open via official camps page; 50 places/week. Multi-style camp with recurring house faculty; 2027 house coaches TBA.",
       "source_label": "Freestyle Lab official camps page",
       "source_url": "https://freestylelab.be/summercamps/",
+      "official_website": "https://freestylelab.be",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
@@ -404,6 +413,7 @@
       "registration": "Not yet open — stay tuned (official site). Multi-style camp with recurring house faculty; 2027 house coaches TBA.",
       "source_label": "Project Just Dance official site",
       "source_url": "https://www.pjd.it/contact/",
+      "official_website": "https://www.pjd.it",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
@@ -430,6 +440,7 @@
       "registration": "2027 not announced yet — watching",
       "source_label": "Free Spirit Festival official site",
       "source_url": "https://www.free-spirit-festival.com/",
+      "official_website": "https://www.free-spirit-festival.com",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 20–26 Jul 2026 at Tanzhaus NRW, Spirit of House 1vs1/2vs2.",
@@ -489,6 +500,7 @@
       "registration": "Announced for September 2027; exact dates, price and registration TBA. Qualifier winners advance here.",
       "source_label": "Flavourama official site",
       "source_url": "https://flavouramabattle.com/",
+      "official_website": "https://flavouramabattle.com",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": null,
@@ -555,6 +567,7 @@
       "registration": "2027 not announced yet — watching",
       "source_label": "Out.be event listing",
       "source_url": "https://www.out.be/fr/evenements/216875_fill-your-mind.html",
+      "official_website": null,
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 18–19 Sep 2026, De Kriekelaar, Schaerbeek. House-specific intensive + battle.",
@@ -614,6 +627,7 @@
       "registration": "2027 not announced yet — watching",
       "source_label": "Porto Dance Sessions official site",
       "source_url": "https://www.portodancesessions.com/events",
+      "official_website": "https://www.portodancesessions.com",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 25–27 Sep 2026; battle spectator €10/€15/€20, 2v2 House entry €20/€22 (full-pass price unverified).",
@@ -673,6 +687,7 @@
       "registration": "Save-the-date 2–5 Sep 2027 on organiser social channels; official site/ticketing confirmation pending — watching",
       "source_label": "Random Circles official site",
       "source_url": "https://www.randomcircles.de/rc23",
+      "official_website": "https://www.randomcircles.de",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 3–6 Sep 2026, including 1vs1 House.",
@@ -732,6 +747,7 @@
       "registration": "2027 not announced yet — watching",
       "source_label": "Sway Dance event page",
       "source_url": "http://sway-dance.com/event/10-Hours-House-Intensive-Battle",
+      "official_website": null,
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 1–2 May 2026 house intensive + battle; price unknown.",
@@ -778,6 +794,7 @@
       "registration": "2027 not announced yet — watching",
       "source_label": "My House Dance Camp official site",
       "source_url": "https://www.myhousedancecamp.com/en/faq-en/",
+      "official_website": "https://www.myhousedancecamp.com",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 20–26 Sep 2026, €950 full-board, camp was full. 100% house residential camp.",
@@ -837,6 +854,7 @@
       "registration": "2027 not announced yet — watching",
       "source_label": "Ambassadeur official site",
       "source_url": "https://www.ecole-ambassadeurdesperance.fr/notre-dance-camp",
+      "official_website": "https://www.ecole-ambassadeurdesperance.fr",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Benchmark only (past edition): 18–23 Apr 2026, €870 pack / €600 under-18. Multi-style camp with a 100% House track.",
@@ -896,6 +914,7 @@
       "registration": "3–5 Jul 2027 announced on organiser Instagram; official site, price and registration TBA — watching",
       "source_label": "SDK Europe official site",
       "source_url": "https://www.sdkeurope.com/faq-2/",
+      "official_website": "https://www.sdkeurope.com",
       "last_verified": "2026-12-15",
       "status": "verified",
       "benchmark_note": "Multi-style camp/festival with House Show + 1vs1 House; House mentor Wesley (NL) announced for 2027.",

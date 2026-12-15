@@ -204,7 +204,10 @@ sorting and budget filters with prediction fallbacks (`window_start`,
 `price.low`) clearly marked predicted; month filter includes prediction-window
 overlaps; max-price includes predicted prices only behind a toggle (default
 off); always show source + last-verified; organiser filter derives from
-`organizer` with counts; Instagram link only when `organizer_instagram` is set.
+`organizer` with counts; Instagram link only when `organizer_instagram` is set. Show `official_website`
+and `@organizer_instagram` side by side (Website | Instagram) in the detail
+view; `official_website` is null until the organiser's own site is verified
+(it is not the same as `source_url`, which may be an aggregator/venue page).
 
 Implemented consumer: Lovable "House Form Event Board" (workspace-gated preview,
 not yet published; 35 tests passing). Next: publish it or port to
@@ -239,6 +242,8 @@ prices, dates, handles, or line-ups.
 ## Changelog
 
 - 2026-12-15 v1 — design doc (PDF) published.
+- 2026-12-15 v2.2 — Instagram handles completed 19/19 (SDF, Juste Debout,
+  HMDF verified); `official_website` field added for Website | Instagram display.
 - 2026-12-15 v2.1 — doc declared operating SOT for events.json updates;
   prediction algorithm written step by step.
 - 2026-12-15 v2 — feed live (19 records), predictions + 3-year history,

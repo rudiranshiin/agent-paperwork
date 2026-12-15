@@ -137,6 +137,14 @@
             "null"
           ],
           "pattern": "^[A-Za-z0-9._]+$"
+        },
+        "official_website": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "Organiser official website homepage, or null when unverified/none. Distinct from source_url (verification page, may be aggregator/venue). Render side by side with organizer_instagram."
         }
       },
       "required": [
