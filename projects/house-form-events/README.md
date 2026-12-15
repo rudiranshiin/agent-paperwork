@@ -5,6 +5,10 @@ verifies house dance events and updates `data/events.json`; the website
 (https://freestylehub.vercel.app/events) only fetches and renders it.
 No manual updating on the site, ever.
 
+**Design doc:** [docs/scout-agent-and-community-radar.md](docs/scout-agent-and-community-radar.md)
+— how the scout, radar, predictions and consumers work, end to end. It is the
+canonical living version; update it in the same commit as any system change.
+
 ## Layout
 - `data/events.json` — the published feed: verified events only, each with
   `source_url` and `last_verified`. Currently 19 Europe/UK records (verified + watching),
