@@ -1,0 +1,196 @@
+{
+  "coverage": "Europe/UK starter set — worldwide expansion pending",
+  "events": [
+    {
+      "benchmark_note": null,
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "dates_label": "5–7 Feb 2027",
+      "end": "2027-02-07",
+      "id": "sdf-weekender-2027",
+      "last_verified": "2026-12-15",
+      "name": "Summer Dance Forever Weekender 2027",
+      "price": {
+        "currency": "EUR",
+        "from": 25,
+        "summary": "from €25",
+        "tiers": [
+          {
+            "amount": 58,
+            "label": "Weekender Package",
+            "note": "Excludes workshops"
+          },
+          {
+            "amount": 27.5,
+            "label": "House Dance Forever (or Hiphop Forever)",
+            "note": "Single battle day"
+          },
+          {
+            "amount": 25,
+            "label": "Single workshop",
+            "note": "Per workshop"
+          }
+        ]
+      },
+      "registration": "Tickets listed on source",
+      "scope": "international",
+      "source_label": "Summer Dance Forever official FAQ (dates); Cyphly listing (prices)",
+      "source_url": "https://www.summerdanceforever.com/info/faq",
+      "start": "2027-02-05",
+      "status": "verified",
+      "type": "festival-battle"
+    },
+    {
+      "benchmark_note": null,
+      "city": "Vienna",
+      "country": "Austria",
+      "dates_label": "11–14 Feb 2027",
+      "end": "2027-02-14",
+      "id": "flavourama-qualifier-2027",
+      "last_verified": "2026-12-15",
+      "name": "Flavourama Europe Qualifier 2027",
+      "price": {
+        "currency": "EUR",
+        "from": 50,
+        "summary": "from €50",
+        "tiers": [
+          {
+            "amount": 50,
+            "label": "Tickets",
+            "note": "From"
+          }
+        ]
+      },
+      "registration": "Announced — check official site for registration",
+      "scope": "international",
+      "source_label": "Flavourama official site",
+      "source_url": "https://flavouramabattle.com/",
+      "start": "2027-02-11",
+      "status": "verified",
+      "type": "qualifier"
+    },
+    {
+      "benchmark_note": null,
+      "city": "Paris",
+      "country": "France",
+      "dates_label": "13–14 Mar 2027",
+      "end": "2027-03-14",
+      "id": "juste-debout-paris-2027",
+      "last_verified": "2026-12-15",
+      "name": "Juste Debout Paris 2027",
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "Price TBA",
+        "tiers": []
+      },
+      "registration": "Price to verify in the official app",
+      "scope": "international",
+      "source_label": "Cyphly — Paris listings",
+      "source_url": "https://cyphly.com/en/events/city/paris",
+      "start": "2027-03-13",
+      "status": "verified",
+      "type": "festival-battle"
+    },
+    {
+      "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition ran 28 Jun–5 Jul 2026, 8 days, 30+ hours of workshops, €1,000 all-in on site.",
+      "city": "Świeradów-Zdrój",
+      "country": "Poland",
+      "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "deep-in-house-camp",
+      "last_verified": "2026-12-15",
+      "name": "Deep in House Camp",
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
+        "tiers": []
+      },
+      "registration": "2027 not announced yet — watching",
+      "scope": "international",
+      "source_label": "Deep in House official site",
+      "source_url": "https://www.deepinhouse.eu/",
+      "start": null,
+      "status": "verified",
+      "type": "residential-camp"
+    },
+    {
+      "benchmark_note": null,
+      "city": "London",
+      "country": "UK",
+      "dates_label": "Date TBA (before the Paris final, 13–14 Mar 2027)",
+      "end": null,
+      "id": "juste-debout-london-prelims-2027",
+      "last_verified": "2026-12-15",
+      "name": "Juste Debout London Prelims 2027",
+      "price": {
+        "currency": "GBP",
+        "from": null,
+        "summary": "Price TBA",
+        "tiers": []
+      },
+      "registration": "Announced as coming in 2027 — date, venue and price TBA",
+      "scope": "international",
+      "source_label": "Cyphly — London listings",
+      "source_url": "https://cyphly.com/en/events/city/london",
+      "start": null,
+      "status": "verified",
+      "type": "prelim"
+    },
+    {
+      "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition 19–22 Aug 2026 — full 4-day pass €180 launch / €250 later, day pass €60/€70, single class €25.",
+      "city": "Athis-Mons",
+      "country": "France",
+      "dates_label": "Next edition TBA — watching",
+      "end": null,
+      "id": "house-music-dance-festival-athis-mons",
+      "last_verified": "2026-12-15",
+      "name": "House Music & Dance Festival",
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "Next-edition price TBA",
+        "tiers": []
+      },
+      "registration": "Next edition not announced yet — watching",
+      "scope": "international",
+      "source_label": "Cyphly — Paris area listings",
+      "source_url": "https://cyphly.com/en/events/city/paris",
+      "start": null,
+      "status": "verified",
+      "type": "festival-battle"
+    },
+    {
+      "id": "sdf-summer-2027",
+      "name": "Summer Dance Forever 2027",
+      "type": "festival-battle",
+      "scope": "international",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "start": "2027-08-24",
+      "end": "2027-08-30",
+      "dates_label": "24–30 Aug 2027",
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "Price TBA",
+        "tiers": []
+      },
+      "registration": "Dates announced on official FAQ; programme and prices TBA",
+      "source_label": "Summer Dance Forever official FAQ",
+      "source_url": "https://www.summerdanceforever.com/info/faq",
+      "last_verified": "2026-12-15",
+      "status": "verified",
+      "benchmark_note": null
+    }
+  ],
+  "feed": "house-form-events",
+  "generated_at": "2026-12-15T19:55:00Z",
+  "rules": [
+    "Nothing publishes without a source_url and last_verified date.",
+    "TBA stays TBA: start/end and price.from are null until confirmed.",
+    "benchmark_note is a past edition for budgeting only, never a current price."
+  ],
+  "version": 1
+}

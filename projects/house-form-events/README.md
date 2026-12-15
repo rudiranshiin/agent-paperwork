@@ -1,0 +1,56 @@
+# House Form Events — shared events feed
+
+The shared place the House Form website consumes. The scout/refresh agent
+verifies house dance events and updates `data/events.json`; the website
+(https://freestylehub.vercel.app/events) only fetches and renders it.
+No manual updating on the site, ever.
+
+## Layout
+- `data/events.json` — the published feed: verified events only, each with
+  `source_url` and `last_verified`. Currently 7 Europe/UK starter listings,
+  last verified 2026-12-15; worldwide expansion pending.
+- `data/events.schema.json` — the contract every refresh must pass before
+  publishing.
+- `data/sources.json` — the scout watchlist across 4 trust tiers (official
+  organiser/ticketing pages, aggregators, the 12-account Instagram community
+  radar, organiser submissions), with cadence rules.
+- `inbox/` — unverified finds and organiser submissions. Never served to
+  the site.
+- `reports/` — dated refresh reports: what changed, what was corrected,
+  and the sources checked.
+- `prototype/` — UI reference for the consumer page.
+
+## How House Form consumes it
+```js
+const FEED_URL = "https://raw.githubusercontent.com/rudiranshiin/agent-paperwork/main/projects/house-form-events/data/events.json";
+const { events } = await fetch(FEED_URL).then(r => r.json());
+
+// Only ever show verified listings; TBA dates/prices render as their label, never a guess.
+const visible = events.filter(e => e.status === "verified");
+// Filters map straight onto fields: country, type, scope, price.from, start month.
+```
+
+Render `dates_label` and `price.summary` as-is (they carry the honest
+"TBA — watching" text), use `start`/`price.from` only for sorting and
+budget filters, and always show `source_url` + `last_verified` on the card.
+
+## How the scout updates it
+1. On a cadence (daily near deadlines, weekly for active listings, monthly
+   for TBA-watching), the scout checks the sources in `data/sources.json`,
+   diff-only: unchanged pages cost nothing further.
+2. New/changed finds are verified against the official source (Tier 1).
+   Aggregators (and8, Cyphly) and the Instagram radar are discovery/signals
+   only. Uncertain finds stay in `inbox/` for review.
+3. The agent commits the updated feed plus a dated report (visible history,
+   easy rollback). House Form picks it up on next page load. The same feed
+   later powers personal-agent alerts, calendar export, and deadline reminders.
+
+## Rules baked into the schema
+- Every event needs `source_url` and `last_verified` — no source, no publish.
+- `start`/`end` and `price.from` are `null` until confirmed; TBA stays TBA.
+- `benchmark_note` (past-edition prices) is separate from `price` and must be
+  labelled as a benchmark in the UI, never shown as a current price.
+- `id` is stable across refreshes, so saved events and watchlists survive
+  updates.
+- Event types are never lumped together: residential camps, festivals/
+  battles, qualifiers, prelims, intensives, workshops, and jams are distinct.
