@@ -191,6 +191,27 @@ window widened to Sep-Oct, confidence low.
 History coverage after backfill: 2024 exact dates 5/12 (+2 confirmed not held),
 2025 11/12, 2026 12/12. Each `history` entry carries its `source_url`.
 
+## Information architecture (Community rooms)
+
+Decided 2026-12-16. Everything community-facing lives under `/community`
+with specific rooms; existing top-level slugs (Practice/Session/Journey/
+Battle/Roots) unchanged.
+
+- `/community` — hub: find your way into the room, radar, entry cards.
+- `/community/events` — camps/festivals/battles/qualifiers (trip-planning,
+  international, predictions). `/events` redirects/aliases here.
+- `/community/local/<city>` — weekly layer per city, e.g. `local/london`,
+  `local/paris`: recurring sessions, jams, club nights. "What's on this
+  week", recurrence schema, separate from annual events.
+- `/community/spaces` — training floors directory (planned).
+- `/community/tickets` — spare-ticket exchange with expiry (planned).
+- Travel connect = form + agent matching, no page.
+
+Rationale (Houstyle London chat analysis, Dec 2026): the community's weekly
+life is local and session-based; camps are annual trip-planning. One scout,
+one SOT, shared verification; local data in `data/local.json` beside
+`data/events.json`.
+
 ## Consumer contract
 
 ```js
@@ -242,6 +263,7 @@ prices, dates, handles, or line-ups.
 ## Changelog
 
 - 2026-12-15 v1 — design doc (PDF) published.
+- 2026-12-16 v2.3 — Community rooms IA decided (events/local/<city>/spaces/tickets).
 - 2026-12-15 v2.2 — Instagram handles completed 19/19 (SDF, Juste Debout,
   HMDF verified); `official_website` field added for Website | Instagram display.
 - 2026-12-15 v2.1 — doc declared operating SOT for events.json updates;
