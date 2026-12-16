@@ -11,6 +11,8 @@ Official Alfie persona photos for the person running Alfie social marketing, for
 | `alfie-persona-04-shirtless-bar.webp` | Shirtless at the bar, waistcoat draped over shoulders | Hot / attention post. Check platform rules before posting. |
 | `alfie-persona-05-doorway.webp` | Leaning in a London doorway, arms crossed | Cheeky introduction / profile post. |
 | `alfie-persona-06-bar-phone.webp` | Standing in a bar holding his phone | “Alfie found someone” / how-it-works post. |
+| `alfie-persona-07-gym-locker-room.webp` | Shirtless in a gym locker room, towel over shoulder | Hot profile / social post. Check platform rules before posting. |
+| `alfie-persona-08-after-shower.webp` | Shirtless after a shower, damp hair, hand in hair | Hot profile / social post. Check platform rules before posting. |
 
 ## Usage rules
 
