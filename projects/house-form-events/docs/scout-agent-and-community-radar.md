@@ -1,6 +1,6 @@
 # House Form Scout Agent and Community Radar
 
-**Version 2 — 15 December 2026 (updated after first implementation)**
+**Version 2.5 — 16 December 2026**
 Living document: this Markdown file in the repo is the canonical, always-up-to-date
 version. The designed PDF is generated from it. Update this file in the same commit
 as any system change it describes.
@@ -276,8 +276,26 @@ view; `official_website` is null until the organiser's own site is verified
 (it is not the same as `source_url`, which may be an aggregator/venue page).
 
 Implemented consumer: Lovable "House Form Event Board" (workspace-gated preview,
-not yet published; 35 tests passing). Next: publish it or port to
-freestylehub.vercel.app/events, and wire the real "List your event" form.
+not yet published; Website | Instagram detail buttons, calendar view with
+predicted windows). Repo stays public for now (decided 2026-12-16):
+privatising would break the board's unauthenticated feed fetch; a split plan
+exists if revisited. Lovable Git sync note: Lovable creates its own repo and
+cannot attach to the existing freestylehub repo, so integrating /events into
+the main site means either deploying the Lovable-synced repo at that route or
+copying the UI into the main repo and editing there.
+
+## Community signal and submissions
+
+- **WhatsApp/community chats are not scraped.** The agent cannot read the
+  founder's WhatsApp groups. Community insight enters human-in-the-loop:
+  an exported chat (e.g. Houstyle London, analysed 2026-12-16: weekly local
+  sessions/jams/club nights dominate; Instagram is the announcement layer)
+  informs candidate listings and features, never publishes directly.
+- **Add-a-listing route (proposed, not yet built):** form -> private
+  responses (contact emails never enter the public repo) -> scout verifies
+  official link + Instagram match, dedupes -> founder approves -> publish.
+  The form never writes to the feed. Google Form is the recommended
+  low-effort route; GitHub issues are unsuitable (public emails).
 
 ## Roles
 
@@ -298,15 +316,21 @@ prices, dates, handles, or line-ups.
 - ✅ Phase 1 — Feed on GitHub main + Lovable consumer rendering it live.
 - ✅ Radar swept (12/12 accounts): feed 7 → 19 records, 15 organisers.
 - ✅ Predictions with 3-year history; organiser fields + filter.
-- ⏳ Schedule weekly scout refresh (push to main) — draft ready.
-- ⏳ Publish board / port to freestylehub /events; wire List-your-event form.
-- ⏳ Verify flagged items: Flavourama price conflict; aggregator-only signals
-  (JD London 7 Mar 2027, HMDF Winter Edition); 14 aggregator finds in inbox.
+- ✅ First prediction scored: JD London predicted 1-12 Mar 2027, announced
+  7 Mar 2027 — hit (report 2026-12-15-jd-london-confirmed).
+- ✅ Community rooms IA + layered data (index/events/local/spaces/organizers).
+- ⏳ Verify London local/spaces candidates (Houstyle, CSM, Rain Crew, Southbank).
+- ⏳ Schedule weekly scout refresh (push to main) — draft ready, check fields live.
+- ⏳ Publish board / integrate at freestylehub /community/events; wire form.
+- ⏳ Verify flagged items: Flavourama price conflict; HMDF Winter Edition
+  signal; 14 aggregator finds in inbox.
 - ⏳ Worldwide radar regions; personal-agent alerts; Supabase/API only if
   scale demands it.
 
 ## Changelog
 
+- 2026-12-16 v2.5 — header/status refreshed: JD prediction hit, repo-public
+  decision, Lovable Git-sync constraint, community-signal + submission rules.
 - 2026-12-15 v1 — design doc (PDF) published.
 - 2026-12-16 v2.4 — data layers restructured: index manifest, organiser
   registry, local/spaces candidate layers, check scheduling fields.
