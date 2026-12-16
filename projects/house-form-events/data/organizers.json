@@ -1,6 +1,6 @@
 {
   "coverage": "Organisers of the 19 Europe/UK events in events.json",
-  "generated_at": "2026-12-16T00:00:00Z",
+  "generated_at": "2026-12-16T10:47:00Z",
   "organizers": [
     {
       "base_city": "Le Jura",
@@ -215,6 +215,30 @@
       "notes": "Base city/country = city of first listed event; confirm HQ before treating as organiser base.",
       "official_website": "https://www.summerdanceforever.com",
       "status": "verified"
+    },
+    {
+      "id": "freedom-fighters-arts",
+      "name": "Freedom Fighters Arts",
+      "instagram": "freedomfightersarts",
+      "official_website": "https://www.freedomfightersarts.com",
+      "base_city": "London",
+      "base_country": "UK",
+      "notes": "Hosts Thursday House Dance Jam (Chiara).",
+      "event_ids": [],
+      "status": "verified",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "rain-crew",
+      "name": "Rain Crew",
+      "instagram": "raincrew",
+      "official_website": "https://www.raincrewuk.com",
+      "base_city": "London",
+      "base_country": "UK",
+      "notes": "Free Friday open training, Charing Cross Library.",
+      "event_ids": [],
+      "status": "verified",
+      "last_verified": "2026-12-16"
     }
   ],
   "rules": [

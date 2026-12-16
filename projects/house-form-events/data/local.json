@@ -1,12 +1,12 @@
 {
-  "coverage": "Local recurring layer per city; London seeded as candidates only",
-  "generated_at": "2026-12-16T00:00:00Z",
+  "coverage": "Local recurring layer per city; London: 2 verified, 2 candidates",
+  "generated_at": "2026-12-16T10:47:00Z",
   "local": [
     {
       "check": {
         "cadence": "monthly",
-        "next_check": "2026-12-23",
-        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "next_check": "2027-01-16",
+        "reason": "Verified weekly jam; recheck term dates/price monthly.",
         "source_ids": [
           "organiser-submissions"
         ]
@@ -15,27 +15,27 @@
       "city_label": "London",
       "country": "UK",
       "id": "houstyle-london-weekly-session",
-      "instagram": null,
-      "last_verified": null,
-      "name": "Houstyle London weekly session",
-      "organizer": "Houstyle London (to confirm)",
-      "organizer_id": null,
+      "instagram": "freedomfightersarts",
+      "last_verified": "2026-12-16",
+      "name": "House Dance Jam — Freedom Fighters Arts",
+      "organizer": "Freedom Fighters Arts",
+      "organizer_id": "freedom-fighters-arts",
       "price": {
-        "amount": null,
+        "amount": 4,
         "currency": "GBP",
-        "summary": "TBA — unverified candidate"
+        "summary": "£4 drop-in, pay on door. Hosted by Chiara; all levels, sometimes live DJ. Term-time (August break, last of 2026 on 17 Dec)."
       },
       "recurrence": {
-        "day": null,
+        "day": "thursday",
         "frequency": "weekly",
-        "time": null,
+        "time": "19:00-21:00",
         "timezone": "Europe/London"
       },
-      "source_url": null,
-      "status": "candidate",
+      "source_url": "https://www.freedomfightersarts.com/about-3",
+      "status": "verified",
       "type": "session",
-      "venue": null,
-      "verification_needed": "Confirm weekday/time/venue/price and who runs it; chat shows a weekly session with last of 2026 on 17 Dec."
+      "venue": "Freedom Fighters Arts, Redvers Street, Shoreditch, London N1 6NE",
+      "verification_needed": null
     },
     {
       "check": {
@@ -75,8 +75,8 @@
     {
       "check": {
         "cadence": "monthly",
-        "next_check": "2026-12-23",
-        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "next_check": "2027-01-16",
+        "reason": "Verified on organiser site; monthly recheck.",
         "source_ids": [
           "organiser-submissions"
         ]
@@ -86,14 +86,14 @@
       "country": "UK",
       "id": "rain-crew-charing-cross-friday",
       "instagram": "raincrew",
-      "last_verified": null,
-      "name": "Rain Crew free space — Charing Cross Library",
+      "last_verified": "2026-12-16",
+      "name": "Rain Crew free open training — Charing Cross Library",
       "organizer": "Rain Crew",
-      "organizer_id": null,
+      "organizer_id": "rain-crew",
       "price": {
         "amount": 0,
         "currency": "GBP",
-        "summary": "Free (per chat — unverified)"
+        "summary": "Free, drop-in, all styles/levels welcome (street dance focus)."
       },
       "recurrence": {
         "day": "friday",
@@ -101,11 +101,11 @@
         "time": "19:00-21:00",
         "timezone": "Europe/London"
       },
-      "source_url": null,
-      "status": "candidate",
+      "source_url": "https://www.raincrewuk.com/classes",
+      "status": "verified",
       "type": "session",
-      "venue": "Charing Cross Library",
-      "verification_needed": "Confirm with @raincrew: still running, house welcome (chat says mostly breakers), booking needed?"
+      "venue": "Charing Cross Library, 4-6 Charing Cross Road, London WC2H 0HF",
+      "verification_needed": null
     },
     {
       "check": {

@@ -1,6 +1,6 @@
 {
-  "coverage": "Training spaces directory; London candidates only",
-  "generated_at": "2026-12-16T00:00:00Z",
+  "coverage": "Training spaces directory; London: 2 verified, 1 candidate",
+  "generated_at": "2026-12-16T10:47:00Z",
   "rules": [
     "Consumer renders ONLY status:verified spaces. Candidates need access/cost/floor/noise confirmation from venue or organiser.",
     "A space is a place, not an event: recurring sessions at a space live in local.json and may reference space_id later."
@@ -29,48 +29,48 @@
       "verification_needed": "Public vs student access, bookable times, floor type, cost."
     },
     {
-      "access": "unknown",
-      "address": null,
-      "city": "london",
-      "city_label": "London",
-      "cost": {
-        "amount": null,
-        "currency": "GBP",
-        "summary": "TBA — unverified candidate"
-      },
-      "country": "UK",
-      "floor": null,
-      "id": "southbank-centre",
-      "instagram": null,
-      "last_verified": null,
-      "name": "Southbank Centre",
-      "noise_policy": null,
-      "official_website": null,
-      "source_url": null,
-      "status": "candidate",
-      "verification_needed": "Which floor/area dancers use, schedule, any permission needed."
-    },
-    {
-      "access": "unknown",
-      "address": null,
+      "access": "public",
+      "address": "The Queen's Walk, London SE1 8XX",
       "city": "london",
       "city_label": "London",
       "cost": {
         "amount": 0,
         "currency": "GBP",
-        "summary": "Free Friday space per chat — unverified"
+        "summary": "Free public ballroom floor (events may occupy it)."
+      },
+      "country": "UK",
+      "floor": null,
+      "id": "southbank-centre",
+      "instagram": null,
+      "last_verified": "2026-12-16",
+      "name": "Southbank Centre — Clore Ballroom",
+      "noise_policy": null,
+      "official_website": "https://www.southbankcentre.co.uk",
+      "source_url": "https://www.southbankcentre.co.uk/whats-on/mix-move-winter-special-5/",
+      "status": "verified",
+      "verification_needed": "Confirm informal dancer training norms/times with community; ballroom open Tue 10-18, Wed-Sun 10-23, Mon closed."
+    },
+    {
+      "access": "public",
+      "address": "4-6 Charing Cross Road, London WC2H 0HF",
+      "city": "london",
+      "city_label": "London",
+      "cost": {
+        "amount": 0,
+        "currency": "GBP",
+        "summary": "Free Friday 19:00-21:00 open training with Rain Crew."
       },
       "country": "UK",
       "floor": null,
       "id": "charing-cross-library",
       "instagram": "raincrew",
-      "last_verified": null,
+      "last_verified": "2026-12-16",
       "name": "Charing Cross Library",
       "noise_policy": null,
-      "official_website": null,
-      "source_url": null,
-      "status": "candidate",
-      "verification_needed": "Confirm Friday 19:00-21:00 free space with Rain Crew / library, capacity and booking."
+      "official_website": "https://www.raincrewuk.com/classes",
+      "source_url": "https://www.raincrewuk.com/classes",
+      "status": "verified",
+      "verification_needed": null
     }
   ],
   "version": 1

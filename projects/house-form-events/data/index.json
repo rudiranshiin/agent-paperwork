@@ -6,7 +6,7 @@
     "Tickets room has no data layer yet (planned; needs expiry + moderation design)."
   ],
   "feed": "house-form-community",
-  "generated_at": "2026-12-16T00:00:00Z",
+  "generated_at": "2026-12-16T10:47:00Z",
   "layers": [
     {
       "candidates": 0,
@@ -19,33 +19,33 @@
       "version": 2
     },
     {
-      "candidates": 4,
+      "candidates": 2,
       "file": "data/local.json",
       "id": "local",
       "records": 4,
       "room": "/community/local/<city>",
       "schema": "data/local.schema.json",
-      "verified": 0,
+      "verified": 2,
       "version": 1
     },
     {
-      "candidates": 3,
+      "candidates": 1,
       "file": "data/spaces.json",
       "id": "spaces",
       "records": 3,
       "room": "/community/spaces",
       "schema": "data/spaces.schema.json",
-      "verified": 0,
+      "verified": 2,
       "version": 1
     },
     {
       "candidates": 0,
       "file": "data/organizers.json",
       "id": "organizers",
-      "records": 15,
+      "records": 17,
       "room": null,
       "schema": "data/organizers.schema.json",
-      "verified": 15,
+      "verified": 17,
       "version": 1
     },
     {
