@@ -1,6 +1,6 @@
 # Fangrr | Shared Adoption Metrics
 
-One funnel for the shared verified pool. Alfie activation and Meika activation diverge after verification; track persona separately from first brief or first intro request.
+Funnel detail for the shared verified pool. Adoption rates, activation, retention cohorts, referral K, and expansion triggers live in [../growth/](../growth/); this file keeps step definitions and denominators only. Alfie activation and Meika activation diverge after verification; track persona separately from first brief or first intro request.
 
 | Metric | Definition | Formula | Source event | Proposed target | Warning |
 |---|---|---|---|---|---|

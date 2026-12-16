@@ -41,6 +41,7 @@ fangrr/
     shared/ adoption, trust-safety, dashboard
     alfie/ liquidity, matching-quality, business
     meika/ matching-quality, business | parked
+    growth/ README, shared, alfie, meika | adoption rate and loops
   marketing/
     README.md
     shared/ brand-positioning, channels, content, partnerships

@@ -20,7 +20,7 @@ Not downloads. Not messages. Not time in app. Fangrr wins when Alfie or Meika fi
 | Failure | Offline bait, ghost, no-show, wasted evening | No chemistry, one-and-done date, slow fade |
 | Money later | Ticket per mutual introduction, repeat hire | Subscription or success model, undecided, parked |
 
-Shared foundation metrics live in [shared/](shared/): adoption funnel, trust and safety, dashboard and event instrumentation. One verified pool, separate success definitions.
+Shared foundation metrics live in [shared/](shared/): adoption funnel, trust and safety, dashboard and event instrumentation. Growth rates, loops, and expansion triggers live in [growth/](growth/), split Alfie and Meika. One verified pool, separate success definitions.
 
 ## How to read
 
@@ -41,3 +41,7 @@ Shared foundation metrics live in [shared/](shared/): adoption funnel, trust and
 - [alfie/business.md](alfie/business.md) | parked
 - [meika/matching-quality.md](meika/matching-quality.md) | parked
 - [meika/business.md](meika/business.md) | parked
+- [growth/README.md](growth/README.md) | adoption rate, loops, expansion
+- [growth/shared.md](growth/shared.md)
+- [growth/alfie.md](growth/alfie.md)
+- [growth/meika.md](growth/meika.md) | parked
