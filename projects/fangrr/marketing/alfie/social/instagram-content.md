@@ -172,3 +172,36 @@ Run as one sequence on Friday or Saturday evening, or spread across the week in 
 4. Reply like Alfie. Short, warm, a little cheeky. Thank him for voting. Never chase a man who viewed and did nothing.
 5. Save the sequence as a Highlight called Start here. New visitors should be able to play through it in under a minute.
 6. Measure completion and sticker taps per story, then link taps on stories 6 and 7. The story where taps fall away is the story to rewrite.
+
+## Lessons from Grindr on Instagram
+
+Checked 2026 12 16, public profile, logged out view. Grindr had about 631 thousand followers. Recent posts were dominated by named franchises rather than product posts. Short queer films about a feeling. Meme stills with very short hooks. Creator pairings. A weekly Friday music slot. Community and sexual health stories told warmly. Product features, screenshots and download pushes were strikingly absent. Captions were short and conversational, usually one joke plus one soft prompt. The main action mechanic was tagging a second person. Visual style was dark, nocturnal and cinematic, with signature yellow type and film still photography.
+
+### What Alfie copies
+
+1. Franchises beat volume. Repeat named formats until followers recognise them.
+2. Feeling before features. Show the moment the product exists for. Being properly introduced.
+3. One soft prompt per post. Tagging suits introductions. Tag the friend who should introduce you.
+4. Borrow credibility through collaboration. Pair London creators and venues and let their audiences arrive with them.
+5. Short human captions. The image carries desire. The caption carries the joke and the question.
+6. Plan around the calendar. Pride. World AIDS Day. Christmas. New Year. Club anniversaries.
+7. Design the grid as an object. Dark palette. Acid green signature. Alternating portrait, film and candid.
+
+### Alfie franchises
+
+| Franchise | Format | Soft prompt |
+|---|---|---|
+| The Introduction | Thirty second film. Alfie voiceover. The moment he walks in and already knows your name. | Tag who you would want waiting. |
+| Alfie Pairs | Two London creators or venues brought together for one evening, shot editorially. | Who should Alfie pair next? |
+| Friday, Properly | Weekly London night pick. One venue, one sound, one neighbourhood. | Which area are you in tonight? |
+| Straight Answers | Monthly carousel on verification, consent, privacy and safety. Plain and elegant. | Ask Alfie anything, quietly. |
+
+### What Alfie does differently
+
+1. Own trust and safety in content. Verification, consent, discretion and double opt in, shown plainly. Grindr was silent on safety in the sample checked.
+2. Be London specific in every post. Named neighbourhoods, venues and late night spots. Locality is the moat.
+3. Explain the AI occasionally and elegantly. A new premium brand must answer why an introduction and why AI.
+4. Keep a useful bio link and Highlights. How it works. London. Safety. Stories. Apply.
+5. Signal premium through restraint. Fewer and better posts. Editorial photography. Bi men explicitly included in stories.
+6. Sound like a host who knows everyone. Flirtatious and funny, never a grid at 2am.
+7. Measure saves, shares and profile to waitlist conversion. Likes matter least for a small high value audience.
