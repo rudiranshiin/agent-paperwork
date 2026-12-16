@@ -1,6 +1,6 @@
 # Fangrr | Archive
 
-Superseded material. Do not build from this folder. Current SOT is `../README.md` and `../docs/`.
+Superseded material. Do not build from this folder. Current SOT is `../README.md` and the product, business, and build folders.
 
 ## Ren-era visual documents (2026-12-15)
 

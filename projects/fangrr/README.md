@@ -14,6 +14,7 @@ Alfie is the hookupmaker for tonight. Meika is the matchmaker for dating, parked
 2. [brand.md](brand.md) | Fangrr, Alfie, Meika, naming rules.
 3. [product/end-to-end-flow.md](product/end-to-end-flow.md) | Step 0 data collection to Step 5 meet and feedback.
 4. [build/build-playbook.md](build/build-playbook.md) | Build Steps 0 to 10. Step 0 locked, Step 1 interviews next.
+5. [metrics/README.md](metrics/README.md) | Success metrics. Alfie and Meika separate, shared foundation.
 
 ## Structure
 
@@ -34,6 +35,11 @@ fangrr/
   build/
     build-playbook.md + .html
     step1-interview-kit.md + .html
+  metrics/
+    README.md
+    shared/ adoption, trust-safety, dashboard
+    alfie/ liquidity, matching-quality, business
+    meika/ matching-quality, business | parked
   research/
     grindr-edge.md
     grindr-uk-reviews.md

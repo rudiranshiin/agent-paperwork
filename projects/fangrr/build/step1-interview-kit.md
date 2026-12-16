@@ -54,7 +54,7 @@ Segment, date, channel. Verbatim quotes. Jobs and pains. Must-have versus nice-t
 
 ## Synthesis
 
-After 5, 10, and 15 interviews: affinity themes, frequency table, contradictions, segment differences, decision log entries proposed for `00-decisions.md`. Mark every playbook rule as hypothesis until interview evidence supports it.
+After 5, 10, and 15 interviews: affinity themes, frequency table, contradictions, segment differences, decision log entries proposed for `../decisions.md`. Mark every playbook rule as hypothesis until interview evidence supports it.
 
 ## Domain Playbook v1 chapters to validate
 

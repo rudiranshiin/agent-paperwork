@@ -1,6 +1,6 @@
 # Fangrr | End-to-End Flow
 
-Monetisation parked in this flow. Market fit first. Visual version: ../visual/end-to-end-flow.html | This markdown is the SOT.
+Monetisation parked in this flow. Market fit first. Visual version: end-to-end-flow.html beside this file | This markdown is the SOT.
 
 ## Privacy model: secret outside, transparent inside
 
