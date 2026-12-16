@@ -13,6 +13,12 @@ Official Alfie persona photos for the person running Alfie social marketing, for
 | `alfie-persona-06-bar-phone.webp` | Standing in a bar holding his phone | “Alfie found someone” / how-it-works post. |
 | `alfie-persona-07-gym-locker-room.webp` | Shirtless in a gym locker room, towel over shoulder | Hot profile / social post. Check platform rules before posting. |
 | `alfie-persona-08-after-shower.webp` | Shirtless after a shower, damp hair, hand in hair | Hot profile / social post. Check platform rules before posting. |
+| `alfie-persona-09-bathroom-mirror-selfie.webp` | Candid bathroom mirror selfie in a black tank top | Realistic profile / social post. |
+| `alfie-persona-10-morning-bed.webp` | Candid morning photo on an unmade bed, white t-shirt and grey sweatpants | Realistic lifestyle / social post. |
+| `alfie-persona-11-kitchen-shirtless.webp` | Shirtless in a messy kitchen holding a protein shaker, mid-conversation | Hot realistic profile / social post. Check platform rules before posting. |
+| `alfie-persona-12-gym-profile-laughing.webp` | Full side profile in the gym, head back, eyes closed, laughing | Candid hot profile / social post. Check platform rules before posting. |
+| `alfie-persona-13-tying-trainer.webp` | Top-down candid tying his trainer, face looking down | Realistic lifestyle / social post. |
+| `alfie-persona-14-kitchen-low-angle.webp` | Low-angle shirtless kitchen selfie, surprised mid-sentence expression | Candid hot profile / social post. Check platform rules before posting. |
 
 ## Usage rules
 
