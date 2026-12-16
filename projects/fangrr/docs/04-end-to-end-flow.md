@@ -1,6 +1,6 @@
 # Fangrr | End-to-End Flow
 
-Monetisation parked in this flow. Market fit first. Visual storyboard versions exist as hosted artifacts under old naming; this markdown is the SOT.
+Monetisation parked in this flow. Market fit first. Visual version: ../visual/end-to-end-flow.html | This markdown is the SOT.
 
 ## Privacy model: secret outside, transparent inside
 
@@ -12,11 +12,9 @@ Inside, verified pool only: clear face shown freely in shortlists, no browsable 
 
 Leak protection: screenshot detection and warning where the platform allows, viewer-tied watermark, instant ban for sharing photos outside. Honest limit: screenshots cannot be fully prevented. Data minimisation, encryption, staff access controls, delete on account deletion, no ad or analytics SDKs touching profile, photo, or location.
 
-## Stage 0 | Entry
+## Step 0 | User data collection, one time
 
-"Tonight, or a proper date?" Alfie is live. Meika is parked and shown as such. Founding cohort framing for Clapham & Battersea, waitlist for other areas.
-
-## Stage 1 | Profile once
+Entry: "Tonight, or a proper date?" Alfie is live. Meika is parked and shown as such. Founding cohort framing for Clapham & Battersea, waitlist for other areas.
 
 Progressive one-time profile. Required, optional, and never-collected fields are separated. Sensitive fields (for example PrEP, hung) are optional, self-described, explicit-consent, skippable and hideable, never required.
 
@@ -24,7 +22,11 @@ Hard gate before pool entry: clear recent face photo (under 3 months), liveness 
 
 Preferences are split must-have versus nice-to-have. Availability windows, kink interests, hard boundaries, and discretion needs are captured here and editable.
 
-## Stage 2 | Matching
+## Step 1 | Check-in and brief
+
+Alfie pings near each opted-in window. User confirms availability and briefs Alfie: type, role, hosting, area, window, boundaries. Window detail below.
+
+## Step 2 | Matching and shortlist of 5
 
 Free shortlist of 5, fit plus confirmed available only. Fewer shown honestly with widen or recheck options. Never offline bait.
 
@@ -52,11 +54,11 @@ Shortlist drops per window, briefs close before the drop, so supply and demand a
 
 Checked-in and reliable men are shortlisted first. Men who never check in quietly stop appearing. The pool self-cleans. Real liquidity metric: confirmed-available pool per cluster per window, not registered users. Low check-in rate is a market-fit signal; fix ritual, timing, or cohort before adding features.
 
-## Stage 3 | Double opt-in
+## Step 3 | Double opt-in
 
 Both sides opt in before chat opens. Decline reasons are one-tap and optional: not my type, role mismatch, too far, timing, hosting, boundary, already met, other. Declined people are suppressed and do not show again. Declining is kind and carries no penalty.
 
-## Stage 4 | Introduction
+## Step 4 | Introduction
 
 Success funnel: intro opened, both replied, plan agreed, met confirmed, good experience, hire again. Ten messages is an engaged signal, not success.
 
@@ -64,7 +66,7 @@ Contact sharing is allowed; do not block it. Safety nudge, keep plan and safety 
 
 Meet plan includes discreet reminders, safety check-in, and share-plan-with-friend.
 
-## Stage 5 | Meet and feedback
+## Step 5 | Meet and feedback
 
 One lightweight outcome follow-up after the meet window: met or not, good, neutral, bad, or unsafe, hire again or not. Feedback updates taste and reliability. Safety reports go to human review.
 

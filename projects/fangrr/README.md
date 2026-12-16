@@ -48,4 +48,6 @@ Step 0 is locked: Clapham & Battersea first, founding segment gay and bi men age
 
 ## Visual documents
 
-Visual, diagram-led versions were built as hosted artifacts on 2026-12-15 under the old Ren naming (business plan, agent spec, end-to-end flow, build playbook, step 1 interview kit). They are review aids. This markdown set is the SOT. If they disagree, this folder wins and the visual doc should be updated or archived.
+Visual versions live in visual/ for review. This markdown set is the SOT. If they disagree, this folder wins and the visual doc should be updated or archived.
+
+- visual/end-to-end-flow.html | Step 0 user data collection to Step 5 meet and feedback
