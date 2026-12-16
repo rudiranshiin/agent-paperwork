@@ -1,0 +1,70 @@
+{
+  "consumer_contract": [
+    "Fetch events.json as before (v2, additive fields only); render status:verified.",
+    "local.json/spaces.json: render ONLY status:verified; candidates must never reach visitors.",
+    "organizer_id joins events/local to organizers.json; denormalized organizer fields remain authoritative for display until consumers migrate.",
+    "Tickets room has no data layer yet (planned; needs expiry + moderation design).",
+    "Canonical path: projects/jackandloft/domains/community/data/. Legacy projects/house-form-events/ is frozen after consumer switch; do not update both."
+  ],
+  "feed": "jackandloft-community",
+  "generated_at": "2026-12-16T10:47:00Z",
+  "layers": [
+    {
+      "candidates": 0,
+      "file": "domains/community/data/events.json",
+      "id": "events",
+      "records": 19,
+      "room": "/community/events",
+      "schema": "domains/community/data/events.schema.json",
+      "verified": 19,
+      "version": 2
+    },
+    {
+      "candidates": 2,
+      "file": "domains/community/data/local.json",
+      "id": "local",
+      "records": 4,
+      "room": "/community/local/<city>",
+      "schema": "domains/community/data/local.schema.json",
+      "verified": 2,
+      "version": 1
+    },
+    {
+      "candidates": 1,
+      "file": "domains/community/data/spaces.json",
+      "id": "spaces",
+      "records": 3,
+      "room": "/community/spaces",
+      "schema": "domains/community/data/spaces.schema.json",
+      "verified": 2,
+      "version": 1
+    },
+    {
+      "candidates": 0,
+      "file": "domains/community/data/organizers.json",
+      "id": "organizers",
+      "records": 17,
+      "room": null,
+      "schema": "domains/community/data/organizers.schema.json",
+      "verified": 17,
+      "version": 1
+    },
+    {
+      "candidates": null,
+      "file": "domains/community/data/sources.json",
+      "id": "sources",
+      "records": 7,
+      "room": null,
+      "schema": null,
+      "verified": null,
+      "version": 1
+    }
+  ],
+  "scout_contract": [
+    "Read docs/scout-agent-and-community-radar.md, then this index.",
+    "Collect due records: check.next_check <= today across events + local (+ candidate verification queue).",
+    "Check sources in trust-tier order (1 official, 2 aggregator, 3 radar, 4 submissions); diff-only.",
+    "Verify, update records + organizers registry, advance next_check, validate all schemas, write dated report, then publish."
+  ],
+  "version": 1
+}

@@ -1,0 +1,175 @@
+{
+  "coverage": "Local recurring layer per city; London: 2 verified, 2 candidates",
+  "generated_at": "2026-12-16T10:47:00Z",
+  "local": [
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Term break after 17 Dec 2026; confirm January restart date with organiser/Instagram before the board shows a January session.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "houstyle-london-weekly-session",
+      "instagram": "freedomfightersarts",
+      "last_verified": "2026-12-16",
+      "name": "House Dance Jam \u2014 Freedom Fighters Arts",
+      "organizer": "Freedom Fighters Arts",
+      "organizer_id": "freedom-fighters-arts",
+      "price": {
+        "amount": 4,
+        "currency": "GBP",
+        "summary": "\u00a34 drop-in, pay on door. Hosted by Chiara; all levels, sometimes live DJ. Term-time (August break, last of 2026 on 17 Dec)."
+      },
+      "recurrence": {
+        "day": "thursday",
+        "frequency": "weekly",
+        "time": "19:00-21:00",
+        "timezone": "Europe/London",
+        "breaks": [
+          {
+            "from": "2026-12-18",
+            "to": null,
+            "label": "Term break \u2014 last session of 2026 was Thu 17 Dec; restart date TBA, check Instagram",
+            "source_url": "https://www.freedomfightersarts.com/about-3"
+          }
+        ]
+      },
+      "source_url": "https://www.freedomfightersarts.com/about-3",
+      "status": "verified",
+      "type": "session",
+      "venue": "Freedom Fighters Arts, Redvers Street, Shoreditch, London N1 6NE",
+      "verification_needed": null
+    },
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "csm-kings-cross-tuesday-training",
+      "instagram": null,
+      "last_verified": null,
+      "name": "Central Saint Martins King's Cross training",
+      "organizer": null,
+      "organizer_id": null,
+      "price": {
+        "amount": null,
+        "currency": "GBP",
+        "summary": "TBA \u2014 unverified candidate"
+      },
+      "recurrence": {
+        "day": "tuesday",
+        "frequency": "weekly",
+        "time": null,
+        "timezone": "Europe/London"
+      },
+      "source_url": null,
+      "status": "candidate",
+      "type": "training",
+      "venue": "Central Saint Martins campus, King's Cross",
+      "verification_needed": "Confirm public access, exact time/floor, cost, and whether house dancers are welcome or it is student-only."
+    },
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Venue closed Fri 25 Dec 2026 and Fri 1 Jan 2027; confirm Rain Crew has not relocated those sessions and recheck January dates.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "rain-crew-charing-cross-friday",
+      "instagram": "raincrew",
+      "last_verified": "2026-12-16",
+      "name": "Rain Crew free open training \u2014 Charing Cross Library",
+      "organizer": "Rain Crew",
+      "organizer_id": "rain-crew",
+      "price": {
+        "amount": 0,
+        "currency": "GBP",
+        "summary": "Free, drop-in, all styles/levels welcome (street dance focus)."
+      },
+      "recurrence": {
+        "day": "friday",
+        "frequency": "weekly",
+        "time": "19:00-21:00",
+        "timezone": "Europe/London",
+        "breaks": [
+          {
+            "from": "2026-12-25",
+            "to": "2026-12-25",
+            "label": "No session \u2014 Charing Cross Library closed Christmas Day",
+            "source_url": "https://www.westminster.gov.uk/leisure-libraries-and-community/library-opening-times-and-contact-details/library-holiday-opening-times"
+          },
+          {
+            "from": "2027-01-01",
+            "to": "2027-01-01",
+            "label": "No session \u2014 Charing Cross Library closed New Year's Day",
+            "source_url": "https://www.westminster.gov.uk/leisure-libraries-and-community/library-opening-times-and-contact-details/library-holiday-opening-times"
+          }
+        ]
+      },
+      "source_url": "https://www.raincrewuk.com/classes",
+      "status": "verified",
+      "type": "session",
+      "venue": "Charing Cross Library, 4-6 Charing Cross Road, London WC2H 0HF",
+      "verification_needed": null
+    },
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "southbank-training",
+      "instagram": null,
+      "last_verified": null,
+      "name": "Southbank training spot",
+      "organizer": null,
+      "organizer_id": null,
+      "price": {
+        "amount": null,
+        "currency": "GBP",
+        "summary": "TBA \u2014 unverified candidate"
+      },
+      "recurrence": {
+        "day": null,
+        "frequency": "weekly",
+        "time": null,
+        "timezone": "Europe/London"
+      },
+      "source_url": null,
+      "status": "candidate",
+      "type": "training",
+      "venue": "Southbank Centre",
+      "verification_needed": "Confirm schedule/floor: chat members asked for the Southbank schedule; find official source."
+    }
+  ],
+  "rules": [
+    "Consumer renders ONLY status:verified records. Candidates are scout work-in-progress, never shown publicly.",
+    "Verify recurrence, venue, price and organiser with organiser/Instagram (Tier 1/3) before flipping candidate -> verified; set source_url + last_verified at that moment.",
+    "Seeded 2026-12-16 from Houstyle London WhatsApp aggregate analysis \u2014 chat mentions are signals, not facts.",
+    "Consumer must suppress any occurrence falling inside recurrence.breaks (to:null = open-ended pause until scout confirms restart) and show the break label instead of a session."
+  ],
+  "version": 1
+}

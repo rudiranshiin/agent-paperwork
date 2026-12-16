@@ -1,0 +1,389 @@
+{
+  "$defs": {
+    "event": {
+      "properties": {
+        "benchmark_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "check": {
+          "description": "Scout scheduling: cadence, next_check due date, sources to check in tier order.",
+          "properties": {
+            "cadence": {
+              "enum": [
+                "daily",
+                "weekly",
+                "monthly",
+                "quarterly"
+              ]
+            },
+            "next_check": {
+              "format": "date",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_ids": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "cadence",
+            "next_check",
+            "source_ids"
+          ],
+          "type": "object"
+        },
+        "city": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "dates_label": {
+          "type": "string"
+        },
+        "end": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "pattern": "^[a-z0-9-]+$",
+          "type": "string"
+        },
+        "last_verified": {
+          "format": "date",
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "official_website": {
+          "description": "Organiser official website homepage, or null when unverified/none. Distinct from source_url (verification page, may be aggregator/venue). Render side by side with organizer_instagram.",
+          "format": "uri",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "organizer": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "organizer_id": {
+          "description": "References data/organizers.json. Optional in schema for backward compat; scout must always set it.",
+          "pattern": "^[a-z0-9-]+$",
+          "type": "string"
+        },
+        "organizer_instagram": {
+          "pattern": "^[A-Za-z0-9._]+$",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prediction": {
+          "$ref": "#/$defs/prediction"
+        },
+        "price": {
+          "properties": {
+            "currency": {
+              "pattern": "^[A-Z]{3}$",
+              "type": "string"
+            },
+            "from": {
+              "minimum": 0,
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "summary": {
+              "type": "string"
+            },
+            "tiers": {
+              "items": {
+                "properties": {
+                  "amount": {
+                    "minimum": 0,
+                    "type": "number"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "label",
+                  "amount"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "summary",
+            "from",
+            "currency",
+            "tiers"
+          ],
+          "type": "object"
+        },
+        "registration": {
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "local",
+            "regional",
+            "international"
+          ]
+        },
+        "source_label": {
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "type": "string"
+        },
+        "start": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "pending-review"
+          ]
+        },
+        "type": {
+          "enum": [
+            "residential-camp",
+            "festival-battle",
+            "qualifier",
+            "prelim",
+            "intensive",
+            "workshop",
+            "jam-party"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "type",
+        "scope",
+        "city",
+        "country",
+        "start",
+        "end",
+        "dates_label",
+        "price",
+        "registration",
+        "source_url",
+        "last_verified",
+        "status",
+        "prediction",
+        "organizer",
+        "organizer_instagram"
+      ],
+      "type": "object"
+    },
+    "prediction": {
+      "properties": {
+        "dates": {
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "confidence": {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "label": {
+              "type": "string"
+            },
+            "window_end": {
+              "format": "date",
+              "type": "string"
+            },
+            "window_start": {
+              "format": "date",
+              "type": "string"
+            }
+          },
+          "required": [
+            "window_start",
+            "window_end",
+            "label",
+            "confidence",
+            "basis"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "history": {
+          "items": {
+            "properties": {
+              "edition": {
+                "type": "integer"
+              },
+              "end": {
+                "format": "date",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "price_from": {
+                "minimum": 0,
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "format": "uri",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "start": {
+                "format": "date",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "edition"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "predicted_at": {
+          "format": "date",
+          "type": "string"
+        },
+        "price": {
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "confidence": {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "currency": {
+              "pattern": "^[A-Z]{3}$",
+              "type": "string"
+            },
+            "high": {
+              "minimum": 0,
+              "type": "number"
+            },
+            "label": {
+              "type": "string"
+            },
+            "low": {
+              "minimum": 0,
+              "type": "number"
+            }
+          },
+          "required": [
+            "low",
+            "high",
+            "currency",
+            "label",
+            "confidence",
+            "basis"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "dates",
+        "price",
+        "predicted_at",
+        "history"
+      ],
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "coverage": {
+      "type": "string"
+    },
+    "events": {
+      "items": {
+        "$ref": "#/$defs/event"
+      },
+      "type": "array"
+    },
+    "feed": {
+      "const": "jackandloft-community"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "rules": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "version": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "feed",
+    "version",
+    "generated_at",
+    "events"
+  ],
+  "title": "Jack & Loft events feed v2",
+  "type": "object"
+}
