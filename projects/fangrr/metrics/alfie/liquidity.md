@@ -28,3 +28,5 @@ Fill with confirmed-available count. Colour rule proposed: red under 10, amber 1
 | Balance index | Role and hosting mix in confirmed pool | min segment share | checkin_completed | No critical segment empty | Recruit against gaps |
 | Widening rate | Briefs needing area/window widening | widened / briefs | shortlist_shown | Down trend | Cluster boundary or density issue |
 | Exhaustion rate | Briefs with seen-pool exhausted | exhausted / briefs | shortlist_shown | Track | Same men recycled, expand later |
+
+Engagement detail: [engagement.md](engagement.md).

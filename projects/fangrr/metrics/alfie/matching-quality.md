@@ -16,3 +16,5 @@
 | No-show rate | Agreed meet absent | no_shows / plans | feedback_submitted | Down trend | Pool quality |
 | Congestion | Share of intros to top 5% men | top5 intros / all intros | intro_opened | Cap and review | Popular-user burnout, fit not fame |
 | Honest no-match rate | Briefs told fewer or none | honest_empty / briefs | shortlist_shown | Honest, never padded | Offline bait destroys trust |
+
+Engagement detail: [engagement.md](engagement.md).

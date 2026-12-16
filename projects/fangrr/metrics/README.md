@@ -38,6 +38,7 @@ Shared foundation metrics live in [shared/](shared/): adoption funnel, trust and
 - [shared/dashboard.md](shared/dashboard.md)
 - [alfie/liquidity.md](alfie/liquidity.md)
 - [alfie/matching-quality.md](alfie/matching-quality.md)
+- [alfie/engagement.md](alfie/engagement.md) | check-in, brief, decision, chat, feedback, repeat
 - [alfie/business.md](alfie/business.md) | parked
 - [meika/matching-quality.md](meika/matching-quality.md) | parked
 - [meika/business.md](meika/business.md) | parked
