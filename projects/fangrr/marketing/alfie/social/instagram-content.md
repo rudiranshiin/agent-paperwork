@@ -143,3 +143,32 @@ Finished graphics live in `instagram_posts/`. Post one per day for nine days, th
 ### Boosting rule
 
 Boost only posts 4, 8 and 9 first. They carry the personal hook, the offer and the local urgency. Target men 25 to 38 within Clapham and Battersea plus a small radius. Send traffic to the waitlist, never to the profile. Judge on signups. Likes are vanity here.
+
+## Instagram Stories, action without pressure
+
+Principle: invite, never push. Every story offers a small pleasurable action first. A tap, a vote, a quiet answer. The link appears late and softly. Alfie is a servant, not a salesman. He opens the door and waits.
+
+Finished story graphics live in `instagram_stories/`. Each graphic marks where the native Instagram sticker goes. Place the sticker over the outlined area so the instruction text is covered.
+
+### Seven story sequence
+
+Run as one sequence on Friday or Saturday evening, or spread across the week in this order.
+
+| Story | Graphic | Native sticker | Soft action |
+|---|---|---|---|
+| 1 | `story_01_evening_handsome.jpg` | Poll. Tonight or Tomorrow | A mood check, not a sales ask. Reply to voters in Alfie voice. |
+| 2 | `story_02_be_honest.jpg` | Poll. Met someone or Just scrolled | Lets him admit the pain himself. No lecture needed. |
+| 3 | `story_03_brief_me.jpg` | Question. Tell Alfie quietly | Private by design. Answer a few replies in Stories with names removed. |
+| 4 | `story_04_five_briefs.jpg` | Poll. Pass quietly or Ask him first | Teaches double opt in through play. He feels the control. |
+| 5 | `story_05_neighbourhood.jpg` | Poll. Soho or Vauxhall | Local pride and a vote on what opens next. Tag the areas. |
+| 6 | `story_06_night_pass.jpg` | Link. Reserve founding rate | The offer, stated plainly. Night pass £9.99. Nothing charged today. |
+| 7 | `story_07_when_ready.jpg` | Link. Reserve my spot | The gentle close. One discreet email when the area opens. No spam. No pressure. |
+
+### Soft action rules
+
+1. One action per story. Never stack a poll, a question and a link together.
+2. Questions before links. Earn three taps of play before asking for one tap of commitment.
+3. Language of invitation. When you are ready. If tonight suits. Quietly, in your own time. Never hurry, last chance or do not miss out unless a real deadline exists.
+4. Reply like Alfie. Short, warm, a little cheeky. Thank him for voting. Never chase a man who viewed and did nothing.
+5. Save the sequence as a Highlight called Start here. New visitors should be able to play through it in under a minute.
+6. Measure completion and sticker taps per story, then link taps on stories 6 and 7. The story where taps fall away is the story to rewrite.
