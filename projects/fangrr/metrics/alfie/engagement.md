@@ -48,14 +48,75 @@ Shortlist of 5 is fit plus confirmed available only. Engagement here is decision
 | Profile depth viewed | Profiles opened per shortlist | mean opens | profile_viewed | Track, not maximise | Deep browsing means Alfie is becoming a grid |
 | Refresh request rate | Men asking for another shortlist same window | refresh / viewed | shortlist_sent | Track, capped | Exhaustion or pickiness; never infinite swipe |
 
-## 4. Introduction and chat engagement
+## 4. Mutual interaction quality | chat open is not success
+
+An introduction is **not** a success when the chat opens, and not when both men say "hey". Both saying hey and then silence is a dead chat, counted as failure. Alfie is paid in trust for a finished job, so the funnel only counts progress towards a plan.
+
+### 4.1 Mutual interaction funnel
+
+| Stage | Definition, metadata only | Formula, stage conversion | Source event | Proposed target | Warning |
+|---|---|---|---|---|---|
+| 1. Opened | Double opt-in, chat opens | opened / double opt-ins, should be 100% | intro_opened | 100% | Open failure is product bug |
+| 2. Both replied, 2-way | Each man sends at least 1 message | both_replied / opened | message_sent, sender side only | Proposed 75% | Mutual yes then silence is ghost leakage |
+| 3. Substantive exchange | At least 3 turns each, or at least 6 messages total with both sides contributing, excluding a hey-only start that stops | substantive / opened | message_sent counts per side | Proposed 60% | Hey-death: politeness, no intent or no spark |
+| 4. Plan signals | Time, place, or host/travel discussed, via plan-card taps or consented classifier, not routine content reading | plan_signals / substantive | plan_signal, plan_card_used | Proposed 70% of substantive | Good chat, no logistics: chat theatre |
+| 5. Plan agreed | Both confirm time and place or host/travel in plan card | plan_agreed / opened | plan_agreed | Proposed 45% of opened | Alfie introduced, then abandoned them |
+| 6. Met | Meet confirmed in feedback or check-in | met / plan_agreed | meet_confirmed, feedback_submitted | Proposed 80% of plans | Ghost and no-show leakage |
+| 7. Good | Meet rated good by respondent, ideally both | good / feedback | feedback_submitted | Proposed 70% | Volume without quality |
+| 8. Hire again | Would hire Alfie again | hire_again / feedback | feedback_submitted | Proposed 60 to 70% | No repeat engine |
+
+Report every stage as count, conversion from previous stage, and conversion from opened. Small founding numbers: counts beside percentages, never percentage alone. Segment by window, peak day, cohort, and who was brief owner versus shortlisted man.
+
+### 4.2 Dead chat definitions
+
+| Type | Definition | Healthy or failure | Proposed watch level | Alfie response, proposal |
+|---|---|---|---|---|
+| Hey-only death | 1 to 2 messages total, greeting only, no reply or no third message within window, proposed 2 hours peak | Failure | Hey-death rate proposed under 20% of opened | One Alfie nudge with a specific opener from brief facts, then replacement shortlist offer |
+| One-sided | One man sends 3 or more, other sends 0, or ratio worse than 4 to 1 with no plan signal | Failure | Track, down trend | Nudge silent side once, discreetly; protect sender from chasing; reliability note if repeated |
+| Ghost after open | No message from one or both sides within proposed 60 minutes peak, 3 hours off-peak | Failure | Proposed under 15% of opened | Check availability was real; reliability score; ticket return proposal below |
+| Slow death | Substantive start, then no message for proposed 4 hours in-window or window ends with no plan signal | Failure, softer | Track median time to death | Alfie plan prompt: time, place, host/travel buttons; if no response, close politely |
+| Polite decline | Explicit not tonight or not a fit, in chat or one-tap close, with or without reason | **Healthy** | Track, never penalise | Thank, close, learn reason, offer replacement; a clear no beats a dead hey |
+| Plan then fade | Plan signals or agreed, then silence before meet | Serious failure | Proposed under 10% of plans | Reliability penalty path, no-show process if agreed, priority rebooking for stood-up man |
+| Unsafe or boundary push | Report, block, pressure after no, unsolicited explicit image | Safety failure | Zero tolerance | Safety flow, human review; never counted as engagement |
+
+### 4.3 Mutual interaction metrics
 
 | Metric | Definition | Formula | Source event | Proposed target | Warning |
 |---|---|---|---|---|---|
-| Chat reply rate | Intros where both reply | both_replied / intro_opened | intro_opened, message_sent | Proposed 70% | Mutual yes, then silence is ghosting leakage |
-| Time to first reply | Intro opened to first reply each side | median minutes | message_sent | Track peak | Momentum lost, plan never forms |
-| Chat depth | Messages before plan agreed | median messages | message_sent | Enough to plan, not maximise | Long chat, no meet is chat theatre |
-| Plan agreed rate | Intros agreeing time and place | plan_agreed / intros | plan_agreed | Link matching-quality | Alfie introduced, then abandoned them |
+| 2-way reply rate | Both men reply at least once | both_replied / opened | message_sent per side | Proposed 75% | Confirmed availability was not real |
+| Substantive rate | Reach stage 3 | substantive / opened | message_sent per side | Proposed 60% | Fit or why-him oversold spark |
+| Hey-death rate | Hey-only deaths | hey_only / opened | message_sent counts, chat_closed | Proposed under 20% | Alfie opens chats men do not want to continue |
+| One-sided rate | One-sided chats as defined | one_sided / opened | message_sent per side | Down trend | Congestion: popular men cannot reply to all |
+| Median turns each | Turns per man before plan or death | median turns, lower of two sides | message_sent | Track, enough to plan | Too few is death, too many no plan is theatre |
+| Median messages to plan | Messages before plan agreed | median messages, plan chats only | message_sent, plan_agreed | Track, not maximise | Long negotiation means plan help weak |
+| Time to substantive | Open to stage 3 reached | median minutes | intro_opened, message_sent | Proposed under 30 min peak | Tonight intent decays |
+| Time to first reply, each side | Open to first message, brief owner and shortlisted man separately | median minutes per side | message_sent | Track both | One side always slow is pool or congestion signal |
+| Plan conversion | Opened chats reaching plan agreed | plan_agreed / opened | plan_agreed | Proposed 45% | Core Alfie job metric |
+| Substantive to plan | Stage 3 chats reaching plan | plan_agreed / substantive | plan_agreed | Proposed 70% | Logistics friction, hosting/travel mismatch |
+| Dead-chat rate | Hey-only plus one-sided plus ghost plus slow death | dead / opened | chat_closed, derived | Proposed under 35%, falling | Headline failure rate beside plan conversion |
+| Polite decline rate | Explicit healthy closes | polite_decline / opened | chat_closed, decline_reason | Track, healthy | Rising with falling dead rate is improvement |
+| Replacement take-up | Dead or declined chat, man accepts replacement intro same window | replacement_accepted / offered | replacement_offered | Track | Alfie recovery working or not |
+| Alfie nudge rescue rate | Dead-risk chats reaching substantive or plan after one nudge | rescued / nudged | alfie_nudge_sent | Track, cap nudges | Nudges that never rescue are spam |
+
+### 4.4 Alfie intervention triggers, proposal not locked
+
+- **No reply, proposed 30 minutes peak:** one discreet nudge to silent side only, with plan buttons, never revealing the other man is waiting anxiously.
+- **Hey-only, proposed 45 minutes peak:** Alfie suggests a specific next message from brief facts to the man who can move it, draft for approval, never auto-sent.
+- **Substantive, no plan signal, proposed 90 minutes peak:** Alfie plan prompt to both, time, place, host/travel one-tap card.
+- **Dead by definition:** close politely, ask one-tap reason, offer replacement shortlist if window and pool allow. Do not keep dead chats open to inflate engagement.
+- **Ticket policy proposal, monetisation parked:** ticket is torn only on mutual opt-in per current model, but if chat dies hey-only or ghost with no substantive exchange, propose ticket returned or replacement intro free. Confirm in ../../decisions.md before promising. Founding free pass: pass restored on hey-death or ghost, not on polite decline after substantive chat or on plan-then-fade by the pass holder.
+- **Reliability:** repeated ghost after open or plan-then-fade lowers ranking and can pause pool entry. Polite decline never lowers reliability. One-sided sender is protected, not penalised for enthusiasm within bounds.
+
+### 4.5 Privacy | metadata, not reading chats
+
+Metrics use metadata only: message counts per side, timestamps, turn counts, plan-card taps, close reason, report or block flags. Alfie does **not** read chat content to compute engagement metrics.
+
+Plan signals come from structured plan-card use first. Any content classifier for time or place signals needs explicit consent, on-device or minimised processing, DPIA, and legal review, see ../../business/legal-risk-register.md. Content review is only for reported safety cases, human moderation, or small consented quality sampling with clear notice, never bulk metric mining, never ad or analytics SDKs, never training on private chats without explicit consent.
+
+### 4.6 Chat and draft engagement, supporting metrics
+
+| Metric | Definition | Formula | Source event | Proposed target | Warning |
+|---|---|---|---|---|---|
 | Contact share rate | Intros sharing phone or socials | shared / intros | contact_shared | Track, allowed | Do not block; keep plan and safety in app |
 | Draft approval rate | Alfie draft messages approved without edit | approved_unedited / drafts shown | draft_approved | Proposed 60%, rising | Low means voice is slop; high too fast may mean rubber-stamping |
 | Draft edit distance | How much men rewrite Alfie drafts | mean edit share | draft_approved | Down trend | Tone or facts wrong |
@@ -98,7 +159,7 @@ Segment every step by cluster, day, window, and cohort. Founding 50 first.
 | Step 1 check-in and brief | Ping delivered | Brief submitted | Ping ignore, brief abandon | Ritual timing or brief length |
 | Step 2 shortlist | Shortlist sent | At least one opt-in tap | View without decide | Fit, why-him, or availability stale |
 | Step 3 double opt-in | Opt-in tap | Both yes, chat opens | One-sided yes expiry | Other side not truly confirmed |
-| Step 4 introduction | Chat opens | Plan agreed | Reply silence, chat theatre | Ghosting, weak plan help |
+| Step 4 introduction | Chat opens | Plan agreed | Hey-death, one-sided, ghost, slow death, no plan | Ghosting, weak plan help |
 | Step 5 meet and feedback | Plan agreed | Feedback submitted | No-show, feedback silence | Reliability and outcome-data loss |
 
 ## 8. Cohorts and peak engagement

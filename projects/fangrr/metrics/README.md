@@ -6,7 +6,7 @@
 
 **Good introductions per week that both men wanted, confirmed, and would repeat.**
 
-Not downloads. Not messages. Not time in app. Fangrr wins when Alfie or Meika finishes the job: right person, pleasant experience, no wasted time.
+Not downloads. Not messages. Not chats opened, and not both men saying hey. Not time in app. Fangrr wins when Alfie or Meika finishes the job: right person, pleasant experience, no wasted time.
 
 ## Alfie vs Meika | never mix these
 
@@ -38,7 +38,7 @@ Shared foundation metrics live in [shared/](shared/): adoption funnel, trust and
 - [shared/dashboard.md](shared/dashboard.md)
 - [alfie/liquidity.md](alfie/liquidity.md)
 - [alfie/matching-quality.md](alfie/matching-quality.md)
-- [alfie/engagement.md](alfie/engagement.md) | check-in, brief, decision, chat, feedback, repeat
+- [alfie/engagement.md](alfie/engagement.md) | check-in, brief, decision, mutual interaction and dead chats, feedback, repeat
 - [alfie/business.md](alfie/business.md) | parked
 - [meika/matching-quality.md](meika/matching-quality.md) | parked
 - [meika/business.md](meika/business.md) | parked
