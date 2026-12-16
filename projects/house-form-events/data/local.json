@@ -5,8 +5,8 @@
     {
       "check": {
         "cadence": "monthly",
-        "next_check": "2027-01-16",
-        "reason": "Verified weekly jam; recheck term dates/price monthly.",
+        "next_check": "2026-12-23",
+        "reason": "Term break after 17 Dec 2026; confirm January restart date with organiser/Instagram before the board shows a January session.",
         "source_ids": [
           "organiser-submissions"
         ]
@@ -17,19 +17,27 @@
       "id": "houstyle-london-weekly-session",
       "instagram": "freedomfightersarts",
       "last_verified": "2026-12-16",
-      "name": "House Dance Jam — Freedom Fighters Arts",
+      "name": "House Dance Jam \u2014 Freedom Fighters Arts",
       "organizer": "Freedom Fighters Arts",
       "organizer_id": "freedom-fighters-arts",
       "price": {
         "amount": 4,
         "currency": "GBP",
-        "summary": "£4 drop-in, pay on door. Hosted by Chiara; all levels, sometimes live DJ. Term-time (August break, last of 2026 on 17 Dec)."
+        "summary": "\u00a34 drop-in, pay on door. Hosted by Chiara; all levels, sometimes live DJ. Term-time (August break, last of 2026 on 17 Dec)."
       },
       "recurrence": {
         "day": "thursday",
         "frequency": "weekly",
         "time": "19:00-21:00",
-        "timezone": "Europe/London"
+        "timezone": "Europe/London",
+        "breaks": [
+          {
+            "from": "2026-12-18",
+            "to": null,
+            "label": "Term break \u2014 last session of 2026 was Thu 17 Dec; restart date TBA, check Instagram",
+            "source_url": "https://www.freedomfightersarts.com/about-3"
+          }
+        ]
       },
       "source_url": "https://www.freedomfightersarts.com/about-3",
       "status": "verified",
@@ -58,7 +66,7 @@
       "price": {
         "amount": null,
         "currency": "GBP",
-        "summary": "TBA — unverified candidate"
+        "summary": "TBA \u2014 unverified candidate"
       },
       "recurrence": {
         "day": "tuesday",
@@ -75,8 +83,8 @@
     {
       "check": {
         "cadence": "monthly",
-        "next_check": "2027-01-16",
-        "reason": "Verified on organiser site; monthly recheck.",
+        "next_check": "2026-12-23",
+        "reason": "Venue closed Fri 25 Dec 2026 and Fri 1 Jan 2027; confirm Rain Crew has not relocated those sessions and recheck January dates.",
         "source_ids": [
           "organiser-submissions"
         ]
@@ -87,7 +95,7 @@
       "id": "rain-crew-charing-cross-friday",
       "instagram": "raincrew",
       "last_verified": "2026-12-16",
-      "name": "Rain Crew free open training — Charing Cross Library",
+      "name": "Rain Crew free open training \u2014 Charing Cross Library",
       "organizer": "Rain Crew",
       "organizer_id": "rain-crew",
       "price": {
@@ -99,7 +107,21 @@
         "day": "friday",
         "frequency": "weekly",
         "time": "19:00-21:00",
-        "timezone": "Europe/London"
+        "timezone": "Europe/London",
+        "breaks": [
+          {
+            "from": "2026-12-25",
+            "to": "2026-12-25",
+            "label": "No session \u2014 Charing Cross Library closed Christmas Day",
+            "source_url": "https://www.westminster.gov.uk/leisure-libraries-and-community/library-opening-times-and-contact-details/library-holiday-opening-times"
+          },
+          {
+            "from": "2027-01-01",
+            "to": "2027-01-01",
+            "label": "No session \u2014 Charing Cross Library closed New Year's Day",
+            "source_url": "https://www.westminster.gov.uk/leisure-libraries-and-community/library-opening-times-and-contact-details/library-holiday-opening-times"
+          }
+        ]
       },
       "source_url": "https://www.raincrewuk.com/classes",
       "status": "verified",
@@ -128,7 +150,7 @@
       "price": {
         "amount": null,
         "currency": "GBP",
-        "summary": "TBA — unverified candidate"
+        "summary": "TBA \u2014 unverified candidate"
       },
       "recurrence": {
         "day": null,
@@ -146,7 +168,8 @@
   "rules": [
     "Consumer renders ONLY status:verified records. Candidates are scout work-in-progress, never shown publicly.",
     "Verify recurrence, venue, price and organiser with organiser/Instagram (Tier 1/3) before flipping candidate -> verified; set source_url + last_verified at that moment.",
-    "Seeded 2026-12-16 from Houstyle London WhatsApp aggregate analysis — chat mentions are signals, not facts."
+    "Seeded 2026-12-16 from Houstyle London WhatsApp aggregate analysis \u2014 chat mentions are signals, not facts.",
+    "Consumer must suppress any occurrence falling inside recurrence.breaks (to:null = open-ended pause until scout confirms restart) and show the break label instead of a session."
   ],
   "version": 1
 }
