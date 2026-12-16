@@ -9,6 +9,10 @@ Four-week beta rhythm. Founder voice, aggregate learning only, no member identif
 | 3 | Beta weekend one: discreet reminders to members only. Public post afterwards with aggregate numbers if safe to share. | Fill windows, prove the loop, capture feedback. |
 | 4 | Beta weekend two, lessons learned, waitlist by area, next cluster question. | Repeat intent, waitlist demand, expansion evidence. |
 
+## Alfie persona photos
+
+Official Alfie persona photos for social accounts live in [social/persona-photos/](social/persona-photos/README.md). They must not be presented as a real member or match.
+
 ## Standing rules
 
 - No member photos, chats, exact locations, or identifiable outcomes.
