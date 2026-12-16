@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "consumer_contract": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "feed": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "layers": {
+      "items": {
+        "properties": {
+          "candidates": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "file": {
+            "type": "string"
+          },
+          "id": {
+            "pattern": "^[a-z0-9-]+$",
+            "type": "string"
+          },
+          "records": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "room": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "schema": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verified": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "version": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "file",
+          "records"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "scout_contract": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "version": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "version",
+    "generated_at",
+    "layers"
+  ],
+  "title": "House Form community data index",
+  "type": "object"
+}

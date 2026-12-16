@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "coverage": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "rules": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "spaces": {
+      "items": {
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "verified"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "last_verified": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ],
+        "properties": {
+          "access": {
+            "enum": [
+              "public",
+              "bookable",
+              "members",
+              "students",
+              "unknown"
+            ]
+          },
+          "address": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "city": {
+            "pattern": "^[a-z0-9-]+$",
+            "type": "string"
+          },
+          "city_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cost": {
+            "properties": {
+              "amount": {
+                "minimum": 0,
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "currency": {
+                "pattern": "^[A-Z]{3}$",
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "amount",
+              "currency",
+              "summary"
+            ],
+            "type": "object"
+          },
+          "country": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "floor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "id": {
+            "pattern": "^[a-z0-9-]+$",
+            "type": "string"
+          },
+          "instagram": {
+            "pattern": "^[A-Za-z0-9_.]+$",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "last_verified": {
+            "format": "date",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "noise_policy": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_website": {
+            "format": "uri",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_url": {
+            "format": "uri",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "candidate",
+              "verified",
+              "closed"
+            ]
+          },
+          "verification_needed": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "city",
+          "access",
+          "cost",
+          "status",
+          "source_url",
+          "last_verified"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "version": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "version",
+    "spaces"
+  ],
+  "title": "House Form training spaces",
+  "type": "object"
+}

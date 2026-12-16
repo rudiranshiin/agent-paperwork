@@ -1,0 +1,152 @@
+{
+  "coverage": "Local recurring layer per city; London seeded as candidates only",
+  "generated_at": "2026-12-16T00:00:00Z",
+  "local": [
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "houstyle-london-weekly-session",
+      "instagram": null,
+      "last_verified": null,
+      "name": "Houstyle London weekly session",
+      "organizer": "Houstyle London (to confirm)",
+      "organizer_id": null,
+      "price": {
+        "amount": null,
+        "currency": "GBP",
+        "summary": "TBA — unverified candidate"
+      },
+      "recurrence": {
+        "day": null,
+        "frequency": "weekly",
+        "time": null,
+        "timezone": "Europe/London"
+      },
+      "source_url": null,
+      "status": "candidate",
+      "type": "session",
+      "venue": null,
+      "verification_needed": "Confirm weekday/time/venue/price and who runs it; chat shows a weekly session with last of 2026 on 17 Dec."
+    },
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "csm-kings-cross-tuesday-training",
+      "instagram": null,
+      "last_verified": null,
+      "name": "Central Saint Martins King's Cross training",
+      "organizer": null,
+      "organizer_id": null,
+      "price": {
+        "amount": null,
+        "currency": "GBP",
+        "summary": "TBA — unverified candidate"
+      },
+      "recurrence": {
+        "day": "tuesday",
+        "frequency": "weekly",
+        "time": null,
+        "timezone": "Europe/London"
+      },
+      "source_url": null,
+      "status": "candidate",
+      "type": "training",
+      "venue": "Central Saint Martins campus, King's Cross",
+      "verification_needed": "Confirm public access, exact time/floor, cost, and whether house dancers are welcome or it is student-only."
+    },
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "rain-crew-charing-cross-friday",
+      "instagram": "raincrew",
+      "last_verified": null,
+      "name": "Rain Crew free space — Charing Cross Library",
+      "organizer": "Rain Crew",
+      "organizer_id": null,
+      "price": {
+        "amount": 0,
+        "currency": "GBP",
+        "summary": "Free (per chat — unverified)"
+      },
+      "recurrence": {
+        "day": "friday",
+        "frequency": "weekly",
+        "time": "19:00-21:00",
+        "timezone": "Europe/London"
+      },
+      "source_url": null,
+      "status": "candidate",
+      "type": "session",
+      "venue": "Charing Cross Library",
+      "verification_needed": "Confirm with @raincrew: still running, house welcome (chat says mostly breakers), booking needed?"
+    },
+    {
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2026-12-23",
+        "reason": "Candidate from community chat analysis; verify with organiser/Instagram before any publish.",
+        "source_ids": [
+          "organiser-submissions"
+        ]
+      },
+      "city": "london",
+      "city_label": "London",
+      "country": "UK",
+      "id": "southbank-training",
+      "instagram": null,
+      "last_verified": null,
+      "name": "Southbank training spot",
+      "organizer": null,
+      "organizer_id": null,
+      "price": {
+        "amount": null,
+        "currency": "GBP",
+        "summary": "TBA — unverified candidate"
+      },
+      "recurrence": {
+        "day": null,
+        "frequency": "weekly",
+        "time": null,
+        "timezone": "Europe/London"
+      },
+      "source_url": null,
+      "status": "candidate",
+      "type": "training",
+      "venue": "Southbank Centre",
+      "verification_needed": "Confirm schedule/floor: chat members asked for the Southbank schedule; find official source."
+    }
+  ],
+  "rules": [
+    "Consumer renders ONLY status:verified records. Candidates are scout work-in-progress, never shown publicly.",
+    "Verify recurrence, venue, price and organiser with organiser/Instagram (Tier 1/3) before flipping candidate -> verified; set source_url + last_verified at that moment.",
+    "Seeded 2026-12-16 from Houstyle London WhatsApp aggregate analysis — chat mentions are signals, not facts."
+  ],
+  "version": 1
+}

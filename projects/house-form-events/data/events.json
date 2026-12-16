@@ -3,6 +3,15 @@
   "events": [
     {
       "benchmark_note": null,
+      "check": {
+        "cadence": "weekly",
+        "next_check": "2026-12-23",
+        "reason": "Dated within 120 days: weekly re-check for price/registration changes.",
+        "source_ids": [
+          "sdf-official",
+          "cyphly"
+        ]
+      },
       "city": "Amsterdam",
       "country": "Netherlands",
       "dates_label": "5–7 Feb 2027",
@@ -10,6 +19,11 @@
       "id": "sdf-weekender-2027",
       "last_verified": "2026-12-15",
       "name": "Summer Dance Forever Weekender 2027",
+      "official_website": "https://www.summerdanceforever.com",
+      "organizer": "Summer Dance Forever",
+      "organizer_id": "summer-dance-forever",
+      "organizer_instagram": "summerdanceforever",
+      "prediction": null,
       "price": {
         "currency": "EUR",
         "from": 25,
@@ -36,16 +50,21 @@
       "scope": "international",
       "source_label": "Summer Dance Forever official FAQ (dates); Cyphly listing (prices)",
       "source_url": "https://www.summerdanceforever.com/info/faq",
-      "official_website": "https://www.summerdanceforever.com",
       "start": "2027-02-05",
       "status": "verified",
-      "type": "festival-battle",
-      "prediction": null,
-      "organizer": "Summer Dance Forever",
-      "organizer_instagram": "summerdanceforever"
+      "type": "festival-battle"
     },
     {
       "benchmark_note": null,
+      "check": {
+        "cadence": "weekly",
+        "next_check": "2026-12-23",
+        "reason": "Dated within 120 days: weekly re-check for price/registration changes.",
+        "source_ids": [
+          "flavourama-official",
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Vienna",
       "country": "Austria",
       "dates_label": "11–14 Feb 2027",
@@ -53,6 +72,11 @@
       "id": "flavourama-qualifier-2027",
       "last_verified": "2026-12-15",
       "name": "Flavourama Europe Qualifier 2027",
+      "official_website": "https://flavouramabattle.com",
+      "organizer": "Flavourama",
+      "organizer_id": "flavourama",
+      "organizer_instagram": "flavouramafestival",
+      "prediction": null,
       "price": {
         "currency": "EUR",
         "from": 50,
@@ -69,16 +93,20 @@
       "scope": "international",
       "source_label": "Flavourama official site",
       "source_url": "https://flavouramabattle.com/",
-      "official_website": "https://flavouramabattle.com",
       "start": "2027-02-11",
       "status": "verified",
-      "type": "qualifier",
-      "prediction": null,
-      "organizer": "Flavourama",
-      "organizer_instagram": "flavouramafestival"
+      "type": "qualifier"
     },
     {
       "benchmark_note": null,
+      "check": {
+        "cadence": "weekly",
+        "next_check": "2026-12-23",
+        "reason": "Dated within 120 days: weekly re-check for price/registration changes.",
+        "source_ids": [
+          "cyphly"
+        ]
+      },
       "city": "Paris",
       "country": "France",
       "dates_label": "13–14 Mar 2027",
@@ -86,6 +114,11 @@
       "id": "juste-debout-paris-2027",
       "last_verified": "2026-12-15",
       "name": "Juste Debout Paris 2027",
+      "official_website": "https://www.juste-debout.com/en/",
+      "organizer": "Juste Debout",
+      "organizer_id": "juste-debout",
+      "organizer_instagram": "justedebout_officiel",
+      "prediction": null,
       "price": {
         "currency": "EUR",
         "from": null,
@@ -96,16 +129,21 @@
       "scope": "international",
       "source_label": "Juste Debout — official tour programme",
       "source_url": "https://www.juste-debout.com/en/#programme",
-      "official_website": "https://www.juste-debout.com/en/",
       "start": "2027-03-13",
       "status": "verified",
-      "type": "festival-battle",
-      "prediction": null,
-      "organizer": "Juste Debout",
-      "organizer_instagram": "justedebout_officiel"
+      "type": "festival-battle"
     },
     {
       "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition ran 28 Jun–5 Jul 2026, 8 days, 30+ hours of workshops, €1,000 all-in on site.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "deep-in-house-official",
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Świeradów-Zdrój",
       "country": "Poland",
       "dates_label": "2027 dates TBA — watching",
@@ -113,6 +151,44 @@
       "id": "deep-in-house-camp",
       "last_verified": "2026-12-15",
       "name": "Deep in House Camp",
+      "official_website": "https://www.deepinhouse.eu",
+      "organizer": "Deep in House",
+      "organizer_id": "deep-in-house",
+      "organizer_instagram": "deep_in_house_camp",
+      "prediction": {
+        "dates": {
+          "basis": "2026 (6th ed.) ran 28 Jun–5 Jul; 2025 (5th ed.) was running 1 Jul and recapped 6–8 Jul, so also ended early July. Exact 2024/2025 dates not verified, window stays wide.",
+          "confidence": "medium",
+          "label": "Predicted: late Jun – early Jul 2027",
+          "window_end": "2027-07-11",
+          "window_start": "2027-06-27"
+        },
+        "history": [
+          {
+            "edition": 2025,
+            "end": null,
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DLxqdmysTP_/",
+            "start": null
+          },
+          {
+            "edition": 2026,
+            "end": "2026-07-05",
+            "price_from": 1000,
+            "source_url": "https://www.deepinhouse.eu/",
+            "start": "2026-06-28"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Only verified price is 2026 full package €1,000; +0–10%.",
+          "confidence": "medium",
+          "currency": "EUR",
+          "high": 1100,
+          "label": "Predicted: €1,000–€1,100",
+          "low": 1000
+        }
+      },
       "price": {
         "currency": "EUR",
         "from": null,
@@ -123,49 +199,20 @@
       "scope": "international",
       "source_label": "Deep in House official site",
       "source_url": "https://www.deepinhouse.eu/",
-      "official_website": "https://www.deepinhouse.eu",
       "start": null,
       "status": "verified",
-      "type": "residential-camp",
-      "prediction": {
-        "dates": {
-          "window_start": "2027-06-27",
-          "window_end": "2027-07-11",
-          "label": "Predicted: late Jun – early Jul 2027",
-          "confidence": "medium",
-          "basis": "2026 (6th ed.) ran 28 Jun–5 Jul; 2025 (5th ed.) was running 1 Jul and recapped 6–8 Jul, so also ended early July. Exact 2024/2025 dates not verified, window stays wide."
-        },
-        "price": {
-          "low": 1000,
-          "high": 1100,
-          "currency": "EUR",
-          "label": "Predicted: €1,000–€1,100",
-          "confidence": "medium",
-          "basis": "Only verified price is 2026 full package €1,000; +0–10%."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2025,
-            "start": null,
-            "end": null,
-            "price_from": null,
-            "source_url": "https://www.instagram.com/p/DLxqdmysTP_/"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-06-28",
-            "end": "2026-07-05",
-            "price_from": 1000,
-            "source_url": "https://www.deepinhouse.eu/"
-          }
-        ]
-      },
-      "organizer": "Deep in House",
-      "organizer_instagram": "deep_in_house_camp"
+      "type": "residential-camp"
     },
     {
       "benchmark_note": null,
+      "check": {
+        "cadence": "weekly",
+        "next_check": "2026-12-23",
+        "reason": "Dated within 120 days: weekly re-check for price/registration changes.",
+        "source_ids": [
+          "cyphly"
+        ]
+      },
       "city": "London",
       "country": "UK",
       "dates_label": "7 Mar 2027",
@@ -173,6 +220,38 @@
       "id": "juste-debout-london-prelims-2027",
       "last_verified": "2026-12-15",
       "name": "Juste Debout London Prelims 2027",
+      "official_website": "https://www.juste-debout.com/en/",
+      "organizer": "Juste Debout",
+      "organizer_id": "juste-debout",
+      "organizer_instagram": "justedebout_officiel",
+      "prediction": {
+        "dates": null,
+        "history": [
+          {
+            "edition": 2025,
+            "end": "2025-02-16",
+            "price_from": 20,
+            "source_url": "https://www.tickettailor.com/events/jduk/1488860",
+            "start": "2025-02-16"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-02-28",
+            "price_from": 25,
+            "source_url": "https://www.tickettailor.com/events/jduk/2089297",
+            "start": "2026-02-28"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Advance event ticket £20 (2025) → £25 (2026), +25% once; range = flat to repeat growth.",
+          "confidence": "low",
+          "currency": "GBP",
+          "high": 31,
+          "label": "Predicted: £25–£31",
+          "low": 25
+        }
+      },
       "price": {
         "currency": "GBP",
         "from": null,
@@ -183,43 +262,20 @@
       "scope": "international",
       "source_label": "Juste Debout — official tour programme",
       "source_url": "https://www.juste-debout.com/en/#programme",
-      "official_website": "https://www.juste-debout.com/en/",
       "start": "2027-03-07",
       "status": "verified",
-      "type": "prelim",
-      "prediction": {
-        "dates": null,
-        "price": {
-          "low": 25,
-          "high": 31,
-          "currency": "GBP",
-          "label": "Predicted: £25–£31",
-          "confidence": "low",
-          "basis": "Advance event ticket £20 (2025) → £25 (2026), +25% once; range = flat to repeat growth."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2025,
-            "start": "2025-02-16",
-            "end": "2025-02-16",
-            "price_from": 20,
-            "source_url": "https://www.tickettailor.com/events/jduk/1488860"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-02-28",
-            "end": "2026-02-28",
-            "price_from": 25,
-            "source_url": "https://www.tickettailor.com/events/jduk/2089297"
-          }
-        ]
-      },
-      "organizer": "Juste Debout",
-      "organizer_instagram": "justedebout_officiel"
+      "type": "prelim"
     },
     {
       "benchmark_note": "Benchmark only (past edition, not a current price): 2026 edition 19–22 Aug 2026 — full 4-day pass €180 launch / €250 later, day pass €60/€70, single class €25.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "cyphly"
+        ]
+      },
       "city": "Athis-Mons",
       "country": "France",
       "dates_label": "Next edition TBA — watching",
@@ -227,6 +283,51 @@
       "id": "house-music-dance-festival-athis-mons",
       "last_verified": "2026-12-15",
       "name": "House Music & Dance Festival",
+      "official_website": null,
+      "organizer": "House Music & Dance Festival",
+      "organizer_id": "house-music-and-dance-festival",
+      "organizer_instagram": "housemusicanddancefestival",
+      "prediction": {
+        "dates": {
+          "basis": "2024: 26–28 Aug (Athis-Mons), 2025: 25–27 Aug (Paris), 2026: 19–22 Aug (Athis-Mons) — always late August, city moves, 2026 started earlier as it grew to 4 days.",
+          "confidence": "medium",
+          "label": "Predicted: mid–late Aug 2027",
+          "window_end": "2027-08-29",
+          "window_start": "2027-08-16"
+        },
+        "history": [
+          {
+            "edition": 2024,
+            "end": "2024-08-28",
+            "price_from": null,
+            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/371573-u-house-music-dance-festival-2024-summer-2024-house-dance-camp-in-paris-stage-de-danse-du-26-aout-au-28-aout-2024",
+            "start": "2024-08-26"
+          },
+          {
+            "edition": 2025,
+            "end": "2025-08-27",
+            "price_from": 200,
+            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/516114-u-house-music-dance-festival-2025-summer-edition-paris-house-dance-camp-dates-august-2527-2025-du-25-au-27-aout-2025",
+            "start": "2025-08-25"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-08-22",
+            "price_from": 180,
+            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/626512-u-house-music-dance-festival-2026-hip-hop-house-dance-summer-week-paris",
+            "start": "2026-08-19"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Full pass €200 (2025); 2026 €180 launch / €250 late. No clean growth trend; range spans launch-to-late tiers +10%.",
+          "confidence": "low",
+          "currency": "EUR",
+          "high": 275,
+          "label": "Predicted: €180–€275 full pass",
+          "low": 180
+        }
+      },
       "price": {
         "currency": "EUR",
         "from": null,
@@ -237,64 +338,32 @@
       "scope": "international",
       "source_label": "Cyphly — Paris area listings",
       "source_url": "https://cyphly.com/en/events/city/paris",
-      "official_website": null,
       "start": null,
       "status": "verified",
-      "type": "festival-battle",
-      "prediction": {
-        "dates": {
-          "window_start": "2027-08-16",
-          "window_end": "2027-08-29",
-          "label": "Predicted: mid–late Aug 2027",
-          "confidence": "medium",
-          "basis": "2024: 26–28 Aug (Athis-Mons), 2025: 25–27 Aug (Paris), 2026: 19–22 Aug (Athis-Mons) — always late August, city moves, 2026 started earlier as it grew to 4 days."
-        },
-        "price": {
-          "low": 180,
-          "high": 275,
-          "currency": "EUR",
-          "label": "Predicted: €180–€275 full pass",
-          "confidence": "low",
-          "basis": "Full pass €200 (2025); 2026 €180 launch / €250 late. No clean growth trend; range spans launch-to-late tiers +10%."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2024,
-            "start": "2024-08-26",
-            "end": "2024-08-28",
-            "price_from": null,
-            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/371573-u-house-music-dance-festival-2024-summer-2024-house-dance-camp-in-paris-stage-de-danse-du-26-aout-au-28-aout-2024"
-          },
-          {
-            "edition": 2025,
-            "start": "2025-08-25",
-            "end": "2025-08-27",
-            "price_from": 200,
-            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/516114-u-house-music-dance-festival-2025-summer-edition-paris-house-dance-camp-dates-august-2527-2025-du-25-au-27-aout-2025"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-08-19",
-            "end": "2026-08-22",
-            "price_from": 180,
-            "source_url": "https://too-high-spirit.assoconnect.com/collect/description/626512-u-house-music-dance-festival-2026-hip-hop-house-dance-summer-week-paris"
-          }
-        ]
-      },
-      "organizer": "House Music & Dance Festival",
-      "organizer_instagram": "housemusicanddancefestival"
+      "type": "festival-battle"
     },
     {
-      "id": "sdf-summer-2027",
-      "name": "Summer Dance Forever 2027",
-      "type": "festival-battle",
-      "scope": "international",
+      "benchmark_note": null,
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "sdf-official"
+        ]
+      },
       "city": "Amsterdam",
       "country": "Netherlands",
-      "start": "2027-08-24",
-      "end": "2027-08-30",
       "dates_label": "24–30 Aug 2027",
+      "end": "2027-08-30",
+      "id": "sdf-summer-2027",
+      "last_verified": "2026-12-15",
+      "name": "Summer Dance Forever 2027",
+      "official_website": "https://www.summerdanceforever.com",
+      "organizer": "Summer Dance Forever",
+      "organizer_id": "summer-dance-forever",
+      "organizer_instagram": "summerdanceforever",
+      "prediction": null,
       "price": {
         "currency": "EUR",
         "from": null,
@@ -302,668 +371,775 @@
         "tiers": []
       },
       "registration": "Dates announced on official FAQ; programme and prices TBA",
+      "scope": "international",
       "source_label": "Summer Dance Forever official FAQ",
       "source_url": "https://www.summerdanceforever.com/info/faq",
-      "official_website": "https://www.summerdanceforever.com",
-      "last_verified": "2026-12-15",
+      "start": "2027-08-24",
       "status": "verified",
-      "benchmark_note": null,
-      "prediction": null,
-      "organizer": "Summer Dance Forever",
-      "organizer_instagram": "summerdanceforever"
+      "type": "festival-battle"
     },
     {
-      "id": "freestyle-lab-summer-camp-2027-week-1",
-      "name": "Freestyle Lab Summer Camp 2027 — Week 1",
-      "type": "residential-camp",
-      "scope": "international",
+      "benchmark_note": null,
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Dworp",
       "country": "Belgium",
-      "start": "2027-07-12",
-      "end": "2027-07-18",
       "dates_label": "12–18 Jul 2027",
+      "end": "2027-07-18",
+      "id": "freestyle-lab-summer-camp-2027-week-1",
+      "last_verified": "2026-12-15",
+      "name": "Freestyle Lab Summer Camp 2027 — Week 1",
+      "official_website": "https://freestylelab.be",
+      "organizer": "Freestyle Lab",
+      "organizer_id": "freestyle-lab",
+      "organizer_instagram": "freestyle.lab",
+      "prediction": null,
       "price": {
-        "summary": "€895 full package",
-        "from": 895,
         "currency": "EUR",
+        "from": 895,
+        "summary": "€895 full package",
         "tiers": [
           {
-            "label": "One week, full access",
             "amount": 895,
+            "label": "One week, full access",
             "note": "6 nights, 3 meals/day, 50+ hrs workshops"
           },
           {
-            "label": "Both weeks",
             "amount": 1600,
+            "label": "Both weeks",
             "note": "Week 1 + Week 2"
           }
         ]
       },
       "registration": "Open via official camps page; 50 places/week. Multi-style camp with recurring house faculty; 2027 house coaches TBA.",
+      "scope": "international",
       "source_label": "Freestyle Lab official camps page",
       "source_url": "https://freestylelab.be/summercamps/",
-      "official_website": "https://freestylelab.be",
-      "last_verified": "2026-12-15",
+      "start": "2027-07-12",
       "status": "verified",
-      "benchmark_note": null,
-      "prediction": null,
-      "organizer": "Freestyle Lab",
-      "organizer_instagram": "freestyle.lab"
+      "type": "residential-camp"
     },
     {
-      "id": "freestyle-lab-summer-camp-2027-week-2",
-      "name": "Freestyle Lab Summer Camp 2027 — Week 2",
-      "type": "residential-camp",
-      "scope": "international",
+      "benchmark_note": null,
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Dworp",
       "country": "Belgium",
-      "start": "2027-08-08",
-      "end": "2027-08-14",
       "dates_label": "8–14 Aug 2027",
+      "end": "2027-08-14",
+      "id": "freestyle-lab-summer-camp-2027-week-2",
+      "last_verified": "2026-12-15",
+      "name": "Freestyle Lab Summer Camp 2027 — Week 2",
+      "official_website": "https://freestylelab.be",
+      "organizer": "Freestyle Lab",
+      "organizer_id": "freestyle-lab",
+      "organizer_instagram": "freestyle.lab",
+      "prediction": null,
       "price": {
-        "summary": "€895 full package",
-        "from": 895,
         "currency": "EUR",
+        "from": 895,
+        "summary": "€895 full package",
         "tiers": [
           {
-            "label": "One week, full access",
             "amount": 895,
+            "label": "One week, full access",
             "note": "6 nights, 3 meals/day, 50+ hrs workshops"
           },
           {
-            "label": "Both weeks",
             "amount": 1600,
+            "label": "Both weeks",
             "note": "Week 1 + Week 2"
           }
         ]
       },
       "registration": "Open via official camps page; 50 places/week. Multi-style camp with recurring house faculty; 2027 house coaches TBA.",
+      "scope": "international",
       "source_label": "Freestyle Lab official camps page",
       "source_url": "https://freestylelab.be/summercamps/",
-      "official_website": "https://freestylelab.be",
-      "last_verified": "2026-12-15",
+      "start": "2027-08-08",
       "status": "verified",
-      "benchmark_note": null,
-      "prediction": null,
-      "organizer": "Freestyle Lab",
-      "organizer_instagram": "freestyle.lab"
+      "type": "residential-camp"
     },
     {
-      "id": "hyper-week-2027",
-      "name": "Hyper Week 2027",
-      "type": "residential-camp",
-      "scope": "international",
+      "benchmark_note": null,
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Catania",
       "country": "Italy",
-      "start": "2027-07-18",
-      "end": "2027-07-25",
       "dates_label": "18–25 Jul 2027",
+      "end": "2027-07-25",
+      "id": "hyper-week-2027",
+      "last_verified": "2026-12-15",
+      "name": "Hyper Week 2027",
+      "official_website": "https://www.pjd.it",
+      "organizer": "Project Just Dance",
+      "organizer_id": "project-just-dance",
+      "organizer_instagram": "hyperweek_pjd",
+      "prediction": null,
       "price": {
-        "summary": "Price TBA",
-        "from": null,
         "currency": "EUR",
+        "from": null,
+        "summary": "Price TBA",
         "tiers": []
       },
       "registration": "Not yet open — stay tuned (official site). Multi-style camp with recurring house faculty; 2027 house coaches TBA.",
+      "scope": "international",
       "source_label": "Project Just Dance official site",
       "source_url": "https://www.pjd.it/contact/",
-      "official_website": "https://www.pjd.it",
-      "last_verified": "2026-12-15",
+      "start": "2027-07-18",
       "status": "verified",
-      "benchmark_note": null,
-      "prediction": null,
-      "organizer": "Project Just Dance",
-      "organizer_instagram": "hyperweek_pjd"
+      "type": "residential-camp"
     },
     {
-      "id": "free-spirit-festival",
-      "name": "Free Spirit Festival",
-      "type": "festival-battle",
-      "scope": "international",
+      "benchmark_note": "Benchmark only (past edition): 20–26 Jul 2026 at Tanzhaus NRW, Spirit of House 1vs1/2vs2.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Düsseldorf",
       "country": "Germany",
-      "start": null,
-      "end": null,
       "dates_label": "2027 dates TBA — watching",
-      "price": {
-        "summary": "2027 price TBA",
-        "from": null,
-        "currency": "EUR",
-        "tiers": []
-      },
-      "registration": "2027 not announced yet — watching",
-      "source_label": "Free Spirit Festival official site",
-      "source_url": "https://www.free-spirit-festival.com/",
-      "official_website": "https://www.free-spirit-festival.com",
+      "end": null,
+      "id": "free-spirit-festival",
       "last_verified": "2026-12-15",
-      "status": "verified",
-      "benchmark_note": "Benchmark only (past edition): 20–26 Jul 2026 at Tanzhaus NRW, Spirit of House 1vs1/2vs2.",
+      "name": "Free Spirit Festival",
+      "official_website": "https://www.free-spirit-festival.com",
+      "organizer": "Free Spirit Festival",
+      "organizer_id": "free-spirit-festival",
+      "organizer_instagram": "freespiritfestival",
       "prediction": {
         "dates": {
-          "window_start": "2027-07-18",
-          "window_end": "2027-07-26",
+          "basis": "No 2024 edition (hiatus, returned 2025). 2025: Mon 21–Sun 27 Jul, 2026: Mon 20–Sun 26 Jul — Monday-start week in late July; 2027 equivalent is 19–25 Jul.",
+          "confidence": "medium",
           "label": "Predicted: 19–25 Jul 2027 (Mon–Sun)",
-          "confidence": "medium",
-          "basis": "No 2024 edition (hiatus, returned 2025). 2025: Mon 21–Sun 27 Jul, 2026: Mon 20–Sun 26 Jul — Monday-start week in late July; 2027 equivalent is 19–25 Jul."
+          "window_end": "2027-07-26",
+          "window_start": "2027-07-18"
         },
-        "price": {
-          "low": 380,
-          "high": 440,
-          "currency": "EUR",
-          "label": "Predicted: €380–€440 Pro Card",
-          "confidence": "medium",
-          "basis": "Pro Card (15 workshops) €330 (2025) → €380 (2026), +15%; range = flat to repeat growth."
-        },
-        "predicted_at": "2026-12-15",
         "history": [
           {
             "edition": 2025,
-            "start": "2025-07-21",
             "end": "2025-07-27",
             "price_from": 330,
-            "source_url": "https://www.choomza.com/event/Free-Spirit-Festival-2025"
+            "source_url": "https://www.choomza.com/event/Free-Spirit-Festival-2025",
+            "start": "2025-07-21"
           },
           {
             "edition": 2026,
-            "start": "2026-07-20",
             "end": "2026-07-26",
             "price_from": 380,
-            "source_url": "https://www.free-spirit-festival.com/"
+            "source_url": "https://www.free-spirit-festival.com/",
+            "start": "2026-07-20"
           }
-        ]
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Pro Card (15 workshops) €330 (2025) → €380 (2026), +15%; range = flat to repeat growth.",
+          "confidence": "medium",
+          "currency": "EUR",
+          "high": 440,
+          "label": "Predicted: €380–€440 Pro Card",
+          "low": 380
+        }
       },
-      "organizer": "Free Spirit Festival",
-      "organizer_instagram": "freespiritfestival"
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
+        "tiers": []
+      },
+      "registration": "2027 not announced yet — watching",
+      "scope": "international",
+      "source_label": "Free Spirit Festival official site",
+      "source_url": "https://www.free-spirit-festival.com/",
+      "start": null,
+      "status": "verified",
+      "type": "festival-battle"
     },
     {
-      "id": "flavourama-world-finals-2027",
-      "name": "Flavourama World Finals 2027",
-      "type": "festival-battle",
-      "scope": "international",
+      "benchmark_note": null,
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Salzburg",
       "country": "Austria",
-      "start": null,
-      "end": null,
       "dates_label": "September 2027 — exact dates TBA",
+      "end": null,
+      "id": "flavourama-world-finals-2027",
+      "last_verified": "2026-12-15",
+      "name": "Flavourama World Finals 2027",
+      "official_website": "https://flavouramabattle.com",
+      "organizer": "Flavourama",
+      "organizer_id": "flavourama",
+      "organizer_instagram": "flavouramafestival",
+      "prediction": {
+        "dates": {
+          "basis": "Finals night was the first Saturday of September three years running: 7 Sep 2024, 6 Sep 2025, 5 Sep 2026 → 4 Sep 2027. Core festival Thu–Sun in 2025/2026.",
+          "confidence": "high",
+          "label": "Predicted: early Sep 2027, finals Sat 4 Sep",
+          "window_end": "2027-09-05",
+          "window_start": "2027-09-02"
+        },
+        "history": [
+          {
+            "edition": 2024,
+            "end": "2024-09-08",
+            "price_from": null,
+            "source_url": "https://and8.dance/en/e/4652",
+            "start": "2024-09-01"
+          },
+          {
+            "edition": 2025,
+            "end": "2025-09-07",
+            "price_from": null,
+            "source_url": "https://and8.dance/en/e/5015",
+            "start": "2025-09-04"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-09-06",
+            "price_from": 30,
+            "source_url": "https://flavouramabattle.com/tickets-2026/",
+            "start": "2026-09-03"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Only verified finals price is 2026 presale €30 (box office €35); +0–10%.",
+          "confidence": "medium",
+          "currency": "EUR",
+          "high": 33,
+          "label": "Predicted: €30–€33 finals presale",
+          "low": 30
+        }
+      },
       "price": {
-        "summary": "2027 price TBA",
-        "from": null,
         "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
         "tiers": []
       },
       "registration": "Announced for September 2027; exact dates, price and registration TBA. Qualifier winners advance here.",
+      "scope": "international",
       "source_label": "Flavourama official site",
       "source_url": "https://flavouramabattle.com/",
-      "official_website": "https://flavouramabattle.com",
-      "last_verified": "2026-12-15",
+      "start": null,
       "status": "verified",
-      "benchmark_note": null,
-      "prediction": {
-        "dates": {
-          "window_start": "2027-09-02",
-          "window_end": "2027-09-05",
-          "label": "Predicted: early Sep 2027, finals Sat 4 Sep",
-          "confidence": "high",
-          "basis": "Finals night was the first Saturday of September three years running: 7 Sep 2024, 6 Sep 2025, 5 Sep 2026 → 4 Sep 2027. Core festival Thu–Sun in 2025/2026."
-        },
-        "price": {
-          "low": 30,
-          "high": 33,
-          "currency": "EUR",
-          "label": "Predicted: €30–€33 finals presale",
-          "confidence": "medium",
-          "basis": "Only verified finals price is 2026 presale €30 (box office €35); +0–10%."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2024,
-            "start": "2024-09-01",
-            "end": "2024-09-08",
-            "price_from": null,
-            "source_url": "https://and8.dance/en/e/4652"
-          },
-          {
-            "edition": 2025,
-            "start": "2025-09-04",
-            "end": "2025-09-07",
-            "price_from": null,
-            "source_url": "https://and8.dance/en/e/5015"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-09-03",
-            "end": "2026-09-06",
-            "price_from": 30,
-            "source_url": "https://flavouramabattle.com/tickets-2026/"
-          }
-        ]
-      },
-      "organizer": "Flavourama",
-      "organizer_instagram": "flavouramafestival"
+      "type": "festival-battle"
     },
     {
-      "id": "fill-your-mind",
-      "name": "Fill Your Mind",
-      "type": "intensive",
-      "scope": "regional",
+      "benchmark_note": "Benchmark only (past edition): 18–19 Sep 2026, De Kriekelaar, Schaerbeek. House-specific intensive + battle.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Brussels",
       "country": "Belgium",
-      "start": null,
-      "end": null,
       "dates_label": "2027 dates TBA — watching",
-      "price": {
-        "summary": "2027 price TBA",
-        "from": null,
-        "currency": "EUR",
-        "tiers": []
-      },
-      "registration": "2027 not announced yet — watching",
-      "source_label": "Out.be event listing",
-      "source_url": "https://www.out.be/fr/evenements/216875_fill-your-mind.html",
-      "official_website": null,
+      "end": null,
+      "id": "fill-your-mind",
       "last_verified": "2026-12-15",
-      "status": "verified",
-      "benchmark_note": "Benchmark only (past edition): 18–19 Sep 2026, De Kriekelaar, Schaerbeek. House-specific intensive + battle.",
+      "name": "Fill Your Mind",
+      "official_website": null,
+      "organizer": "Fill Your Mind",
+      "organizer_id": "fill-your-mind",
+      "organizer_instagram": "fillyourmindevent",
       "prediction": {
         "dates": {
-          "window_start": "2027-09-17",
-          "window_end": "2027-10-24",
+          "basis": "2025 (4th ed.): 24–26 Oct; 2026 (5th ed.): 18–19 Sep — moved five weeks earlier and shortened. 2024 unverified. No stable pattern yet, window widened.",
+          "confidence": "low",
           "label": "Predicted: Sep–Oct 2027",
-          "confidence": "low",
-          "basis": "2025 (4th ed.): 24–26 Oct; 2026 (5th ed.): 18–19 Sep — moved five weeks earlier and shortened. 2024 unverified. No stable pattern yet, window widened."
+          "window_end": "2027-10-24",
+          "window_start": "2027-09-17"
         },
-        "price": {
-          "low": 80,
-          "high": 95,
-          "currency": "EUR",
-          "label": "Predicted: €80–€95 full pass",
-          "confidence": "low",
-          "basis": "Regular full pass ~€75 (2025) → €80 early/€90 later (2026); early-bird tiers not comparable (€45 in 2025)."
-        },
-        "predicted_at": "2026-12-15",
         "history": [
           {
             "edition": 2025,
-            "start": "2025-10-24",
             "end": "2025-10-26",
             "price_from": 75,
-            "source_url": "https://www.instagram.com/reel/DMIqNPgNp_O/"
+            "source_url": "https://www.instagram.com/reel/DMIqNPgNp_O/",
+            "start": "2025-10-24"
           },
           {
             "edition": 2026,
-            "start": "2026-09-18",
             "end": "2026-09-19",
             "price_from": 80,
-            "source_url": "https://www.out.be/fr/evenements/216875_fill-your-mind.html"
+            "source_url": "https://www.out.be/fr/evenements/216875_fill-your-mind.html",
+            "start": "2026-09-18"
           }
-        ]
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Regular full pass ~€75 (2025) → €80 early/€90 later (2026); early-bird tiers not comparable (€45 in 2025).",
+          "confidence": "low",
+          "currency": "EUR",
+          "high": 95,
+          "label": "Predicted: €80–€95 full pass",
+          "low": 80
+        }
       },
-      "organizer": "Fill Your Mind",
-      "organizer_instagram": "fillyourmindevent"
-    },
-    {
-      "id": "porto-dance-sessions-house",
-      "name": "Porto Dance Sessions — House Edition",
-      "type": "intensive",
-      "scope": "international",
-      "city": "Porto",
-      "country": "Portugal",
-      "start": null,
-      "end": null,
-      "dates_label": "2027 dates TBA — watching",
       "price": {
-        "summary": "2027 price TBA",
-        "from": null,
         "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
         "tiers": []
       },
       "registration": "2027 not announced yet — watching",
-      "source_label": "Porto Dance Sessions official site",
-      "source_url": "https://www.portodancesessions.com/events",
-      "official_website": "https://www.portodancesessions.com",
-      "last_verified": "2026-12-15",
+      "scope": "regional",
+      "source_label": "Out.be event listing",
+      "source_url": "https://www.out.be/fr/evenements/216875_fill-your-mind.html",
+      "start": null,
       "status": "verified",
+      "type": "intensive"
+    },
+    {
       "benchmark_note": "Benchmark only (past edition): 25–27 Sep 2026; battle spectator €10/€15/€20, 2v2 House entry €20/€22 (full-pass price unverified).",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
+      "city": "Porto",
+      "country": "Portugal",
+      "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "porto-dance-sessions-house",
+      "last_verified": "2026-12-15",
+      "name": "Porto Dance Sessions — House Edition",
+      "official_website": "https://www.portodancesessions.com",
+      "organizer": "Porto Dance Sessions",
+      "organizer_id": "porto-dance-sessions",
+      "organizer_instagram": "portodancesessions",
       "prediction": {
         "dates": {
-          "window_start": "2027-09-24",
-          "window_end": "2027-09-26",
-          "label": "Predicted: last weekend of Sep 2027 (24–26 Sep)",
+          "basis": "Intensive House Dance Weekend started the last Friday of September three years running: 27 Sep 2024, 26 Sep 2025, 25 Sep 2026 → Fri 24 Sep 2027.",
           "confidence": "high",
-          "basis": "Intensive House Dance Weekend started the last Friday of September three years running: 27 Sep 2024, 26 Sep 2025, 25 Sep 2026 → Fri 24 Sep 2027."
+          "label": "Predicted: last weekend of Sep 2027 (24–26 Sep)",
+          "window_end": "2027-09-26",
+          "window_start": "2027-09-24"
         },
-        "price": null,
-        "predicted_at": "2026-12-15",
         "history": [
           {
             "edition": 2024,
-            "start": "2024-09-27",
             "end": "2024-09-29",
             "price_from": 5,
-            "source_url": "https://www.portodancesessions.com/events/intensive-house-dance-weekend-2024"
+            "source_url": "https://www.portodancesessions.com/events/intensive-house-dance-weekend-2024",
+            "start": "2024-09-27"
           },
           {
             "edition": 2025,
-            "start": "2025-09-26",
             "end": "2025-09-28",
             "price_from": null,
-            "source_url": "https://www.portodancesessions.com/events/intensive-house-dance-weekend25"
+            "source_url": "https://www.portodancesessions.com/events/intensive-house-dance-weekend25",
+            "start": "2025-09-26"
           },
           {
             "edition": 2026,
-            "start": "2026-09-25",
             "end": "2026-09-27",
             "price_from": 10,
-            "source_url": "https://www.portodancesessions.com/events"
+            "source_url": "https://www.portodancesessions.com/events",
+            "start": "2026-09-25"
           }
-        ]
+        ],
+        "predicted_at": "2026-12-15",
+        "price": null
       },
-      "organizer": "Porto Dance Sessions",
-      "organizer_instagram": "portodancesessions"
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
+        "tiers": []
+      },
+      "registration": "2027 not announced yet — watching",
+      "scope": "international",
+      "source_label": "Porto Dance Sessions official site",
+      "source_url": "https://www.portodancesessions.com/events",
+      "start": null,
+      "status": "verified",
+      "type": "intensive"
     },
     {
-      "id": "random-circles",
-      "name": "Random Circles",
-      "type": "festival-battle",
-      "scope": "international",
+      "benchmark_note": "Benchmark only (past edition): 3–6 Sep 2026, including 1vs1 House.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
       "city": "Frankfurt",
       "country": "Germany",
-      "start": null,
-      "end": null,
       "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "random-circles",
+      "last_verified": "2026-12-15",
+      "name": "Random Circles",
+      "official_website": "https://www.randomcircles.de",
+      "organizer": "Random Circles",
+      "organizer_id": "random-circles",
+      "organizer_instagram": "randomcircles",
+      "prediction": {
+        "dates": {
+          "basis": "Thu–Sun festival starting late Aug/early Sep: 29 Aug 2024, 28 Aug 2025, 3 Sep 2026; organiser save-the-date 2–5 Sep 2027 (Thu–Sun) fits the pattern exactly.",
+          "confidence": "high",
+          "label": "Predicted: 2–5 Sep 2027 (organiser save-the-date)",
+          "window_end": "2027-09-05",
+          "window_start": "2027-09-02"
+        },
+        "history": [
+          {
+            "edition": 2024,
+            "end": "2024-09-01",
+            "price_from": 20,
+            "source_url": "https://tanzplattformrheinmain.de/en/watch-dance/shows/random-circles-24/",
+            "start": "2024-08-29"
+          },
+          {
+            "edition": 2025,
+            "end": "2025-08-31",
+            "price_from": null,
+            "source_url": "https://www.choomza.com/event/Random-Cirlces-2025",
+            "start": "2025-08-28"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-09-06",
+            "price_from": null,
+            "source_url": "https://and8.dance/e/5558",
+            "start": "2026-09-03"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": null
+      },
       "price": {
-        "summary": "2027 price TBA",
-        "from": null,
         "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
         "tiers": []
       },
       "registration": "Save-the-date 2–5 Sep 2027 on organiser social channels; official site/ticketing confirmation pending — watching",
+      "scope": "international",
       "source_label": "Random Circles official site",
       "source_url": "https://www.randomcircles.de/rc23",
-      "official_website": "https://www.randomcircles.de",
-      "last_verified": "2026-12-15",
+      "start": null,
       "status": "verified",
-      "benchmark_note": "Benchmark only (past edition): 3–6 Sep 2026, including 1vs1 House.",
+      "type": "festival-battle"
+    },
+    {
+      "benchmark_note": "Benchmark only (past edition): 1–2 May 2026 house intensive + battle; price unknown.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
+      "city": "Sofia",
+      "country": "Bulgaria",
+      "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "feel-da-house",
+      "last_verified": "2026-12-15",
+      "name": "Feel Da House",
+      "official_website": null,
+      "organizer": "Feel Da House",
+      "organizer_id": "feel-da-house",
+      "organizer_instagram": "feel.da.house",
+      "prediction": {
+        "dates": null,
+        "history": [
+          {
+            "edition": 2025,
+            "end": "2025-12-20",
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DRz-9FTDOg_/",
+            "start": "2025-12-20"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-05-02",
+            "price_from": null,
+            "source_url": "http://sway-dance.com/event/10-Hours-House-Intensive-Battle",
+            "start": "2026-05-01"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": null
+      },
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
+        "tiers": []
+      },
+      "registration": "2027 not announced yet — watching",
+      "scope": "regional",
+      "source_label": "Sway Dance event page",
+      "source_url": "http://sway-dance.com/event/10-Hours-House-Intensive-Battle",
+      "start": null,
+      "status": "verified",
+      "type": "intensive"
+    },
+    {
+      "benchmark_note": "Benchmark only (past edition): 20–26 Sep 2026, €950 full-board, camp was full. 100% house residential camp.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
+      "city": "Sévrier (Annecy)",
+      "country": "France",
+      "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "my-house-dance-camp",
+      "last_verified": "2026-12-15",
+      "name": "My House Dance Camp",
+      "official_website": "https://www.myhousedancecamp.com",
+      "organizer": "My House Dance Camp",
+      "organizer_id": "my-house-dance-camp",
+      "organizer_instagram": "myhousedancecamp",
       "prediction": {
         "dates": {
-          "window_start": "2027-09-02",
-          "window_end": "2027-09-05",
-          "label": "Predicted: 2–5 Sep 2027 (organiser save-the-date)",
-          "confidence": "high",
-          "basis": "Thu–Sun festival starting late Aug/early Sep: 29 Aug 2024, 28 Aug 2025, 3 Sep 2026; organiser save-the-date 2–5 Sep 2027 (Thu–Sun) fits the pattern exactly."
+          "basis": "2025: Sun 14–Sat 20 Sep; 2026: Sun 20–Sat 26 Sep — Sunday-start week in September, drifted a week later. 2024 held in September (Annecy) but exact dates unverified.",
+          "confidence": "medium",
+          "label": "Predicted: mid–late Sep 2027, Sunday start",
+          "window_end": "2027-09-26",
+          "window_start": "2027-09-12"
         },
-        "price": null,
+        "history": [
+          {
+            "edition": 2025,
+            "end": "2025-09-20",
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DH_lrWUAWM0/",
+            "start": "2025-09-14"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-09-26",
+            "price_from": 950,
+            "source_url": "https://www.myhousedancecamp.com/en/faq-en/",
+            "start": "2026-09-20"
+          }
+        ],
         "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Only verified price is 2026 full-board €950; +0–10%.",
+          "confidence": "medium",
+          "currency": "EUR",
+          "high": 1050,
+          "label": "Predicted: €950–€1,050 full-board",
+          "low": 950
+        }
+      },
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
+        "tiers": []
+      },
+      "registration": "2027 not announced yet — watching",
+      "scope": "international",
+      "source_label": "My House Dance Camp official site",
+      "source_url": "https://www.myhousedancecamp.com/en/faq-en/",
+      "start": null,
+      "status": "verified",
+      "type": "residential-camp"
+    },
+    {
+      "benchmark_note": "Benchmark only (past edition): 18–23 Apr 2026, €870 pack / €600 under-18. Multi-style camp with a 100% House track.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
+      "city": "Le Jura",
+      "country": "France",
+      "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "ambassadeur-dance-camp-house",
+      "last_verified": "2026-12-15",
+      "name": "Ambassadeur Dance Camp — House Track",
+      "official_website": "https://www.ecole-ambassadeurdesperance.fr",
+      "organizer": "Ambassadeur Dance Camp",
+      "organizer_id": "ambassadeur-dance-camp",
+      "organizer_instagram": "ambassadeur.dance.camp",
+      "prediction": {
+        "dates": {
+          "basis": "2025 and 2026 both ran exactly 18–23 April in Le Jura. 2024 dates unverified, so confidence stays medium despite the exact repeat.",
+          "confidence": "medium",
+          "label": "Predicted: around 18–23 Apr 2027",
+          "window_end": "2027-04-23",
+          "window_start": "2027-04-16"
+        },
+        "history": [
+          {
+            "edition": 2025,
+            "end": "2025-04-23",
+            "price_from": null,
+            "source_url": "https://www.instagram.com/p/DHV8ukdSObn/",
+            "start": "2025-04-18"
+          },
+          {
+            "edition": 2026,
+            "end": "2026-04-23",
+            "price_from": 870,
+            "source_url": "https://www.ecole-ambassadeurdesperance.fr/notre-dance-camp",
+            "start": "2026-04-18"
+          }
+        ],
+        "predicted_at": "2026-12-15",
+        "price": {
+          "basis": "Only verified price is 2026 complete pack €870; +0–10%.",
+          "confidence": "medium",
+          "currency": "EUR",
+          "high": 960,
+          "label": "Predicted: €870–€960 pack",
+          "low": 870
+        }
+      },
+      "price": {
+        "currency": "EUR",
+        "from": null,
+        "summary": "2027 price TBA",
+        "tiers": []
+      },
+      "registration": "2027 not announced yet — watching",
+      "scope": "international",
+      "source_label": "Ambassadeur official site",
+      "source_url": "https://www.ecole-ambassadeurdesperance.fr/notre-dance-camp",
+      "start": null,
+      "status": "verified",
+      "type": "residential-camp"
+    },
+    {
+      "benchmark_note": "Multi-style camp/festival with House Show + 1vs1 House; House mentor Wesley (NL) announced for 2027.",
+      "check": {
+        "cadence": "monthly",
+        "next_check": "2027-01-16",
+        "reason": "TBA or dated >120 days out: monthly re-check for announcement/price.",
+        "source_ids": [
+          "house-form-radar-instagram"
+        ]
+      },
+      "city": "Brno",
+      "country": "Czechia",
+      "dates_label": "2027 dates TBA — watching",
+      "end": null,
+      "id": "sdk-europe",
+      "last_verified": "2026-12-15",
+      "name": "SDK Europe",
+      "official_website": "https://www.sdkeurope.com",
+      "organizer": "SDK Europe",
+      "organizer_id": "sdk-europe",
+      "organizer_instagram": "sdkeurope_official",
+      "prediction": {
+        "dates": {
+          "basis": "Early-July Brno editions: 2–7 Jul 2024 (participant period; public 4–7 Jul), 3–6 Jul 2025, 2–5 Jul 2026; organiser-announced 3–5 Jul 2027 fits.",
+          "confidence": "high",
+          "label": "Predicted: 3–5 Jul 2027 (organiser-announced)",
+          "window_end": "2027-07-05",
+          "window_start": "2027-07-03"
+        },
         "history": [
           {
             "edition": 2024,
-            "start": "2024-08-29",
-            "end": "2024-09-01",
-            "price_from": 20,
-            "source_url": "https://tanzplattformrheinmain.de/en/watch-dance/shows/random-circles-24/"
+            "end": "2024-07-07",
+            "price_from": null,
+            "source_url": "https://www.sdkeurope.com/wp-content/uploads/2024/02/Consent-to-participation_SDK2024.pdf",
+            "start": "2024-07-02"
           },
           {
             "edition": 2025,
-            "start": "2025-08-28",
-            "end": "2025-08-31",
+            "end": "2025-07-06",
             "price_from": null,
-            "source_url": "https://www.choomza.com/event/Random-Cirlces-2025"
+            "source_url": "https://novazbrojovka.cz/en/calendar-events/45",
+            "start": "2025-07-03"
           },
           {
             "edition": 2026,
-            "start": "2026-09-03",
-            "end": "2026-09-06",
-            "price_from": null,
-            "source_url": "https://and8.dance/e/5558"
+            "end": "2026-07-05",
+            "price_from": 260,
+            "source_url": "https://www.instagram.com/p/DUGjmCwjddN/",
+            "start": "2026-07-02"
           }
-        ]
-      },
-      "organizer": "Random Circles",
-      "organizer_instagram": "randomcircles"
-    },
-    {
-      "id": "feel-da-house",
-      "name": "Feel Da House",
-      "type": "intensive",
-      "scope": "regional",
-      "city": "Sofia",
-      "country": "Bulgaria",
-      "start": null,
-      "end": null,
-      "dates_label": "2027 dates TBA — watching",
-      "price": {
-        "summary": "2027 price TBA",
-        "from": null,
-        "currency": "EUR",
-        "tiers": []
-      },
-      "registration": "2027 not announced yet — watching",
-      "source_label": "Sway Dance event page",
-      "source_url": "http://sway-dance.com/event/10-Hours-House-Intensive-Battle",
-      "official_website": null,
-      "last_verified": "2026-12-15",
-      "status": "verified",
-      "benchmark_note": "Benchmark only (past edition): 1–2 May 2026 house intensive + battle; price unknown.",
-      "prediction": {
-        "dates": null,
-        "price": null,
+        ],
         "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2025,
-            "start": "2025-12-20",
-            "end": "2025-12-20",
-            "price_from": null,
-            "source_url": "https://www.instagram.com/p/DRz-9FTDOg_/"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-05-01",
-            "end": "2026-05-02",
-            "price_from": null,
-            "source_url": "http://sway-dance.com/event/10-Hours-House-Intensive-Battle"
-          }
-        ]
-      },
-      "organizer": "Feel Da House",
-      "organizer_instagram": "feel.da.house"
-    },
-    {
-      "id": "my-house-dance-camp",
-      "name": "My House Dance Camp",
-      "type": "residential-camp",
-      "scope": "international",
-      "city": "Sévrier (Annecy)",
-      "country": "France",
-      "start": null,
-      "end": null,
-      "dates_label": "2027 dates TBA — watching",
-      "price": {
-        "summary": "2027 price TBA",
-        "from": null,
-        "currency": "EUR",
-        "tiers": []
-      },
-      "registration": "2027 not announced yet — watching",
-      "source_label": "My House Dance Camp official site",
-      "source_url": "https://www.myhousedancecamp.com/en/faq-en/",
-      "official_website": "https://www.myhousedancecamp.com",
-      "last_verified": "2026-12-15",
-      "status": "verified",
-      "benchmark_note": "Benchmark only (past edition): 20–26 Sep 2026, €950 full-board, camp was full. 100% house residential camp.",
-      "prediction": {
-        "dates": {
-          "window_start": "2027-09-12",
-          "window_end": "2027-09-26",
-          "label": "Predicted: mid–late Sep 2027, Sunday start",
-          "confidence": "medium",
-          "basis": "2025: Sun 14–Sat 20 Sep; 2026: Sun 20–Sat 26 Sep — Sunday-start week in September, drifted a week later. 2024 held in September (Annecy) but exact dates unverified."
-        },
         "price": {
-          "low": 950,
-          "high": 1050,
+          "basis": "2026 early-wave dancer ticket €260 (later €285/€330); 2025 venue fee 7,000 CZK not comparable. +0–10% on early wave.",
+          "confidence": "medium",
           "currency": "EUR",
-          "label": "Predicted: €950–€1,050 full-board",
-          "confidence": "medium",
-          "basis": "Only verified price is 2026 full-board €950; +0–10%."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2025,
-            "start": "2025-09-14",
-            "end": "2025-09-20",
-            "price_from": null,
-            "source_url": "https://www.instagram.com/p/DH_lrWUAWM0/"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-09-20",
-            "end": "2026-09-26",
-            "price_from": 950,
-            "source_url": "https://www.myhousedancecamp.com/en/faq-en/"
-          }
-        ]
+          "high": 286,
+          "label": "Predicted: €260–€286 dancer ticket (early wave)",
+          "low": 260
+        }
       },
-      "organizer": "My House Dance Camp",
-      "organizer_instagram": "myhousedancecamp"
-    },
-    {
-      "id": "ambassadeur-dance-camp-house",
-      "name": "Ambassadeur Dance Camp — House Track",
-      "type": "residential-camp",
-      "scope": "international",
-      "city": "Le Jura",
-      "country": "France",
-      "start": null,
-      "end": null,
-      "dates_label": "2027 dates TBA — watching",
       "price": {
-        "summary": "2027 price TBA",
-        "from": null,
         "currency": "EUR",
-        "tiers": []
-      },
-      "registration": "2027 not announced yet — watching",
-      "source_label": "Ambassadeur official site",
-      "source_url": "https://www.ecole-ambassadeurdesperance.fr/notre-dance-camp",
-      "official_website": "https://www.ecole-ambassadeurdesperance.fr",
-      "last_verified": "2026-12-15",
-      "status": "verified",
-      "benchmark_note": "Benchmark only (past edition): 18–23 Apr 2026, €870 pack / €600 under-18. Multi-style camp with a 100% House track.",
-      "prediction": {
-        "dates": {
-          "window_start": "2027-04-16",
-          "window_end": "2027-04-23",
-          "label": "Predicted: around 18–23 Apr 2027",
-          "confidence": "medium",
-          "basis": "2025 and 2026 both ran exactly 18–23 April in Le Jura. 2024 dates unverified, so confidence stays medium despite the exact repeat."
-        },
-        "price": {
-          "low": 870,
-          "high": 960,
-          "currency": "EUR",
-          "label": "Predicted: €870–€960 pack",
-          "confidence": "medium",
-          "basis": "Only verified price is 2026 complete pack €870; +0–10%."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2025,
-            "start": "2025-04-18",
-            "end": "2025-04-23",
-            "price_from": null,
-            "source_url": "https://www.instagram.com/p/DHV8ukdSObn/"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-04-18",
-            "end": "2026-04-23",
-            "price_from": 870,
-            "source_url": "https://www.ecole-ambassadeurdesperance.fr/notre-dance-camp"
-          }
-        ]
-      },
-      "organizer": "Ambassadeur Dance Camp",
-      "organizer_instagram": "ambassadeur.dance.camp"
-    },
-    {
-      "id": "sdk-europe",
-      "name": "SDK Europe",
-      "type": "festival-battle",
-      "scope": "international",
-      "city": "Brno",
-      "country": "Czechia",
-      "start": null,
-      "end": null,
-      "dates_label": "2027 dates TBA — watching",
-      "price": {
-        "summary": "2027 price TBA",
         "from": null,
-        "currency": "EUR",
+        "summary": "2027 price TBA",
         "tiers": []
       },
       "registration": "3–5 Jul 2027 announced on organiser Instagram; official site, price and registration TBA — watching",
+      "scope": "international",
       "source_label": "SDK Europe official site",
       "source_url": "https://www.sdkeurope.com/faq-2/",
-      "official_website": "https://www.sdkeurope.com",
-      "last_verified": "2026-12-15",
+      "start": null,
       "status": "verified",
-      "benchmark_note": "Multi-style camp/festival with House Show + 1vs1 House; House mentor Wesley (NL) announced for 2027.",
-      "prediction": {
-        "dates": {
-          "window_start": "2027-07-03",
-          "window_end": "2027-07-05",
-          "label": "Predicted: 3–5 Jul 2027 (organiser-announced)",
-          "confidence": "high",
-          "basis": "Early-July Brno editions: 2–7 Jul 2024 (participant period; public 4–7 Jul), 3–6 Jul 2025, 2–5 Jul 2026; organiser-announced 3–5 Jul 2027 fits."
-        },
-        "price": {
-          "low": 260,
-          "high": 286,
-          "currency": "EUR",
-          "label": "Predicted: €260–€286 dancer ticket (early wave)",
-          "confidence": "medium",
-          "basis": "2026 early-wave dancer ticket €260 (later €285/€330); 2025 venue fee 7,000 CZK not comparable. +0–10% on early wave."
-        },
-        "predicted_at": "2026-12-15",
-        "history": [
-          {
-            "edition": 2024,
-            "start": "2024-07-02",
-            "end": "2024-07-07",
-            "price_from": null,
-            "source_url": "https://www.sdkeurope.com/wp-content/uploads/2024/02/Consent-to-participation_SDK2024.pdf"
-          },
-          {
-            "edition": 2025,
-            "start": "2025-07-03",
-            "end": "2025-07-06",
-            "price_from": null,
-            "source_url": "https://novazbrojovka.cz/en/calendar-events/45"
-          },
-          {
-            "edition": 2026,
-            "start": "2026-07-02",
-            "end": "2026-07-05",
-            "price_from": 260,
-            "source_url": "https://www.instagram.com/p/DUGjmCwjddN/"
-          }
-        ]
-      },
-      "organizer": "SDK Europe",
-      "organizer_instagram": "sdkeurope_official"
+      "type": "festival-battle"
     }
   ],
   "feed": "house-form-events",
-  "generated_at": "2026-12-15T21:03:04Z",
+  "generated_at": "2026-12-16T00:00:00Z",
   "rules": [
     "Nothing publishes without a source_url and last_verified date.",
     "TBA stays TBA: start/end and price.from are null until confirmed.",
     "benchmark_note is a past edition for budgeting only, never a current price.",
-    "prediction is an estimate from historical editions/signals, always labelled Predicted with basis and confidence; it never fills start/end or price.from, and is replaced by confirmed data on announcement."
+    "prediction is an estimate from historical editions/signals, always labelled Predicted with basis and confidence; it never fills start/end or price.from, and is replaced by confirmed data on announcement.",
+    "organizer_id references data/organizers.json; denormalized organizer fields are kept for backward-compatible consumers and must stay in sync.",
+    "check {cadence,next_check,source_ids} drives scout scheduling: a run processes records whose next_check is due, in trust-tier order."
   ],
   "version": 2
 }

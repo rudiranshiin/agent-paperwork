@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "coverage": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "organizers": {
+      "items": {
+        "properties": {
+          "base_city": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "base_country": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "event_ids": {
+            "items": {
+              "pattern": "^[a-z0-9-]+$",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "id": {
+            "pattern": "^[a-z0-9-]+$",
+            "type": "string"
+          },
+          "instagram": {
+            "pattern": "^[A-Za-z0-9_.]+$",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "last_verified": {
+            "format": "date",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_website": {
+            "format": "uri",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "candidate"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "instagram",
+          "official_website",
+          "event_ids",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "rules": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "version": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "version",
+    "organizers"
+  ],
+  "title": "House Form organizers registry",
+  "type": "object"
+}

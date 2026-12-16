@@ -8,6 +8,44 @@
             "null"
           ]
         },
+        "check": {
+          "description": "Scout scheduling: cadence, next_check due date, sources to check in tier order.",
+          "properties": {
+            "cadence": {
+              "enum": [
+                "daily",
+                "weekly",
+                "monthly",
+                "quarterly"
+              ]
+            },
+            "next_check": {
+              "format": "date",
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_ids": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "cadence",
+            "next_check",
+            "source_ids"
+          ],
+          "type": "object"
+        },
         "city": {
           "type": "string"
         },
@@ -35,6 +73,33 @@
         "name": {
           "minLength": 1,
           "type": "string"
+        },
+        "official_website": {
+          "description": "Organiser official website homepage, or null when unverified/none. Distinct from source_url (verification page, may be aggregator/venue). Render side by side with organizer_instagram.",
+          "format": "uri",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "organizer": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "organizer_id": {
+          "description": "References data/organizers.json. Optional in schema for backward compat; scout must always set it.",
+          "pattern": "^[a-z0-9-]+$",
+          "type": "string"
+        },
+        "organizer_instagram": {
+          "pattern": "^[A-Za-z0-9._]+$",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prediction": {
+          "$ref": "#/$defs/prediction"
         },
         "price": {
           "properties": {
@@ -123,28 +188,6 @@
             "workshop",
             "jam-party"
           ]
-        },
-        "prediction": {
-          "$ref": "#/$defs/prediction"
-        },
-        "organizer": {
-          "type": "string",
-          "minLength": 1
-        },
-        "organizer_instagram": {
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "^[A-Za-z0-9._]+$"
-        },
-        "official_website": {
-          "type": [
-            "string",
-            "null"
-          ],
-          "format": "uri",
-          "description": "Organiser official website homepage, or null when unverified/none. Distinct from source_url (verification page, may be aggregator/venue). Render side by side with organizer_instagram."
         }
       },
       "required": [
@@ -169,26 +212,10 @@
       "type": "object"
     },
     "prediction": {
-      "type": [
-        "object",
-        "null"
-      ],
       "properties": {
         "dates": {
-          "type": [
-            "object",
-            "null"
-          ],
           "properties": {
-            "window_start": {
-              "format": "date",
-              "type": "string"
-            },
-            "window_end": {
-              "format": "date",
-              "type": "string"
-            },
-            "label": {
+            "basis": {
               "type": "string"
             },
             "confidence": {
@@ -198,7 +225,15 @@
                 "high"
               ]
             },
-            "basis": {
+            "label": {
+              "type": "string"
+            },
+            "window_end": {
+              "format": "date",
+              "type": "string"
+            },
+            "window_start": {
+              "format": "date",
               "type": "string"
             }
           },
@@ -208,27 +243,61 @@
             "label",
             "confidence",
             "basis"
-          ]
-        },
-        "price": {
+          ],
           "type": [
             "object",
             "null"
-          ],
+          ]
+        },
+        "history": {
+          "items": {
+            "properties": {
+              "edition": {
+                "type": "integer"
+              },
+              "end": {
+                "format": "date",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "price_from": {
+                "minimum": 0,
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "format": "uri",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "start": {
+                "format": "date",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "edition"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "predicted_at": {
+          "format": "date",
+          "type": "string"
+        },
+        "price": {
           "properties": {
-            "low": {
-              "minimum": 0,
-              "type": "number"
-            },
-            "high": {
-              "minimum": 0,
-              "type": "number"
-            },
-            "currency": {
-              "pattern": "^[A-Z]{3}$",
-              "type": "string"
-            },
-            "label": {
+            "basis": {
               "type": "string"
             },
             "confidence": {
@@ -238,8 +307,20 @@
                 "high"
               ]
             },
-            "basis": {
+            "currency": {
+              "pattern": "^[A-Z]{3}$",
               "type": "string"
+            },
+            "high": {
+              "minimum": 0,
+              "type": "number"
+            },
+            "label": {
+              "type": "string"
+            },
+            "low": {
+              "minimum": 0,
+              "type": "number"
             }
           },
           "required": [
@@ -249,53 +330,11 @@
             "label",
             "confidence",
             "basis"
+          ],
+          "type": [
+            "object",
+            "null"
           ]
-        },
-        "predicted_at": {
-          "format": "date",
-          "type": "string"
-        },
-        "history": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "edition": {
-                "type": "integer"
-              },
-              "start": {
-                "type": [
-                  "string",
-                  "null"
-                ],
-                "format": "date"
-              },
-              "end": {
-                "type": [
-                  "string",
-                  "null"
-                ],
-                "format": "date"
-              },
-              "price_from": {
-                "type": [
-                  "number",
-                  "null"
-                ],
-                "minimum": 0
-              },
-              "source_url": {
-                "type": [
-                  "string",
-                  "null"
-                ],
-                "format": "uri"
-              }
-            },
-            "required": [
-              "edition"
-            ]
-          }
         }
       },
       "required": [
@@ -303,6 +342,10 @@
         "price",
         "predicted_at",
         "history"
+      ],
+      "type": [
+        "object",
+        "null"
       ]
     }
   },

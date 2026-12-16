@@ -12,14 +12,27 @@ canonical living version and the **operating SOT** for updating `events.json`
 commit as any system change.
 
 ## Layout
-- `data/events.json` — the published feed: verified events only, each with
-  `source_url` and `last_verified`. Currently 19 Europe/UK records (verified + watching),
-  last verified 2026-12-15; worldwide expansion pending.
-- `data/events.schema.json` — the contract every refresh must pass before
-  publishing.
+- `data/index.json` — manifest of all layers (files, schemas, counts,
+  consumer + scout contracts). **Start here.**
+- `data/events.json` — `/community/events`: verified camps/festivals/battles,
+  each with `source_url` and `last_verified`. 19 Europe/UK records, feed v2.
+  Additive fields only since v2 (`organizer_id`, `check`) — existing
+  consumers keep working unchanged.
+- `data/local.json` — `/community/local/<city>`: recurring weekly
+  sessions/jams/club nights. Seeded with London **candidates only**;
+  consumers render `status:"verified"` records exclusively.
+- `data/spaces.json` — `/community/spaces`: training floors directory
+  (London candidates only, same candidate/verified rule).
+- `data/organizers.json` — deduplicated organiser registry (15). Events
+  reference `organizer_id` and keep denormalized `organizer` /
+  `organizer_instagram` / `official_website` in sync for backward compat.
+- `data/*.schema.json` — the contract every refresh must pass before
+  publishing (events, organizers, local, spaces, index).
 - `data/sources.json` — the scout watchlist across 4 trust tiers (official
   organiser/ticketing pages, aggregators, the 12-account Instagram community
-  radar, organiser submissions), with cadence rules.
+  radar, organiser submissions), linked to `event_ids` / `organizer_ids`.
+- Every event/local record carries `check {cadence, next_check, source_ids}`:
+  a scout run processes due records (`next_check <= today`) in tier order.
 - `inbox/` — unverified finds and organiser submissions. Never served to
   the site.
 - `reports/` — dated refresh reports: what changed, what was corrected,

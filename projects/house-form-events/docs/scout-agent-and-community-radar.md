@@ -212,6 +212,51 @@ life is local and session-based; camps are annual trip-planning. One scout,
 one SOT, shared verification; local data in `data/local.json` beside
 `data/events.json`.
 
+## Data layers (restructured 2026-12-16)
+
+One manifest, `data/index.json`, lists every layer with file, schema, counts
+and contracts. Scout and consumers start there.
+
+| Layer | File | Room | Records |
+|---|---|---|---|
+| events | `data/events.json` (v2) | `/community/events` | 19 verified/watching |
+| local | `data/local.json` (v1) | `/community/local/<city>` | 4 London candidates, 0 verified |
+| spaces | `data/spaces.json` (v1) | `/community/spaces` | 3 London candidates, 0 verified |
+| organizers | `data/organizers.json` (v1) | — (registry) | 15 verified |
+| sources | `data/sources.json` | — (watchlist) | 7 sources, 4 tiers |
+
+Rules:
+- **Candidate vs verified:** local/spaces records start as
+  `status:"candidate"` (chat mentions, submissions, aggregator finds).
+  Consumers render ONLY `verified`. Flipping to verified requires an
+  official/organiser source: set `source_url` + `last_verified` (schemas
+  enforce this) and clear `verification_needed`.
+- **Organiser registry:** `organizers.json` is canonical identity. Events
+  carry `organizer_id` plus denormalized `organizer` /
+  `organizer_instagram` / `official_website` for backward-compatible
+  consumers (Lovable board). Update registry first, sync copies same commit.
+  No private contact details in the registry.
+- **Backward compatibility:** events feed stays **v2**; restructure added
+  only additive fields (`organizer_id`, `check`). Existing fields, ids,
+  order of meaning and the raw URL are unchanged, so the Lovable board
+  needs no change. A version bump is only for breaking shape changes.
+- **Scout efficiency:** every event/local record has
+  `check {cadence, next_check, source_ids, reason}`. Dated within 120 days
+  = weekly; TBA or further out = monthly; candidates = monthly verification
+  queue. `sources.json` entries link back via `event_ids`/`organizer_ids`.
+
+### Scout workflow (per run)
+1. Read this doc, then `data/index.json`.
+2. Collect due work: records with `check.next_check <= today` across
+   events + local, plus candidate-verification queue.
+3. For each, check its `source_ids` in trust-tier order (1 official →
+   2 aggregator → 3 radar → 4 submissions), diff-only.
+4. Verify against Tier 1; update record + organiser registry; score any
+   prediction that just landed; advance `next_check` by cadence.
+5. Validate ALL data files against their schemas; hold publish on failure.
+6. Write dated report in `reports/`, update `index.json` counts, publish,
+   verify the live feed + consumer render.
+
 ## Consumer contract
 
 ```js
@@ -263,6 +308,8 @@ prices, dates, handles, or line-ups.
 ## Changelog
 
 - 2026-12-15 v1 — design doc (PDF) published.
+- 2026-12-16 v2.4 — data layers restructured: index manifest, organiser
+  registry, local/spaces candidate layers, check scheduling fields.
 - 2026-12-16 v2.3 — Community rooms IA decided (events/local/<city>/spaces/tickets).
 - 2026-12-15 v2.2 — Instagram handles completed 19/19 (SDF, Juste Debout,
   HMDF verified); `official_website` field added for Website | Instagram display.

@@ -1,0 +1,69 @@
+{
+  "consumer_contract": [
+    "Fetch events.json as before (v2, additive fields only); render status:verified.",
+    "local.json/spaces.json: render ONLY status:verified; candidates must never reach visitors.",
+    "organizer_id joins events/local to organizers.json; denormalized organizer fields remain authoritative for display until consumers migrate.",
+    "Tickets room has no data layer yet (planned; needs expiry + moderation design)."
+  ],
+  "feed": "house-form-community",
+  "generated_at": "2026-12-16T00:00:00Z",
+  "layers": [
+    {
+      "candidates": 0,
+      "file": "data/events.json",
+      "id": "events",
+      "records": 19,
+      "room": "/community/events",
+      "schema": "data/events.schema.json",
+      "verified": 19,
+      "version": 2
+    },
+    {
+      "candidates": 4,
+      "file": "data/local.json",
+      "id": "local",
+      "records": 4,
+      "room": "/community/local/<city>",
+      "schema": "data/local.schema.json",
+      "verified": 0,
+      "version": 1
+    },
+    {
+      "candidates": 3,
+      "file": "data/spaces.json",
+      "id": "spaces",
+      "records": 3,
+      "room": "/community/spaces",
+      "schema": "data/spaces.schema.json",
+      "verified": 0,
+      "version": 1
+    },
+    {
+      "candidates": 0,
+      "file": "data/organizers.json",
+      "id": "organizers",
+      "records": 15,
+      "room": null,
+      "schema": "data/organizers.schema.json",
+      "verified": 15,
+      "version": 1
+    },
+    {
+      "candidates": null,
+      "file": "data/sources.json",
+      "id": "sources",
+      "records": 7,
+      "room": null,
+      "schema": null,
+      "verified": null,
+      "version": 1
+    }
+  ],
+  "scout_contract": [
+    "Read docs/scout-agent-and-community-radar.md, then this index.",
+    "Collect due records: check.next_check <= today across events + local (+ candidate verification queue).",
+    "Check sources in trust-tier order (1 official, 2 aggregator, 3 radar, 4 submissions); diff-only.",
+    "Verify, update records + organizers registry, advance next_check, validate all schemas, write dated report, then publish."
+  ],
+  "version": 1
+}
