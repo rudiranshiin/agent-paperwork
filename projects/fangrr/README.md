@@ -51,3 +51,7 @@ Step 0 is locked: Clapham & Battersea first, founding segment gay and bi men age
 Visual versions live in visual/ for review. This markdown set is the SOT. If they disagree, this folder wins and the visual doc should be updated or archived.
 
 - visual/end-to-end-flow.html | Step 0 user data collection to Step 5 meet and feedback
+- visual/step1-interview-kit.html | Build Step 1 interviews
+- visual/build-playbook.html | Build Steps 0 to 10
+- visual/agent-spec.html | Alfie agent spec
+- visual/business-plan.html | Fangrr business plan
