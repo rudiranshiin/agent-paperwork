@@ -16,4 +16,4 @@ Fangrr is an invite-only London AI dating and hookup concierge for gay and bi me
 ## Documents
 
 - **[docs/fangrr-alfie-business-model.md](docs/fangrr-alfie-business-model.md)** — Canonical business model for Fangrr & Alfie: exclusive velvet-rope rollout, Night Pass pricing, two-sided supply/demand imbalance analysis, legal/payment assessment of Night Pass profit-sharing, discreet supply incentives, and Wave 1 unit economics.
-- **[reports/2026-12-13-2026-12-13-meika-ren-handoff-md.md](reports/2026-12-13-2026-12-13-meika-ren-handoff-md.md)** — Historical pre-rebrand handoff report (`Meika / Ren`, Dec 2026).
+- **[../meika-ren/reports/2026-12-13-2026-12-13-meika-ren-handoff-md.md](../meika-ren/reports/2026-12-13-2026-12-13-meika-ren-handoff-md.md)** — Archived pre-rebrand handoff report (`Meika / Ren`, Dec 2026).
