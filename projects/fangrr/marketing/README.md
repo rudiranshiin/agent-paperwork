@@ -17,3 +17,7 @@ Marketing is split by persona. Alfie and Meika must not share a launch plan, mes
 Start with [alfie/beta-launch.md](alfie/beta-launch.md), then [alfie/founding-50.md](alfie/founding-50.md).
 
 Success is measured in [../metrics/alfie/](../metrics/alfie/liquidity.md), not in sign-ups alone.
+
+## Marketing agent
+
+The marketing agent operating manual lives in [shared/marketing-agent.md](shared/marketing-agent.md). It covers when to post, what to generate each week, brand and visual rules, content franchises, reference accounts for deep study including Grindr and Sniffies, metrics, and approval guardrails. Read it before generating or posting content.
