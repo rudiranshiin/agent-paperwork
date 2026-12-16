@@ -23,26 +23,20 @@ fangrr/
   decisions.md
   brand.md
   product/
-    end-to-end-flow.md
-    agent-spec.md
+    end-to-end-flow.md + .html
+    agent-spec.md + .html
   business/
-    business-plan.md
+    business-plan.md + .html
     competitors.md
     legal-risk-register.md
     verification-safety.md
     brainstorming.md
   build/
-    build-playbook.md
-    step1-interview-kit.md
+    build-playbook.md + .html
+    step1-interview-kit.md + .html
   research/
     grindr-edge.md
     grindr-uk-reviews.md
-  visual/
-    end-to-end-flow.html
-    business-plan.html
-    agent-spec.html
-    build-playbook.html
-    step1-interview-kit.html
   archive/
     README.md
 ```
@@ -55,7 +49,7 @@ fangrr/
 - Brand lines use pipe: Fangrr | Alfie & Meika by Fangrr.
 - Alfie and Meika are current. Ren, Mei, Mika are naming history only.
 - Estimates and proposals must be labelled. Legal content is general information, not advice.
-- Visual HTML is for review. Markdown wins if they disagree.
+- Visual HTML sits beside its markdown for review. Markdown wins if they disagree.
 
 ## Current position
 
