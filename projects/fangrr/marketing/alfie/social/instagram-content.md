@@ -108,3 +108,38 @@ Film Alfie as voiceover over persona photos, or founder to camera with Alfie pho
 - No guaranteed match, sex, or reply claims. No discreet or no face framing.
 - Brand lines use a pipe: `Fangrr | Alfie by Fangrr`. No dash brand lines.
 - Reply to comments in Alfie's voice: cheeky London servant/wingman, direct, warm, no wasted time. Move personal details to DM and then to the application, never discuss a member in public.
+
+## First 100 customers build up
+
+Landing page taste, checked 2026 12 16: near black warm background, cream headlines, acid green accent for Alfie, bold condensed type, pill buttons, letterspaced uppercase labels, cinematic portrait photography. Instagram graphics now match that system. Serif and gold are retired for Alfie posts.
+
+Goal: first 100 customers. Working assumption to test: 400 waitlist signups at 25 percent conversion gives 100 customers. Content therefore sells one action only. Join the London waitlist and reserve the founding rate. Nothing is charged today.
+
+### Build up sequence, posts 1 to 9
+
+Finished graphics live in `instagram_posts/`. Post one per day for nine days, then repeat the strongest three as Reels with Alfie voiceover.
+
+| Post | Graphic | Job in the funnel | Caption |
+|---|---|---|---|
+| 1 | `post_01_alfie_intro.jpg` | Introduce Alfie | I am Alfie, your private AI hookupmaker. Brief me on what you want tonight. I sound out verified London men and bring back up to five who are actually up for it. Join the London waitlist. Link in bio. |
+| 2 | `post_02_london_scrolling.jpg` | Name the pain | London is full of men. The grid is the problem. Hours of scrolling, chats that die after hey, profiles that were never available tonight. Alfie checks intent and availability first. Join the London waitlist. Link in bio. |
+| 3 | `post_03_shortlist_of_5.jpg` | State the difference | Five, chosen properly. Not five hundred maybes. Every brief shows why Alfie picked him. Type. Intent. In common. When. Private chat opens only after double opt in. Reserve your spot. Link in bio. |
+| 4 | `post_04_evening_handsome.jpg` | Make it personal | Evening, handsome. Who are we finding tonight? Tell Alfie what you are into, where and when. Under a minute. He reads the room so you do not have to. Try Alfie now. Link in bio. |
+| 5 | `post_05_no_grid_no_grind.jpg` | Sharpen the enemy | No grid. No grind. No guessing who is keen. Alfie pre checks intent with verified men and never messages as you. AI always disclosed. Join the London waitlist. Link in bio. |
+| 6 | `post_06_five_briefs.jpg` | Show the product | Up to five briefs. Not five hundred maybes. Pass quietly, or ask him first. Nothing is sent without your yes and his. Reserve your spot. Link in bio. |
+| 7 | `post_07_neighbourhood_never_a_pin.jpg` | Build trust | Neighbourhood, never a pin. Verified men only. Photo and age verified, complete profiles only. Safety stays free, always. Join the London waitlist. Link in bio. |
+| 8 | `post_08_night_pass.jpg` | Present the offer | Hire Alfie. Pay for introductions. Night pass £9.99 for one night of active searching and up to five briefs. Founding test price. Nothing charged today. Reserve the founding rate. Link in bio. |
+| 9 | `post_09_one_neighbourhood.jpg` | Create urgency | Opening one neighbourhood at a time. Clapham & Battersea first. Each area unlocks once enough verified men join. First wave priority goes to the waitlist. Reserve my spot. Link in bio. |
+
+### Daily engine around the posts
+
+1. Stories every day. Morning poll on grid fatigue. Evening Alfie photo with the waitlist link sticker. Friday and Saturday, a tonight window reminder.
+2. Comment keyword. Pin a comment on every post. Comment ALFIE and we will send the waitlist link. Reply to every comment in Alfie voice within the hour where possible.
+3. Local proof of taste. Tag Clapham Common, Battersea Park and Clapham Junction. Film Reels on recognisable local streets and outside local venues, with permission where needed.
+4. Partner seeding. Offer local bars, gyms and barbers a founding rate card for their regulars. One venue partner in Clapham and one in Battersea before paid spend.
+5. Referral loop. Every waitlist signup gets a share line. Bring one verified friend and both keep founding rate priority when the area opens.
+6. Weekly scoreboard. Track profile visits, link taps, waitlist signups by area, comment keyword volume and cost per signup if boosted. Kill weak hooks after two posts. Double down on the post that drives signups, not likes.
+
+### Boosting rule
+
+Boost only posts 4, 8 and 9 first. They carry the personal hook, the offer and the local urgency. Target men 25 to 38 within Clapham and Battersea plus a small radius. Send traffic to the waitlist, never to the profile. Judge on signups. Likes are vanity here.
