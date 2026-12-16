@@ -12,7 +12,7 @@ Alfie is the hookupmaker for tonight. Meika is the matchmaker for dating, parked
 
 1. [decisions.md](decisions.md) | locked and open decisions. If it is not here, it is not locked.
 2. [brand.md](brand.md) | Fangrr, Alfie, Meika, naming rules.
-3. [product/end-to-end-flow.md](product/end-to-end-flow.md) | Step 0 data collection to Step 5 meet and feedback.
+3. [product/alfie/end-to-end-flow.md](product/alfie/end-to-end-flow.md) | Step 0 data collection to Step 5 meet and feedback.
 4. [build/build-playbook.md](build/build-playbook.md) | Build Steps 0 to 10. Step 0 locked, Step 1 interviews next.
 5. [metrics/README.md](metrics/README.md) | Success metrics. Alfie and Meika separate, shared foundation.
 6. [marketing/README.md](marketing/README.md) | Marketing strategy. Alfie beta launch focus, Meika parked.
@@ -25,8 +25,10 @@ fangrr/
   decisions.md
   brand.md
   product/
-    end-to-end-flow.md + .html
-    agent-spec.md + .html
+    README.md
+    alfie/   end-to-end-flow, agent-spec (.md + .html)
+    meika/   README (parked)
+    shared/  README (pool, verification, safety)
   business/
     business-plan.md + .html
     competitors.md
