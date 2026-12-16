@@ -8,6 +8,9 @@ Official Alfie persona photos for the person running Alfie social marketing, for
 | `alfie-persona-01-shirtless-laughing.webp` | Shirtless, side-on, laughing off-camera | Hot / attention post. Check platform rules before posting. |
 | `alfie-persona-02-seated-direct.webp` | Seated, head straight, serious direct gaze | Trust / introduction post, profile or pinned post. |
 | `alfie-persona-03-london-street-candid.webp` | Candid London street profile, looking at phone | London nightlife / “Alfie is out tonight” story or reel cover. |
+| `alfie-persona-04-shirtless-bar.webp` | Shirtless at the bar, waistcoat draped over shoulders | Hot / attention post. Check platform rules before posting. |
+| `alfie-persona-05-doorway.webp` | Leaning in a London doorway, arms crossed | Cheeky introduction / profile post. |
+| `alfie-persona-06-bar-phone.webp` | Standing in a bar holding his phone | “Alfie found someone” / how-it-works post. |
 
 ## Usage rules
 
