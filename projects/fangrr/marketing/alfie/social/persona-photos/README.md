@@ -19,6 +19,11 @@ Official Alfie persona photos for the person running Alfie social marketing, for
 | `alfie-persona-12-gym-profile-laughing.webp` | Full side profile in the gym, head back, eyes closed, laughing | Candid hot profile / social post. Check platform rules before posting. |
 | `alfie-persona-13-tying-trainer.webp` | Top-down candid tying his trainer, face looking down | Realistic lifestyle / social post. |
 | `alfie-persona-14-kitchen-low-angle.webp` | Low-angle shirtless kitchen selfie, surprised mid-sentence expression | Candid hot profile / social post. Check platform rules before posting. |
+| `alfie-persona-15-landing-canonical.webp` | Canonical Alfie from the landing page. Black suit, open black shirt, chunky silver chain, fang pendant, subtle visible fangs, smoky black background with acid green rim light | Hero persona reference. Use as the identity and styling anchor for future Alfie generation. |
+| `alfie-persona-16-landing-serious.webp` | Landing Alfie standing, arms crossed, chin raised, serious gaze off camera | Premium brand / trust content. |
+| `alfie-persona-17-landing-laughing-profile.webp` | Landing Alfie in side profile, head back laughing, eyes closed, fangs visible | Joyful franchise / social content. |
+| `alfie-persona-18-landing-greeting.webp` | Landing Alfie leaning forward, eyebrows raised, mouth open mid greeting, hand toward viewer | Welcome / hook content. |
+| `alfie-persona-19-landing-over-shoulder.webp` | Landing Alfie looking back over his shoulder, one eyebrow raised, holding fang pendant | Mysterious invitation / social content. |
 
 ## Usage rules
 
