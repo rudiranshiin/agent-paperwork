@@ -246,3 +246,10 @@ Story sequence:
 3. `instagram_stories/story_10_when_ready.jpg` with link sticker. Reserve my spot.
 
 Post Friday 17:30 London time. Stories from 16:00. Reply to every tag and answer in Alfie voice. Never chase a man who viewed and did nothing.
+
+## Weekly franchise post pack
+
+1. Monday 18:30, The Introduction. Graphic `instagram_posts/post_10_the_introduction.jpg`. Caption: the moment he walks in and already knows your name. Tag who you would want waiting. Clapham & Battersea first. Link in bio when you are ready.
+2. Wednesday 19:00, Straight Answers. Graphic `instagram_posts/post_11_straight_answers.jpg`. Caption: verified men, double opt in, neighbourhood never a pin. Safety stays free. Ask Alfie anything, quietly.
+3. Thursday 18:00, Friday, Properly. Graphic `instagram_posts/post_12_friday_properly.jpg`. Caption: Clapham, Friday night, properly. Evening and Late windows. Five briefs, chosen properly. Which area are you in tonight?
+4. Saturday 18:00, Alfie Pairs. Graphic `instagram_posts/post_13_alfie_pairs.jpg`. Caption: two London men, one evening, no grid. Alfie does the introducing. You do the enjoying. Who should Alfie pair next?
