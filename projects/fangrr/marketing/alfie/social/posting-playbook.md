@@ -1,0 +1,77 @@
+# Fangrr | Alfie Posting Playbook
+
+When to post. When to story. What each asset is for.
+
+Rule of the house: invite, never push. One action per post or story. Questions before links. The link comes late and softly. Nothing posts without Rudi approving the exact graphic and caption.
+
+## Launch week, build up posts 01 to 09
+
+One feed post a day at 18:30 London time. Stories support the post, never repeat it.
+
+| Day | Feed post 18:30 | Story support |
+|---|---|---|
+| Day 1 | Post 01, Alfie intro | Story 01, Evening handsome poll. Tonight or Tomorrow |
+| Day 2 | Post 02, London scrolling | Story 02, Be honest poll. Met someone or Just scrolled |
+| Day 3 | Post 03, Shortlist of five | Story 03, Brief me question sticker |
+| Day 4 | Post 04, Evening handsome | Story 04, Five briefs poll |
+| Day 5 | Post 05, No grid no grind | Story 05, Neighbourhood vote |
+| Day 6 | Post 06, Five briefs | Story 06, Night pass link sticker |
+| Day 7 | Post 07, Neighbourhood never a pin | Story 07, When ready link sticker |
+| Day 8 | Post 08, Night pass | Story 06 again with fresh poll copy |
+| Day 9 | Post 09, One neighbourhood | Story 07 again, reserve my spot |
+
+## Weekly franchise rhythm, posts 10 to 13
+
+Four feed posts a week. Stories daily. One full story sequence on Friday.
+
+| Day | Feed | Stories |
+|---|---|---|
+| Monday | 18:30 Post 10, The Introduction. Tag who you would want waiting | Morning grid fatigue poll. Evening reply to every tag in Alfie voice |
+| Tuesday | No feed post | Tell Alfie Quietly question sticker at 19:00. Anonymous stories, consent first, names removed |
+| Wednesday | 19:00 Post 11, Straight Answers. Ask Alfie anything, quietly | Question sticker on verification, consent, privacy, safety |
+| Thursday | 18:00 Post 12, Friday, Properly. Which area are you in tonight? | Area vote poll. Clapham, Battersea, Soho, Vauxhall |
+| Friday | No new feed post. Pin or reshare Post 10 to Stories | 16:00 Story 08, That feeling poll. 17:30 Story 09, Alfie Pairs question. 19:00 Story 10, When ready link. 21:00 window reminder, Evening and Late check in open |
+| Saturday | 18:00 Post 13, Alfie Pairs. Who should Alfie pair next? | Tonight poll at 17:00. Soft link only after a man taps or replies |
+| Sunday | No feed post | 19:30 recap story. Aggregate learning only, never a member story without consent. Straight Answers replies |
+
+## Timing rules
+
+- Feed posts land when London men finish work and start planning the evening. 18:00 to 19:00 is the test window.
+- Stories start earlier on Friday because the night is being decided. 16:00 feeling, 17:30 question, 19:00 link, 21:00 window reminder.
+- Never post the link first. Feeling, then a small pleasurable tap, then the link for men who stayed.
+- Reply within the hour while a post is live. Alfie voice. Cheeky London host, direct, no wasted time.
+- Never chase a man who viewed and did nothing. Silence is an answer.
+- After four weeks, replace these test windows with our own audience data.
+
+## Caption rules
+
+- Short. Conversational. One soft prompt. Tag, name, vote or ask.
+- Pipe separator in brand lines. Fangrr | Alfie by Fangrr. Never a dash.
+- Premium register. No slop. No guaranteed match or sex claims.
+- Alfie is a disclosed AI persona. Add the platform AI label where required.
+- Clapham & Battersea first. Neighbourhood, never a pin.
+
+## Weekly pack, due Monday morning for Rudi approval
+
+- Four finished feed graphics with captions
+- Seven story graphics with sticker placement marked
+- Two reel scripts under thirty seconds
+- One reference review, Grindr or Sniffies first
+- One scoreboard
+
+## Scoreboard, what good looks like
+
+Judge on saves, shares, sticker taps, profile visits and waitlist signups. Likes are decoration.
+
+- Post 10 success: tags in comments, shares to stories
+- Post 11 success: questions asked, saves
+- Post 12 success: area votes, comments naming a neighbourhood
+- Post 13 success: creators and venues named
+- Story sequence success: completion rate, poll taps, link taps last
+- Funnel maths to test: 400 waitlist signups at 25 percent conversion gives the first 100 customers
+
+## Guardrails
+
+- Nothing posts, boosts or messages anyone without Rudi approving the exact copy and media.
+- Boost only proven posts first. Posts 4, 8 and 9 in launch week. Men 25 to 38, Clapham and Battersea plus small radius. Judge on signups, not likes.
+- Steal structure from Grindr and Sniffies, never surface. Rewrite until only Alfie could say it, in London, as a host.
