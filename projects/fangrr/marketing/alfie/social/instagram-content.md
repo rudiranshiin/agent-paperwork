@@ -253,3 +253,13 @@ Post Friday 17:30 London time. Stories from 16:00. Reply to every tag and answer
 2. Wednesday 19:00, Straight Answers. Graphic `instagram_posts/post_11_straight_answers.jpg`. Caption: verified men, double opt in, neighbourhood never a pin. Safety stays free. Ask Alfie anything, quietly.
 3. Thursday 18:00, Friday, Properly. Graphic `instagram_posts/post_12_friday_properly.jpg`. Caption: Clapham, Friday night, properly. Evening and Late windows. Five briefs, chosen properly. Which area are you in tonight?
 4. Saturday 18:00, Alfie Pairs. Graphic `instagram_posts/post_13_alfie_pairs.jpg`. Caption: two London men, one evening, no grid. Alfie does the introducing. You do the enjoying. Who should Alfie pair next?
+
+## Better Matches story sequence, no more hey death
+
+Problem, mechanism, choice. Invite, never push.
+
+1. `instagram_stories/story_11_hey_died.jpg` Hey. Hey. Then nothing. That is not a match, that is a dead chat. Poll: Happened to me or Every time.
+2. `instagram_stories/story_12_briefed_first.jpg` Alfie briefs you both first. What you want tonight, what he wants tonight, then he introduces you. Question: What should Alfie ask first?
+3. `instagram_stories/story_13_five_briefs_not_heys.jpg` Five briefs, not five hundred heys. Verified, available tonight, actually up for it. Poll: Five briefs or Keep scrolling.
+
+Run Tuesday 19:00 in place of a single Tell Alfie Quietly story, or Friday before the Introduction sequence. Reply to poll voters in Alfie voice. Soft link only to men who reply or ask.

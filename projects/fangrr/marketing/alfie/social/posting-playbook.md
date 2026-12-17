@@ -75,3 +75,7 @@ Judge on saves, shares, sticker taps, profile visits and waitlist signups. Likes
 - Nothing posts, boosts or messages anyone without Rudi approving the exact copy and media.
 - Boost only proven posts first. Posts 4, 8 and 9 in launch week. Men 25 to 38, Clapham and Battersea plus small radius. Judge on signups, not likes.
 - Steal structure from Grindr and Sniffies, never surface. Rewrite until only Alfie could say it, in London, as a host.
+
+## Better Matches sequence
+
+Stories 11 to 13. Hey death problem, briefed first mechanism, five briefs choice. Run Tuesday 19:00 or Friday before Stories 08 to 10. Poll, question, poll. No link until a man replies or asks.
