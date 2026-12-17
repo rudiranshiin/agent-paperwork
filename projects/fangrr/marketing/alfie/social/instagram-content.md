@@ -205,3 +205,44 @@ Checked 2026 12 16, public profile, logged out view. Grindr had about 631 thousa
 5. Signal premium through restraint. Fewer and better posts. Editorial photography. Bi men explicitly included in stories.
 6. Sound like a host who knows everyone. Flirtatious and funny, never a grid at 2am.
 7. Measure saves, shares and profile to waitlist conversion. Likes matter least for a small high value audience.
+
+## Lessons from Sniffies
+
+Checked 2026 12 16. The @sniffiesapp Instagram grid itself sat behind a login wall in the logged out view, so no grid, caption, follower or cadence claim is made here. The marketing agent must repeat the grid audit from a signed in view before citing post level mechanics. What could be verified from Sniffies own podcast and editorial pages is the content system around the account, and that system is the lesson.
+
+1. **Own media, not just posts.** Sniffies HUSH is a separate editorial platform and store publishing essays on gay culture, cruising, relationships and sexual health. The app sells the map. HUSH sells belonging to the culture.
+2. **A weekly named franchise with hosts.** Cruising Confessions is a weekly podcast, now in season 4, with two named hosts and a new guest each episode. Guests bring their own audiences, exactly like Grindr creator pairings, but the habit is stronger because it is a show with seasons.
+3. **Guests are the distribution.** Every episode page tags the hosts and the guest on Instagram. The promotion is built into the format, not bolted on after.
+4. **One line positioning, repeated.** Sniffies says it is not a dating app, it is a cruising map. One sentence, said everywhere, so nobody has to guess what it is for.
+5. **Real rooms, not only feeds.** Event activations turn a place and a weekend into content, with a booth, merch and live updates. The feed reports the night. It does not replace it.
+6. **Fluency is the brand.** The voice knows cruising culture from inside and never explains it like an outsider. That is why a raw product earns loyalty that polished apps cannot buy.
+
+### What Alfie copies
+
+1. **A show, in Alfie register.** Tell Alfie Quietly. A weekly short format where men submit one anonymous dating or hookup story, names removed, consent first, and Alfie answers like a host. This is our confessions mechanic without copying their explicit cruising framing.
+2. **Hosts and guests.** Alfie plus one London guest a week. A barber, a DJ, a venue host, a sexual health nurse. Tag them. Their audience is the reach.
+3. **Editorial home.** Straight Answers grows into a small journal on verification, consent, sexual health and London nights. Premium, plain, useful. Safety content men actually save and send.
+4. **One line, everywhere.** Alfie is not a grid. He is your hookupmaker for tonight. Repeat it in bio, captions, stories and venue cards until London can finish the sentence.
+5. **Real rooms first.** One Clapham venue and one Battersea venue before paid spend. Alfie Pairs evenings, story takeovers with permission, founding rate cards for regulars. Content from a real Friday beats graphics about a Friday.
+6. **Seasons, not random posts.** Run Tell Alfie Quietly in eight week seasons with a finale recap. Habit beats volume.
+
+### What Alfie does differently
+
+1. **Premium host, never raw cruising.** No explicit framing, no map, no pin, no anonymous no face culture. Neighbourhood, never a pin. Clear face inside.
+2. **Consent is visible.** Anonymous stories only with permission, aggregate learning only, never identifiable outcomes. Sniffies fluency with Fangrr manners.
+3. **London specific.** Named neighbourhoods, venues and tube lines in every episode and post. Their culture is global. Ours is two postcodes first.
+4. **Invite, never push.** One soft prompt per piece. Tell Alfie quietly. Tag who should hear this. Join the waitlist when you are ready.
+
+## Franchise first episode, The Introduction
+
+Built from the Grindr lessons. Feeling before features. One soft tag prompt. Short caption. London host register, never a grid at 2am.
+
+Feed post graphic: `instagram_posts/post_10_the_introduction.jpg`
+Caption: the moment he walks in and already knows your name. Tag who you would want waiting. Clapham & Battersea first. Link in bio when you are ready.
+
+Story sequence:
+1. `instagram_stories/story_08_that_feeling.jpg` with poll sticker. Tag him or Tell Alfie quietly.
+2. `instagram_stories/story_09_alfie_pairs.jpg` with question sticker. Name them quietly.
+3. `instagram_stories/story_10_when_ready.jpg` with link sticker. Reserve my spot.
+
+Post Friday 17:30 London time. Stories from 16:00. Reply to every tag and answer in Alfie voice. Never chase a man who viewed and did nothing.
