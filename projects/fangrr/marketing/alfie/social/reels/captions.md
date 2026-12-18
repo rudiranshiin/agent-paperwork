@@ -55,3 +55,12 @@ Voiceover brief, relaxed South London local not posh: This bit, yeah? This is th
 Caption: this bit, yeah? Briefed, matched, introduced. No more dead chats. Clapham & Battersea first, link in bio.
 Timing: Saturday 20:00.
 Status: for Rudi review, listen check accent. Not posted.
+
+## Saturday 20:30 | Pub Introduction, Alfie on screen
+File: `sat-2030_reel_pub-introduction.mp4`
+Format: vertical 9:16, 15 seconds, audio, 20MB.
+Scene: Alfie centre black open collar shirt introducing two men at ordinary Clapham pub table, coats on chairs, blurred people, handheld mate filming. Previous introduction moment reel kept, Rudi instruction 2026-12-18.
+Line brief, South London local: This bit, yeah? This is the bit you are paying for. No more dead chats, mate.
+Caption: this bit, yeah? Alfie introduces, you enjoy. No more dead chats. Clapham & Battersea first.
+Timing: Saturday 20:30.
+Status: for Rudi review. Not posted.
