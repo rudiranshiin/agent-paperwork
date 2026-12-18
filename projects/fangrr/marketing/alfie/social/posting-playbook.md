@@ -91,3 +91,7 @@ Never reuse the same background across a sequence. Same smoky studio with acid r
 ## Sticker placeholder rule, learned 2026-12-18
 
 Every story with an "Add poll/question/link sticker here" placeholder must ship as a pair: placeholder guide version plus `_clean.jpg` twin with no placeholder box, so Rudi can place the native sticker on the clean image. Never deliver placeholder only.
+
+## Outfit rule, learned 2026-12-18
+
+Alfie outfit changes every asset and every week. No need to be fancy, as long as Alfie looks hot. Suit is one look, not the uniform: white tee, black tank, denim jacket, sleeveless hoodie, shirtless candid. Expression must differ from the previous week too, or it feels AI generated.
