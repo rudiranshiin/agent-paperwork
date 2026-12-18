@@ -122,3 +122,5 @@ Objects never appear from nowhere. Mug, phone, glass, keys start visible in fram
 ## Voice opening rule, learned 2026-12-18
 
 Never repeat the same opening line across reels or stories. Evening handsome and Morning handsome back to back reads AI generated. Every asset opens differently: a question, a confession, a place, a time, a challenge. Examples: Clapham, Friday, properly. Still scrolling? Five briefs, handsome. He is already checked in. Your move. Alfie voice stays, the greeting rotates or disappears.
+
+Fang consistency addendum 2026-12-18: fangs appearing and disappearing between frames reads AI generated. Default now no fangs in reels at all, natural teeth every frame, fang pendant carries the brand. Subtle fangs only in still night premium portraits where they can be checked in one frame.
