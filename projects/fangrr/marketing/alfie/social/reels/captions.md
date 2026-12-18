@@ -10,3 +10,12 @@ Voiceover brief: Evening, handsome. Who are we finding tonight? No grid. No grin
 Caption: the moment he walks in and already knows your name. Tag who you would want waiting. Clapham & Battersea first. Link in bio when you are ready.
 Timing: Friday 17:30, after 16:00 feeling story, before 19:00 soft link story.
 Status: Rudi approved test 2026-12-18, amazing. Not posted.
+
+## Saturday 11:00 | Kitchen Morning, hot
+File: `sat-1100_reel_kitchen-morning.mp4`
+Format: vertical 9:16, 15 seconds, audio.
+Scene: shirtless Alfie, grey joggers, messy bright kitchen, pours coffee, sleepy smile, stretch, leans to camera, grin with mug. Daylight, natural teeth, no fangs.
+Voiceover brief: Morning, handsome. Still scrolling, or shall I find him?
+Caption: morning, handsome. Coffee first, then Alfie finds him. Reply with one word: coffee or him. Clapham & Battersea first.
+Timing: Saturday 11:00.
+Status: for Rudi review. Not posted.
