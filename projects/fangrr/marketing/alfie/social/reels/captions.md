@@ -28,3 +28,12 @@ Voiceover brief: Clapham, Friday, properly. Not someday. Tonight. Evening or Lat
 Caption: not someday. Tonight, properly. Comment your window: Evening or Late. Clapham & Battersea first, verified men only.
 Timing: Friday 19:00, Week 3 Tonight Properly.
 Status: for Rudi review. Not posted.
+
+## Wednesday 19:00 | Gym Locker, hot
+File: `wed-1900_reel_gym-locker.mp4`
+Format: vertical 9:16, 12 seconds, audio.
+Scene: shirtless Alfie black gym shorts, towel over shoulder, warm wood London locker room, side profile turns over shoulder, eyebrow up, cheeky grin. Daylight, no fangs. Thong only version was blocked by generator 2026-12-18, this is the approved alternative.
+Voiceover brief: Verified men only. Even like this. Your move.
+Caption: verified men only. Even like this. Gym or bar first? Clapham & Battersea first.
+Timing: Wednesday 19:00.
+Status: for Rudi review. Not posted.
