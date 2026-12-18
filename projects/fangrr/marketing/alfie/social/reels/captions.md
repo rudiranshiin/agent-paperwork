@@ -37,3 +37,12 @@ Voiceover brief: Verified men only. Even like this. Your move.
 Caption: verified men only. Even like this. Gym or bar first? Clapham & Battersea first.
 Timing: Wednesday 19:00.
 Status: for Rudi review. Not posted.
+
+## Sunday 16:30 | POV Selfie, Dead Chat
+File: `sun-1630_reel_pov-dead-chat.mp4`
+Format: vertical 9:16, 15 seconds, audio.
+Scene: Alfie grey hoodie, handheld phone selfie walking Clapham Common overcast daylight, candid expressions, talks direct to camera. Real human feel, no greeting formula, no fangs daylight.
+Line brief: Right, be honest. How many chats died at hey this week? Yeah. That is why I exist. Brief me, I will find five who actually reply.
+Caption: be honest. How many died at hey? Brief Alfie, five who actually reply. Clapham & Battersea first, link in bio.
+Timing: Sunday 16:30.
+Status: for Rudi review. Not posted.
