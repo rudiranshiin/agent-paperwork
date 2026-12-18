@@ -95,3 +95,7 @@ Every story with an "Add poll/question/link sticker here" placeholder must ship 
 ## Outfit rule, learned 2026-12-18
 
 Alfie outfit changes every asset and every week. No need to be fancy, as long as Alfie looks hot. Suit is one look, not the uniform: white tee, black tank, denim jacket, sleeveless hoodie, shirtless candid. Expression must differ from the previous week too, or it feels AI generated.
+
+## Fang and contrast rule, learned 2026-12-18
+
+No visible fangs in daylight or casual real settings. Fang reads weird there. Fangs belong to night, premium, landing style moments only. Daylight assets get natural closed lips or normal teeth. Bright backgrounds need a strong dark gradient, eyebrow pill and text shadow so cream type stays readable. Check contrast at phone size before delivery.
