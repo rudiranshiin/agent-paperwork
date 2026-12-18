@@ -21,3 +21,5 @@ Different real setting, light, pose and expression on every asset. No repeated b
 
 ## Scoreboard target
 Waitlist signups first, then poll taps, question replies, tags, saves and shares.
+
+Clean versions: every story with a sticker placeholder also has a `_clean.jpg` twin with no placeholder box. Post the clean version and place the native Instagram sticker in the empty lower area. Placeholder version is the placement guide only.
