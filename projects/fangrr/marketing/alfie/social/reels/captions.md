@@ -64,3 +64,12 @@ Line brief, South London local: This bit, yeah? This is the bit you are paying f
 Caption: this bit, yeah? Alfie introduces, you enjoy. No more dead chats. Clapham & Battersea first.
 Timing: Saturday 20:30.
 Status: for Rudi review. Not posted.
+
+## Friday 21:00 | Tonight Properly, Northcote Road
+File: `fri-2100_reel_tonight-properly-northcote-road.mp4`
+Format: vertical 9:16, 12 seconds, audio, 8.1MB.
+Scene: Alfie denim jacket open over white t-shirt, chunky silver chain with fang pendant, walks toward camera on wet Northcote Road pavement at blue hour, warm pub lights, black London cab behind him, stops and speaks direct to camera. Hands empty. Natural teeth, no fangs in reel, pendant only.
+Line brief, South London local not posh: Clapham. Friday. Properly. Not someday. Tonight. Evening or Late?
+Caption: Clapham. Friday. Properly. One word in the comments, Evening or Late? Clapham & Battersea first, verified men only. Fangrr | Alfie by Fangrr
+Timing: Friday 21:00, Evening and Late window reminder, Week 3 Tonight Properly.
+Status: for Rudi review, listen check accent and exact line. Not posted.
