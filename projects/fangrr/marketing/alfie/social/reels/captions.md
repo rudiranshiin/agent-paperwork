@@ -19,3 +19,12 @@ Voiceover brief: Morning, handsome. Still scrolling, or shall I find him?
 Caption: morning, handsome. Coffee first, then Alfie finds him. Reply with one word: coffee or him. Clapham & Battersea first.
 Timing: Saturday 11:00.
 Status: for Rudi review. Not posted.
+
+## Friday 19:00 | Tonight Properly, London cab
+File: `fri-1900_reel_tonight-properly-cab.mp4`
+Format: vertical 9:16, 12 seconds, audio.
+Scene: Alfie loosened black shirt sleeves rolled, back seat London black cab through Clapham Friday night, rain on glass, red bus passing, looks out window then to camera, nod. No objects in hands.
+Voiceover brief: Clapham, Friday, properly. Not someday. Tonight. Evening or Late?
+Caption: not someday. Tonight, properly. Comment your window: Evening or Late. Clapham & Battersea first, verified men only.
+Timing: Friday 19:00, Week 3 Tonight Properly.
+Status: for Rudi review. Not posted.
