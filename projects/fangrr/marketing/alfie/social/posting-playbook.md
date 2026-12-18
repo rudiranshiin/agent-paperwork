@@ -83,3 +83,7 @@ Stories 11 to 13. Hey death problem, briefed first mechanism, five briefs choice
 ## Connection First sequence
 
 Stories 14 to 16. Hot face versus connection. Suggested Wednesday 18:00 before Post 11, or Tuesday 19:00 after Stories 11 to 13. Poll, question, poll.
+
+## Background rule, learned 2026-12-18
+
+Never reuse the same background across a sequence. Same smoky studio with acid rim light on every asset reads AI generated. Every post and story in a set gets a different real setting, light and pose: bar amber, Clapham street blue hour, velvet booth candlelight, rooftop, doorway, kitchen morning. Same Alfie identity and styling anchors, new place every time. Check the set side by side before delivery.

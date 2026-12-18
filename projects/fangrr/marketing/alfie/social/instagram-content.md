@@ -273,3 +273,5 @@ A hot face gets a hey. Connection gets a plan.
 3. `instagram_stories/story_16_briefed_connection.jpg` Briefed, matched, introduced. Not five hundred faces, five men who fit tonight. Poll: Tell Alfie quietly or Keep scrolling.
 
 Suggested slot: Wednesday 18:00 before Straight Answers, or Tuesday 19:00 after Better Matches. Nothing posts without Rudi approval of exact copy and media.
+
+Connection First rebuilt 2026-12-18 with new Alfie poses and different backgrounds per story: Story 14 amber cocktail bar persona 20, Story 15 wet Clapham street blue hour persona 21, Story 16 green velvet booth candlelight persona 22. Rule: never repeat a background across a sequence.
