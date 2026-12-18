@@ -114,3 +114,7 @@ Fix, mandatory for every pack:
 7. Alfie outfit, expression, setting, light and layout all change together. Same identity only.
 
 Week 2 layouts were rebuilt under this rule on 2026-12-18: cafe bottom panel, park top headline with sticker lower right, record shop right aligned with sticker lower left, gym post oversized bottom headline, kitchen top headline with sticker middle right.
+
+## Video continuity rule, learned 2026-12-18
+
+Objects never appear from nowhere. Mug, phone, glass, keys start visible in frame, hands pick them up in full view, physics stays consistent. Rudi caught the kitchen reel mug appearing from above and behind Alfie. That one glitch tells the viewer it is AI generated. Frame check every reel for object continuity, hands, and background people before delivery. Simpler action beats clever action.
