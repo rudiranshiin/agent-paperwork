@@ -46,3 +46,12 @@ Line brief: Right, be honest. How many chats died at hey this week? Yeah. That i
 Caption: be honest. How many died at hey? Brief Alfie, five who actually reply. Clapham & Battersea first, link in bio.
 Timing: Sunday 16:30.
 Status: for Rudi review. Not posted.
+
+## Saturday 20:00 | Introduction Moment, local voice
+File: `sat-2000_reel_introduction-moment.mp4`
+Format: vertical 9:16, 15 seconds, audio, 19MB.
+Scene: Alfie not on screen. Two men meet Battersea bar, green knit polo and cream shirt, handshake into laugh, sit side by side. Outcome shown, not Alfie posing.
+Voiceover brief, relaxed South London local not posh: This bit, yeah? This is the bit you are paying for. No more dead chats, mate. Briefed, matched, introduced. Properly.
+Caption: this bit, yeah? Briefed, matched, introduced. No more dead chats. Clapham & Battersea first, link in bio.
+Timing: Saturday 20:00.
+Status: for Rudi review, listen check accent. Not posted.
