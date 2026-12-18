@@ -13,7 +13,7 @@ Use Muse image generation and edit. Pass reference photo on every call. Identity
 Identity wording, copy exactly into every prompt:
 Alfie is the man in the reference photo: handsome white London man late twenties, dark tousled hair, light stubble, athletic build, silver chain with small fang pendant.
 
-Then specify only what changes: outfit, setting, light, pose, expression. Add constraints every time: different outfit from previous asset, different expression, real London setting, candid editorial photography, vertical portrait, no text, no logo, no watermark. Daylight or casual: natural teeth, absolutely no visible fangs. Night premium only: subtle fangs allowed. When tweaking existing photo say edit this exact photo, keep same man outfit setting pose, change only named detail.
+Then specify only what changes: outfit, setting, light, pose, expression. Add constraints every time: different outfit from previous asset, different expression, real London setting, candid editorial photography, vertical portrait, no text, no logo, no watermark. Still photos, daylight or casual: natural teeth, absolutely no visible fangs. Still photos, night premium only: subtle fangs allowed. Reels and video: natural teeth in every frame, absolutely no fangs or elongated canines in any setting, pendant carries the fang brand. Rudi corrected inconsistent fangs in the pub introduction reel late 2026-12-18. When tweaking existing photo say edit this exact photo, keep same man outfit setting pose, change only named detail.
 
 ## Video tool method
 
@@ -23,7 +23,7 @@ Use Muse video generation. Pass one or two reference photos in files every time,
 3. Outfit different from previous reels, name it.
 4. London setting specific: Clapham Common, Northcote Road, Battersea bar, London black cab, wet pavement, red bus.
 5. Simple action only, no objects in hands where possible. Objects locked or untouched. Frame check continuity.
-6. Light and fang rule.
+6. Alfie on screen introducing or speaking, ordinary real London setting, not a polished AI bar. Handheld mate filming feel where it fits. Natural teeth every frame, no fangs in reels, pendant only.
 7. Audio direction and exact line.
 8. No greeting formula, no evening handsome, no morning handsome repeated.
 9. No on-screen text, no logo, no watermark.
@@ -47,4 +47,6 @@ Approved line style examples:
 - fri-1900_reel_tonight-properly-cab.mp4 loosened shirt black cab.
 - wed-1900_reel_gym-locker.mp4 shirtless gym shorts.
 - sun-1630_reel_pov-dead-chat.mp4 grey hoodie POV selfie, 7.8MB encode.
+- sat-2000_reel_introduction-moment.mp4 two men meeting, Alfie not on screen, setting too polished. Rudi said keep it for now, do not remove.
+- sat-2030_reel_pub-introduction.mp4 Alfie on screen in ordinary Clapham pub introducing two men, local South London line. Pending fix when video generation returns: regenerate with natural teeth every frame, no fangs, replace this file only. Video generator hit weekly limit late 2026-12-18 before the fix could render.
 All in `marketing/alfie/social/reels/` with captions.md.

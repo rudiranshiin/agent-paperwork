@@ -29,7 +29,7 @@ Done and on GitHub, verified:
 - Week 2 `themes/02-verified-not-catfished/` five assets, clean twins, captions, contact-sheet.jpg. Layouts rebuilt anti template. Quote Verified men. Double opt in. No pin on a map.
 - Reels `reels/` five reels plus captions.md: fri-1730 The Introduction bar doorway suit night, sat-1100 Kitchen Morning shirtless coffee mug locked both hands take 3, fri-1900 Tonight Properly London black cab, wed-1900 Gym Locker shirtless gym shorts, sun-1630 POV Dead Chat grey hoodie Clapham Common handheld selfie, 7.8MB high quality encode.
 
-Next likely work: Week 3 Tonight Properly theme pack for Rudi review, or next reel from slate Neighbourhood Never a Pin walking Northcote Road, Five Briefs counting fingers at bar, Double Opt In between two stools, Alfie Knows a Guy pub garden, No Wasted Friday closing laptop. Introduction moment reel also proposed: two men meeting at Battersea bar, handshake into laugh, voiceover This bit. This is what you are paying for.
+Next likely work: Week 3 Tonight Properly theme pack for Rudi review, or next reel from slate Neighbourhood Never a Pin walking Northcote Road, Five Briefs counting fingers at bar, Double Opt In between two stools, Alfie Knows a Guy pub garden, No Wasted Friday closing laptop.
 
 ## Creative rules, all learned from Rudi corrections, all mandatory
 
@@ -37,7 +37,7 @@ Full text in `marketing/alfie/social/posting-playbook.md` bottom sections. Summa
 
 1. Background rule. Every asset different real setting, light, pose, expression. Same Alfie identity only. Never reuse smoky black studio with acid green rim light across a sequence. Check set side by side, contact sheet before delivery.
 2. Outfit rule. Outfit changes every asset and every week. No need fancy, Alfie must look hot. Suit is one look, not uniform. White tee, black tank, denim jacket, sleeveless hoodie, shirtless, grey hoodie all used. Expression differs from previous week too.
-3. Fang and contrast rule. No visible fangs in daylight or casual settings, looks weird. Fangs night premium only. Bright backgrounds need dark gradient, eyebrow pill, panel or shadow so cream type reads at phone size.
+3. Fang and contrast rule. Still photos: no visible fangs in daylight or casual settings, fangs night premium only. Reels and video: no fangs at all, natural teeth every frame, pendant only, because inconsistent fangs are an AI tell. Bright backgrounds need dark gradient, eyebrow pill, panel or shadow so cream type reads at phone size.
 4. Sticker placeholder rule. Every story with add poll, question or link sticker placeholder ships as pair: placeholder guide plus `_clean.jpg` twin with no box. Rudi posts clean, places native sticker there. Never placeholder only.
 5. Anti template rule. Rudi spotted same poll question link strategy, same text placement, same sticker box location. Layout, eyebrow, sticker position, mechanic and type scale rotate every asset. Mechanic beyond poll question link: tag a mate, save this, reply one word, comment your window, slider, quiz, no sticker. If contact sheet thumbnails look like one template with swapped photos, rebuild before showing Rudi.
 6. Video continuity rule. Objects never appear from nowhere. Mug handle flipping sides killed kitchen takes 1 and 2. Simpler action beats clever action. Mug locked both hands, or no objects in hands at all. Frame check reels for object continuity, hands, background people.
