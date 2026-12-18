@@ -99,3 +99,18 @@ Alfie outfit changes every asset and every week. No need to be fancy, as long as
 ## Fang and contrast rule, learned 2026-12-18
 
 No visible fangs in daylight or casual real settings. Fang reads weird there. Fangs belong to night, premium, landing style moments only. Daylight assets get natural closed lips or normal teeth. Bright backgrounds need a strong dark gradient, eyebrow pill and text shadow so cream type stays readable. Check contrast at phone size before delivery.
+
+## Anti template rule, learned 2026-12-18
+
+Rudi spotted the pattern: same poll, question, link strategy, same text placement, same sticker box location on every asset. That reads AI generated even when the photo changes.
+
+Fix, mandatory for every pack:
+1. Layout rotates. Headline moves: top, bottom, left panel, right aligned, oversized single word, split lines around the subject. Never five assets with text in the same place.
+2. Eyebrow rotates or disappears. Pill, plain letterspaced, vertical side label, or no eyebrow when the image carries it.
+3. Sticker position rotates with the composition: lower right, middle left, bottom centre, beside the subject. Placeholder guide marks the real intended spot, clean twin leaves that exact area empty.
+4. Mechanic rotates beyond poll, question, link. Tag a mate, save this, screenshot your window, reply with one word, slider, countdown, quiz, this or that in comments, no sticker at all when the post carries the action.
+5. Type scale rotates. One hero word huge, one quiet small line, one editorial stacked headline per pack.
+6. Check the pack as a contact sheet before delivery. If thumbnails look like one template with swapped photos, rebuild layouts before showing Rudi.
+7. Alfie outfit, expression, setting, light and layout all change together. Same identity only.
+
+Week 2 layouts were rebuilt under this rule on 2026-12-18: cafe bottom panel, park top headline with sticker lower right, record shop right aligned with sticker lower left, gym post oversized bottom headline, kitchen top headline with sticker middle right.
