@@ -19,3 +19,5 @@ Copy: Trust is hot. Verified, available, keen. That is the brief.
 
 ## Rules checked
 Five different settings, outfits, lights, poses and expressions. No suit repetition. No repeated background. Placeholder plus clean twin for every sticker story. Invite, never push.
+
+Layout rebuild 2026-12-18: anti template rule applied. Cafe bottom panel, park top headline sticker lower right, record shop right aligned sticker lower left, gym oversized bottom headline pill top right, kitchen top headline sticker middle right. Daylight fangs removed.
