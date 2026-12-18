@@ -263,3 +263,13 @@ Problem, mechanism, choice. Invite, never push.
 3. `instagram_stories/story_13_five_briefs_not_heys.jpg` Five briefs, not five hundred heys. Verified, available tonight, actually up for it. Poll: Five briefs or Keep scrolling.
 
 Run Tuesday 19:00 in place of a single Tell Alfie Quietly story, or Friday before the Introduction sequence. Reply to poll voters in Alfie voice. Soft link only to men who reply or ask.
+
+## Connection First story sequence
+
+A hot face gets a hey. Connection gets a plan.
+
+1. `instagram_stories/story_14_hot_face.jpg` A hot face gets a hey. Connection gets a plan. Poll: Hot face or Connection first.
+2. `instagram_stories/story_15_connection_matters.jpg` Connection matters more. Same want, same timing, same neighbourhood, both keen. Question: What makes you reply properly?
+3. `instagram_stories/story_16_briefed_connection.jpg` Briefed, matched, introduced. Not five hundred faces, five men who fit tonight. Poll: Tell Alfie quietly or Keep scrolling.
+
+Suggested slot: Wednesday 18:00 before Straight Answers, or Tuesday 19:00 after Better Matches. Nothing posts without Rudi approval of exact copy and media.

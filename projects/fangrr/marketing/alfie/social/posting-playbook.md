@@ -79,3 +79,7 @@ Judge on saves, shares, sticker taps, profile visits and waitlist signups. Likes
 ## Better Matches sequence
 
 Stories 11 to 13. Hey death problem, briefed first mechanism, five briefs choice. Run Tuesday 19:00 or Friday before Stories 08 to 10. Poll, question, poll. No link until a man replies or asks.
+
+## Connection First sequence
+
+Stories 14 to 16. Hot face versus connection. Suggested Wednesday 18:00 before Post 11, or Tuesday 19:00 after Stories 11 to 13. Poll, question, poll.
