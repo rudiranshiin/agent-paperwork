@@ -61,3 +61,5 @@ Trademark clearance, UK lawyer review, verification vendor, free brief and ticke
 ## First message to Rudi
 
 Confirm you read handover, summarise where things stand in three lines, offer Week 3 Tonight Properly pack or next reel as one tap choice. Do not ask him to re-explain anything in this doc.
+
+Update late 2026-12-18: seven reels now in reels folder, latest sat-2030 pub introduction with Alfie on screen. Rudi spotted inconsistent fangs in it. Fix brief: natural teeth every frame, no fangs in reels, pendant only. Video generator hit weekly limit before fix could render, so pub reel on GitHub still has inconsistent fangs. Next agent regenerate that fix first when video available, replace sat-2030 file, keep sat-2000 introduction moment. Alfie voice must sound proper South London local, not posh. Alfie must be on screen, settings ordinary real London, not polished AI bar.
