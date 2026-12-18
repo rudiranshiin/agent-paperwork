@@ -118,3 +118,7 @@ Week 2 layouts were rebuilt under this rule on 2026-12-18: cafe bottom panel, pa
 ## Video continuity rule, learned 2026-12-18
 
 Objects never appear from nowhere. Mug, phone, glass, keys start visible in frame, hands pick them up in full view, physics stays consistent. Rudi caught the kitchen reel mug appearing from above and behind Alfie. That one glitch tells the viewer it is AI generated. Frame check every reel for object continuity, hands, and background people before delivery. Simpler action beats clever action.
+
+## Voice opening rule, learned 2026-12-18
+
+Never repeat the same opening line across reels or stories. Evening handsome and Morning handsome back to back reads AI generated. Every asset opens differently: a question, a confession, a place, a time, a challenge. Examples: Clapham, Friday, properly. Still scrolling? Five briefs, handsome. He is already checked in. Your move. Alfie voice stays, the greeting rotates or disappears.
