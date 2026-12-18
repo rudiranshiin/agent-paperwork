@@ -1,0 +1,12 @@
+# Alfie Reels
+
+Same rules as themes: day and time in filename, different setting outfit expression layout every asset, anti template rule, no daylight fangs, contrast check, contact sheet or frame check before delivery, nothing posts without Rudi approval of exact copy and media. Alfie is a disclosed AI persona, add platform AI label where required.
+
+## Friday 17:30 | The Introduction
+File: `fri-1730_reel_the-introduction.mp4`
+Format: vertical 9:16, 15 seconds, audio.
+Scene: Alfie steps out of amber Clapham bar doorway, walks to camera over wet pavement, gestures toward door, ends on smile. Black suit night look, subtle fangs night only.
+Voiceover brief: Evening, handsome. Who are we finding tonight? No grid. No grind. Just five men who fit.
+Caption: the moment he walks in and already knows your name. Tag who you would want waiting. Clapham & Battersea first. Link in bio when you are ready.
+Timing: Friday 17:30, after 16:00 feeling story, before 19:00 soft link story.
+Status: Rudi approved test 2026-12-18, amazing. Not posted.
